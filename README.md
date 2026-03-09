@@ -6,7 +6,7 @@ An AI agent that reads food chemistry papers and extracts structured cooking tra
 
 ```bash
 pip install -e ".[dev]"
-cp .env.example .env
+cp .env.example .env   # Windows: copy .env.example .env
 # Add your ANTHROPIC_API_KEY and NCBI_EMAIL to .env
 ```
 
@@ -21,25 +21,25 @@ The `data/` directory includes:
 
 ```bash
 # Initialize database (creates tables if missing)
-flavorgraph db
+python -m flavorgraph db
 
 # Run the feedback loop (10 iterations, $15 budget cap)
-flavorgraph loop -n 10 -b 15.0
+python -m flavorgraph loop -n 10 -b 15.0
 
 # Generate first query without executing (dry run)
-flavorgraph loop --dry-run
+python -m flavorgraph loop --dry-run
 
 # Run extraction pipeline on specific papers
-flavorgraph run -n 5
+python -m flavorgraph run -n 5
 
 # Check extraction status
-flavorgraph status
+python -m flavorgraph status
 
 # Show items needing human review
-flavorgraph review --show-pending
+python -m flavorgraph review --show-pending
 
 # Export all data
-flavorgraph export -o results.csv
+python -m flavorgraph export -o results.csv
 ```
 
 ## The problem
