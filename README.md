@@ -5,7 +5,7 @@ An AI agent that reads food chemistry papers and extracts structured cooking tra
 ## Setup
 
 ```bash
-pip install -e ".[dev]"
+pip install -e .
 cp .env.example .env   # Windows: copy .env.example .env
 # Add your ANTHROPIC_API_KEY and NCBI_EMAIL to .env
 ```
