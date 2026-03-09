@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Internal docs (contain proprietary integration details)
+docs/
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+
+# Tools
+.ruff_cache/
+.pytest_cache/
+
+# OS
+.DS_Store

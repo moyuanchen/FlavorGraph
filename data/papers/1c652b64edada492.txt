@@ -1,0 +1,304 @@
+Food Research International 188 (2024) 114484
+Available online 9 May 2024
+0963-9969/© 2024 The Author(s). Published by Elsevier Ltd. This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).
+Lacto-fermented garlic handcrafted in the Lower Silesia Region (Poland): 
+Microbial diversity, morpho-textural traits, and volatile compounds 
+Federica Cardinali a, Cristian Botta b, Joanna Harasym c, Ilario Ferrocino b, Anna Reale d, 
+Floriana Boscaino d, Tiziana Di Renzo d, Vesna Milanovi´c a, Cristiana Garofalo a, 
+Giorgia Rampanti a, Lucia Aquilanti a, Andrea Osimani a,d,* 
+a Dipartimento di Scienze Agrarie, Alimentari ed Ambientali, Universit`a Politecnica delle Marche, via Brecce Bianche, 60131 Ancona, Italy 
+b Department of Agricultural, Forest, and Food Science, University of Turin, Largo Paolo Braccini 2, Grugliasco, Torino, Italy 
+c Department of Biotechnology and Food Analysis, Wroclaw University of Economics and Business, Komandorska 118/120, 53-345 Wrocław, Poland 
+d Istituto di Scienze dell’Alimentazione, Consiglio Nazionale delle Ricerche, Via Roma 64, 83100 Avellino, Italy   
+A R T I C L E  I N F O   
+Keywords: 
+Lactic acid bacteria 
+Lacticaseibacillus 
+Levilactobacillus 
+Pediococcus 
+Starter cultures 
+Adjunct cultures 
+Antioxidant activity 
+A B S T R A C T   
+The aim of the present study was to provide a first characterization of lacto-fermented garlic manufactured by 
+local small-scale artisanal producers in the Lower Silesia Region (Poland). The lacto-fermented garlic samples 
+showed high nutritional features in terms of antioxidant activity. A total of 86 compounds, belonging to various 
+chemical classes, were identified by headspace solid-phase microextraction-gas chromatography-mass spec­
+trometry (HS-SPME-GC/MS). Most of these compounds belonged to six main classes, being sulfur compounds, 
+esters and acetates, oxygenated monoterpenes, monoterpene hydrocarbons, and alcohols. Aldehydes, acids, 
+ketones, furans, and phenols were also identified. In the analyzed samples, counts up to 8 log cfu g−1 were 
+observed for lactic acid bacteria. Metataxonomic analysis revealed the presence of Levilactobacillus, Lactiplanti­
+bacillus, Latilactobacillus, Secundilactobacillus, Weissella, Leuconostoc, Lactococcus, Pediococcus, and Lacticaseiba­
+cillus among the major taxa. These results were confirmed by the isolation and characterization of viable lactic 
+acid bacteria. Indeed, the presence of the closest relatives to Lacticaseibacillus casei group, Pediococcus parvulus, 
+Levilactobacillus brevis, Levilactobacillus parabrevis, and Lactiplantibacillus plantarum group was observed. A good 
+acidification performance in salty garlic-based medium was observed for all the isolates that, between 8 and 15 
+days of fermentation, reached pH values comprised between 4 and 3.5, depending on the tested species. Of note, 
+15 out of the 37 lactic acid bacteria isolates (Levilactobacillus parabrevis, Pediococcus parvulus, Lactiplantibacillus 
+plantarum group, and Lacticaseibacillus casei group) showed the presence of the hdcA gene of Gram-positive 
+bacteria encoding for histidine decarboxylase. Furthermore, for 8 out of the 37 isolates the in-vitro exopoly­
+saccharides production was observed. No isolate showed inhibitory activity against the three Listeria innocua 
+strains used as surrogate for Listeria monocytogenes.   
+1. Introduction 
+The use of garlic (Allium sativum) as food, condiment, or medicine 
+traces its origins deep within the annals of history. As recently reviewed 
+by Eks¸i et al. (2020), the cultivation of this plant began over 4,000 years 
+ago in the ancient Egypt. Moreover, the use of garlic was also popular in 
+ancient Greece and during the Roman and Byzantine Empires (Eks¸i 
+et al., 2020). 
+Garlic is reported to have pharmacological features as antiseptic, 
+antimicrobial, antifungal, and expectorant activities. These functional 
+properties of garlic are due to the presence of some phytoconstituents 
+that include steroids, flavonoids, glycosides, saponins, tannins, alka­
+loids, and terpenoids (Okoro et al., 2023). Moreover, active organosulfur 
+compounds with bioactive functions in garlic include alliin, s-allylcys­
+teine, s-allyl mercapto cysteineallicin, diallyl sulfides, diallyl disulfides, 
+diallyl trisulfides, and allicin (Okoro et al., 2023). Among these, allicin, 
+which is responsible for the typical spicy aroma and pungent odour, can 
+exert 
+antibacterial 
+action 
+(e.g., 
+against 
+Streptococcus 
+mutans, 
+* Corresponding author at: Dipartimento di Scienze Agrarie, Alimentari ed Ambientali, Universit`a Politecnica delle Marche, via Brecce Bianche, 60131 Ancona, 
+Italy. 
+E-mail address: a.osimani@univpm.it (A. Osimani).  
+Contents lists available at ScienceDirect 
+Food Research International 
+journal homepage: www.elsevier.com/locate/foodres 
+https://doi.org/10.1016/j.foodres.2024.114484 
+Received 7 March 2024; Received in revised form 29 April 2024; Accepted 7 May 2024   
+
+Food Research International 188 (2024) 114484
+Streptococcus faecalis, Shigella spp., Escherichia coli, Pseudomonas aerugi­
+nosa, Staphylococcus aureus, Enterobacter spp., Listeria monocytogenes, 
+and Clostridium difficile) and antifungal activity (e.g., against Candida 
+spp., Trichosporon spp., Torulopsis spp., Trichophyton spp., Aspergillus 
+spp., Cryptococcus spp., and Rhodotorula spp.) (Okoro et al., 2023). 
+Of note, the bioactive compounds in garlic also possess anti- 
+inflammatory, antithrombotic, antihypertensive, antidiabetic, anti- 
+obesity, anti-Alzheimer disease, anticancer, and antioxidant activities, 
+thus conferring to this plant health-promoting functions (Okoro et al., 
+2023). 
+Garlic can be used as a fresh herb for cooking, or in dried, powdered 
+or extracted (oil) form (Kilic-Buyukkurt et al., 2023). In recent years, 
+black garlic, has become popular among consumers (Kilic-Buyukkurt 
+et al., 2023). Black garlic, erroneously known as fermented garlic (since 
+no microorganisms are involved in its production), is the result of 
+enzymatic and non-enzymatic browning actions (Maillard reaction, 
+caramelization, and oxidation of phenols) that occur during heat treat­
+ment of white (raw) garlic (Kilic-Buyukkurt et al., 2023). 
+The lactic acid fermentation of garlic cloves is another popular 
+practice to obtain a tasty garlic-based food delicacy. At this regard, it is 
+already acknowledged that almost all vegetable products can be fer­
+mented by microorganisms, although the fermentation of pure garlic is 
+still rare (Thierry et al., 2023; Torres et al., 2020). The spontaneous 
+fermentation of vegetables is mainly driven by autochthonous lactic acid 
+bacteria, with the genera Lactiplantibacillus, Levilactobacillus, Leuconos­
+toc, Pediococcus, and Weissella being those mainly detected (Thierry 
+et al., 2023; Torres et al., 2020). Lactic acid bacteria are a very versatile 
+group of microorganisms that produce organic acids (principally lactic 
+acid) as main metabolites during vegetable fermentation, together with 
+numerous compounds (e.g., antimicrobial compounds, viscous exopo­
+lysaccharides −EPS, volatile aromatic molecules, etc.) affecting sensory, 
+functional, nutritional, textural, and safety features of the fermented 
+product (de Souza et al., 2023). 
+To the authors’ knowledge, the practice of fermenting garlic cloves is 
+still based on empirical production processes that vary according to 
+geographical area and tradition. According to the most common prac­
+tices, peeled and raw garlic cloves are usually immersed in a brine 
+containing 3 to 10 % sodium chloride (NaCl) and left to ferment at room 
+temperature for 2 weeks to 1 month, depending on local customs. The 
+lacto-fermented garlic cloves are then stored under refrigerated condi­
+tions. Interestingly, Hajar-Azhari et al. (2023) recently exploited the 
+Lacticaseibacillus casei ATCC334 strain as starter culture to produce a 
+lacto-fermented garlic sauce with enhanced metabolite production and 
+antioxidant activity. Hajar-Azhari et al. (2023) also observed strong 
+antimicrobial activity of the garlic sauce against E. coli, S. aureus, and 
+Salmonella Typhimurium. 
+As known from a review of the literature, there is a lack of knowledge 
+of the microbiota naturally occurring in spontaneously lacto-fermented 
+garlic, thus potentially representing an undisclosed source of microbial 
+diversity and a source of beneficial microbes. Moreover, the physico- 
+chemical, morpho-textural, and volatile characteristics of fermented 
+garlic are still poorly studied. Hence, the aim of the present study was to 
+provide the characterization of lacto-fermented raw garlic produced by 
+local small-scale artisanal producers in the Lower Silesia Region 
+(Poland). To this end, culture-dependent and -independent techniques 
+(metataxonomic analysis) were used to study the microbiota. Physico- 
+chemical and morpho-textural analyses were also carried out, together 
+with headspace solid-phase microextraction-gas chromatography-mass 
+spectrometry (HS-SPME-GC/MS) to study the volatile organic com­
+pounds (VOCs). Moreover, to obtain starter or adjunct cultures with 
+potential pro-technological features, 37 selected lactic acid bacteria 
+isolated from brine and fermented garlic cloves were characterized for: 
+i) acidification performance; ii) presence of the hdcA gene of Gram- 
+positive bacteria encoding for histidine decarboxylase; iii) production 
+of sucrose-dependent and -independent EPS. Finally, the candidate 
+starter or adjunct cultures of lactic acid bacteria isolates were also tested 
+for the production of bacteriocins against Listeria innocua, utilized as a 
+surrogate for L. monocytogenes (ANSES, 2019). 
+2. Materials and methods 
+2.1. Collection of samples 
+Samples of lacto-fermented, unpasteurized, and ready-to-eat garlic 
+were collected from 2 artisanal Polish producers located in the Lower 
+Silesia Region (Poland). For each producer, 2 production batches were 
+collected. For each batch, 6 sample units (glass jars) of 500 g each were 
+analyzed. Neither starter cultures nor preservatives were used in lacto- 
+fermented garlic cloves manufacturing. The lacto-fermented garlic 
+samples were traditionally produced using 70 % raw garlic cloves 
+immersed in a brine containing 2–3 % sodium chloride (NaCl). More­
+over, variable amounts of allspice, peppercorns, bay leaves, dried dill 
+flowers and stalks, horseradish root, and mustard were included, 
+depending on the recipe. No further information on the manufacturing 
+process of the samples was provided by the producers. 
+Samples of fermented garlic cloves and the respective brine were 
+kept under refrigerated conditions (+4 ◦C) soon after collection and 
+analyzed within 7 days from sampling. 
+2.2. Physico-chemical analyses of lacto-fermented garlic cloves and brine 
+The pH of the samples was determined using a pH meter equipped 
+with a HI2031 solid electrode (Hanna Instruments, Padova, Italy). 
+For titratable acidity, 50 g of lacto-fermented garlic clove samples 
+were added with 50 mL of deionized water and homogenized using a DI 
+18 Basic blender (IKA, Fazenda Santa Cˆandida, Campinas, Brazil) for 5 
+min. The brine was titrated directly. The results were expressed as the 
+amount (mL) of 0.1 M NaOH solution needed to titrate the pH of the 
+homogenates to 8.3 (Cardinali et al., 2024). For each sample, the mea­
+surements were performed in duplicate, and the results were expressed 
+as mean ± standard deviation. 
+NaCl concentration (%) was assessed using a salinity meter 
+(LAQUAtwin salt-22, HORIBA, Ltd., Kyoto, Japan). The device directly 
+measures sodium ion concentration in 0.3 mL sample and converts it 
+into NaCl concentration. For each sample, the measurements were 
+performed in duplicate, and the results were expressed as mean ±
+standard deviation. 
+For acetic acid, lactic acid, TPC, DPPH and reducing sugars, 50 g of 
+lacto-fermented garlic clove samples were added with 50 mL of deion­
+ized water, homogenized using a DI 18 Basic blender (IKA) for 5 min, 
+and centrifuged at 5,000 × g for 10 min, then the supernatant was 
+collected, and sediment washed with 50 mL of water and centrifuged 
+again, whereas brine was used directly. For each sample, the measure­
+ments were performed in duplicate, and the results were expressed as 
+mean ± standard deviation. 
+Acetic acid and lactic acid were measured using the Acetic Acid 
+(Acetate Kinase Manual Format) and D-/L-Lactic Acid (D-/L-Lactate) 
+test kits (Megazyme, Bray, Ireland), respectively, following the manu­
+facturer’s instructions. For each sample, the measurements were per­
+formed in duplicate, and the results were expressed as mean ± standard 
+deviation. 
+Total polyphenol content (TPC) was measured using the 
+Folin–Ciocalteu colorimetric method previously described by Olędzki 
+and Harasym (2023). Aliquots of 0.1 mL of Folin–Ciocalteu reagent and 
+1.58 mL of H2O were added to the samples (0.02 mL). After 5 min of 
+incubation, 0.3 mL of saturated sodium carbonate solution (Na2CO3) 
+was added. After 20 min of incubation at 38 ◦C in the dark, the total 
+phenolic compounds were determined by measuring the absorbance of 
+the resulting solution at 765 nm. The TPC results were presented in 
+milligrams of gallic acid equivalent (GAE) per 1 g of raw material used. 
+All the samples were analyzed in duplicate, and results were expressed 
+as mean ± standard deviation. 
+F. Cardinali et al.                                                                                                                                                                                                                               
+
+Food Research International 188 (2024) 114484
+The antioxidant capacity (DPPH) of the tested extracts was measured 
+according to the method previously described by Olędzki and Harasym 
+(2023). The measure of 0.035 mL of the test solution was measured and 
+added to 1 mL of (0.1 mM) methanolic DPPH solution. The mixture was 
+shaken and left at room temperature for 20 min, after which the 
+absorbance was measured at 517 nm. The anti-radical activity was 
+calculated from the calibration curve and expressed as mg Trolox 
+equivalent (TE) per 1 g of raw material used. All the samples were 
+analyzed in duplicate, and results were expressed as mean ± standard 
+deviation. 
+Reducing sugars content was measured using a method modified by 
+Olędzki and Harasym (2023), with 3,5-dinitrosalicylic acid (DNS). A 
+measure of 1 mL of DNS reagent was added to 1 mL of the test sample 
+and mixed thoroughly. The resulting mixture was then heated in boiling 
+water for 5 min, cooled to room temperature, and the absorbance was 
+measured at 535 nm. The content of monosaccharides was expressed in g 
+of glucose equivalent per 100 g of sample tested. All the samples were 
+analyzed in duplicate and expressed as mean ± standard deviation. 
+2.3. Morpho-textural analyses of lacto-fermented garlic cloves and brine 
+Texture measurements were performed on the lacto-fermented garlic 
+cloves using a mesocarp puncture test on a 5.0 mm height slice obtained 
+from the center of the garlic clove. The mesocarp puncture test was 
+conducted on a texture analyzer FC20STAV500/500 (AXIS, Gdansk, 
+Poland) using a 3-mm-diameter stainless steel probe to puncture. The 
+mesocarp of one lobe of each slice was centered above a 3.1 mm hole in 
+the base plate and the probe was lowered at a test speed of 2.5 mm s−1 
+through the sample. The test was conducted, and data analyzed using 
+AXIS FM software version 9.1.5 (AXIS). The peak force of 8 samples per 
+garlic clove was averaged and recorded in Newtons (N) as the firmness 
+value, and expressed as mean ± standard deviation. 
+The dynamic viscosity of the brine was measured using a MCR 102 
+rotational oscillatory rheometer (Anton Paar, Stuttgart, Germany) 
+equipped with cylindrical cup-bob geometry. The measuring gap was 1- 
+mm, and the temperature of measurement was 25 ◦C. Data acquisition, 
+analysis, storage, and retrieval were made with RheoCompass 
+v.1.24.584 (Anton Paar). Samples were measured in quadruplicate, and 
+values expressed as mean ± standard deviation. 
+2.4. Viable counts 
+For lacto-fermented garlic cloves, viable counts were determined by 
+mixing 10 g of each sample with 90 mL of sterile peptone water (1 g L-1 
+of bacteriological peptone). The homogenization process was carried 
+out in a Stomacher apparatus (400 Circulator, International PBI, Milan, 
+Italy) for 3 min at 260 rpm. The brine was analyzed directly. Following 
+the homogenization, ten-fold serial dilutions were prepared and the 
+viable counts of presumptive lactococci, presumptive thermophilic 
+cocci, presumptive lactobacilli, coagulase-negative cocci, enterococci, 
+Enterobacteriaceae, and eumycetes were performed as detailed in 
+Table 1. 
+The results of the viable counts were expressed as mean of log 
+colony-forming units (cfu) per gram or mL of sample ± standard 
+deviation. 
+2.5. Metataxonomic analysis 
+2.5.1. DNA extraction and amplicon-based sequencing 
+Total DNA was extracted using the Master Pure complete DNA and 
+RNA purification kit (Epicentre, Madison, WI, USA) according to the 
+manufacturer’s instructions. The quality of the extracted DNA was 
+evaluated and quantified using a NanoDrop spectrophotometer (Thermo 
+Scientific, Milan, Italy). Library of V3-V4 region were constructed from 
+the 16S rRNA gene region of bacterial DNA using primers and conditions 
+previously described by Botta et al. (2020). 
+The PCR products were purified using an Agencourt AMPure kit 
+(Beckman Coulter, Milan, Italy), and the resulting products were tagged 
+with sequencing adapters using the Nextera XT library preparation kit 
+(Illumina Inc, San Diego, CA, USA), according to the manufacturer’s 
+instructions. Sequencing was performed using a MiSeq instrument 
+(Illumina) with V3 chemistry, which generated 2X250 bp paired-end 
+reads. MiSeq Control Software, V2.3.0.3, RTA, v1.18.42.0, and 
+CASAVA, v1.8.2, were used for the base-calling and Illumina barcode 
+demultiplexing processes. 
+2.5.2. Bioinformatic analysis 
+The 54,380 raw-reads obtained from 16S rRNA amplicon-based 
+sequencing were analysed in R environment (R program version 4.1.1; 
+https://www.r-project.org) using DADA2 package (Callahan et al., 
+2016). A total of 31,430 reads passed the quality filtering parameters 
+applied [trimLeft = c (36,36); maxEE = c (2,2); minLen = c (50,50); 
+truncQ = 10]. After merging and per-sample chimera removal, all paired- 
+end sequences shorten than 366 bp were discharged: 79.2 % of the 
+filtered sequences were used to construct the frequency table of 
+Amplicon Sequence Variants (ASVs), with an average value of 6,432 
+reads/sample. All parameters not reported for filtering/merging steps 
+are intended as default DADA2 setting. 
+Taxonomy was assigned with a confidence of 99 % sequence simi­
+larity through Bayesian classifier method (Wang et al., 2007) by 
+matching ASVs with 2021 release (version 138.1) of Silva prokaryotic 
+SSU reference database (https://zenodo.org/record/4587955#.YObFvh 
+MzZRE). ASVs with unknown Phylum assignment or assigned to 
+mitochondria-chloroplasts were removed from the frequency tables. The 
+samples’ taxonomy was displayed to the genus taxonomic rank in rela­
+tion to sequences’ quality. 
+ASVs were aligned with DECIPHER package and an unrooted 
+phylogenetic tree was constructed with phangorn package (Schliep, 
+2011; Wright, 2016). Alpha diversity metrics were calculated with 
+phyloseq and picante packages (Kembel et al., 2010; McMurdie & 
+Holmes, 2013): rarefaction limit was set to the lowest number of se­
+quences/sample. Abundances table was converted to a presence/ 
+Table 1 
+Growth media and conditions used for enumeration of culturable bacteria and eumycetes.  
+Growth media 
+Microorganisms 
+Growth conditions

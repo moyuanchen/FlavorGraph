@@ -1,0 +1,143 @@
+Comprehensive flavor characterization and fingerprint construction of fermented pepper
+
+Fermented pepper exhibits complex and diverse flavor profiles, yet traditional fermentation often leads to unstable flavor quality. In this study, electronic nose (E-nose), electronic tongue (E-tongue), high performance liquid chromatography (HPLC) and gas chromatography–mass spectrometry (GC–MS) were applied to comprehensively analyze the flavor characteristics of fermented peppers from different regions. Results showed that a total of 24 free amino acids, 6 organic acids, and 59 volatile compounds were identified. OPLS-DA analysis effectively separated high-quality fermented pepper samples from all samples, showing good agreement with sensory evaluation results. Furthermore, characteristic flavor fingerprints with high similarity (> 0.95) were successfully established, providing a scientific basis and technical parameters for the evaluation and regulation of fermented pepper flavor quality.
+
+Graphical abstract
+
+Highlights
+
+Flavor compounds in fermented pepper from 32 regions in Hunan were analyzed
+
+A total of 24 free amino acids, 6 organic acids, and 59 volatile compounds were identified
+
+OPLS-DA can effectively separate high-quality fermented peppers from all samples
+
+Flavor fingerprints were successfully established.
+
+Introduction
+
+Fermented pepper (Capsicum annuum L.) is a widely used seasoning in Chinese cuisine, particularly in Hunan province, is valued for its distinctive taste, intensified pungency, and vibrant chromatic stability. However, the family-owned workshops and small-scale enterprises remain a crucial part of the Hunan pepper industry. These tradition processing methods often result in inconsistent flavor profiles that lead to consumer rejection and substantial economic losses, thereby hindering the transition to industrial-scale production. It is therefore essential to establish accurate and objective approach for identifying the optimal flavor characteristics of fermented pepper.
+
+Volatile aroma compounds in fermented pepper play an important role in directly determining consumer preference. In the previous studies on the sensory evaluation, identification and analysis of the volatile in the fermented pepper, electronic nose (E-nose), headspace solid phase microextraction combined with gas chromatography–mass spectrometry (HS-SPME-GC–MS) were considered as powerful analytical. Alcohols, aldehydes, esters, pyrazines, and ketones were found to be the main volatile compounds in fermented pepper. characterized the aroma of fermented pepper using e-nose combined with GC-O-MS, and confirmed that methyl salicylate, linalool, 2-methoxy-3-isobutylpyrazine, and phenylethyl alcohol played an important role in the special flavor of fermented pepper.
+
+During the fermentation process of fresh pepper, numerous chemical changes and transformations of the chemical constituents occurred. Liquid chromatography and high-performance liquid chromatography (HPLC) are the primary methods for analyzing and identifying taste compounds in fermented pepper. The dominant compounds mainly included free amino acids (FAAs), organic acids, and capsaicin. Studies have reported that the umami taste in fermented pepper was influenced by FAAs such as aspartic acid, glutamate, while the sour taste was mainly attributed to organic acids. However, previous studies on fermented pepper have mainly characterized flavor compounds using instrumental techniques, without integrating multi-source data.
+
+Fingerprinting serves as a well-established analytical methodology commonly applied in quality control of foodstuffs. This methodology relies on instrumental data to capture material feature related to the chemical composition. Chromatographic fingerprints offer the possibility to perform both identity and quality assessment of items such as vegetable, oil, and tea. Typically, the fingerprint characteristic of each food product is encapsulated with multi-dimensional data structures, necessitating further multivariate analysis through chemometric methods for comprehensive interpretation.
+
+The aim of this study is to investigate the fingerprint information of high-quality fermented pepper using artificial sensory evaluation, electronic technologies, GC–MS and HPLC followed by chemometric methods including principal component analysis (PCA) and orthogonal partial least squares discriminant analysis (OPLS-DA). The results obtained from this study will contribute to the establishment of quality standards for the fermented pepper industry and provide valuable insights into the key aroma compounds.
+
+Materials and methods
+
+Sample preparation
+
+Fresh peppers (Capsicum annuum L. var. longum, uniform in color and size, free from visible defect and disease) were purchased from the Haijixing wholesale market (Changsha, China). The fresh peppers were washed, drained, chopped, and mixed with 10 % (w/w) edible salt (NaCl). Subsequently, the samples were fermented in different regions of Hunan Province at room temperature for 60 days (as shown in Supplementary Table 1). After fermentation, the samples were transported to the laboratory under low-temperature and subsequently stored at −80 °C for further analysis.
+
+Chemicals and reagents
+
+Lys, Phe, Leu, Trp, Thr, Val, Ile, Met, Tyr, Ser, Gln, Hyp, Ala, Glu, Cit, Sar, Pro, Asp, Asn, Cys, Nva, Gly, His, Arg, methanol, acetonitrile, 1,2-dichlorobenzene (99 %) and C7–C40 n-alkane were purchased in Sigma-Aldrich (St. Louis, MO, USA), and they were all chromatographic grade. Formic acid, malic acid, lactic acid, citric acid, succinic acid, oxalic acid, and tartaric acid were purchased in Tanmo quality inspection technology Co., Ltd. (Changzhou, China), and they were all chromatographic grade. Sodium dihydrogen phosphate was purchased in Merck KGaA. Phosphoric acid (chromatographic grade) was purchased in Tianjin Kemio Chemical Reagent Co., Ltd. (Tianjin, China). All chemicals used were of analytical grade, unless otherwise stated.
+
+Sensory analysis
+
+Traditional artificial sensory analysis
+
+The sensory evaluation panel consisted of 13 trained panelists (7 male and 6 females, aged from 22 to 30) from the School of Food Science and Technology at Hunan Agricultural University. Each panelist had received professional training in the sensory evaluation of chili-based products. The training process was as follows: each evaluator was received 60 h of sensory training to familiarize with the taste and aroma profiles typical of fermented pepper. Fermented pepper sample (10 g) were placed in an unflavored plastic cup for evaluation. Then, panelists were recorded taste and aroma intensity of each attribute on a 10-point. Sensory analysis was conducted in an odor-free room at 25 ± 1 °C. Additionally, water and unsalted crackers were provided to the panelists for palate cleansing, and they were asked to rest between evaluating different sample.
+
+E -tongue analysis
+
+Based on the method described by, a Super Tongue (Intelligent ISENSO, USA) was used for the e-tongue analysis. The system consists of sensor array, signal conditioning system, test platform and application software. In brief, 10 g of fermented pepper samples were homogenized with 100 mL of deionized water for 3 min. The homogenized mixture was then centrifuged at 12000 rmp for 5 min, and the supernatant was filtered through a 0.22 μm water filtration membrane. The acquisition time was 120 s, the cleaning time was 30 s, and the mixing rate was set to 1 r/s.
+
+E-nose analysis
+
+Super Nose (Intelligent ISENSO, USA) equipped with 28 metal oxide sensors and sensitive to different compounds (shown in Supplementary Table 2) as described by with some modifications. Briefly, 8 g of fermented pepper were placed into 40 mL headspace vials and stood at room temperature (25 °C) for 120 min to equilibrate before analysis. The instrument parameters were set as followed: sample pretreatment time of 10 s, measurement time of 40 s, flushing time of 60 s at rate of 3.0 L/min, and injection flow rate of 1.0 L/min.
+
+Free amino acids (FAAs) and organic acids (OAs) analysis
+
+The chromatographic separations were performed using 1260 HPLC system (Agilent, USA) equipped with a Prevail C18 column (4.6 mm × 250 mm, 5 μm, Agilent, USA).The analysis of FAAs was modified according to the method reported by. 1 g sample were homogenized with 5 mL of HCl (0.01 mol/L) and then kept in water bath for 15 min at 70 °C. Then the mixture was centrifuged at 12000 rpm at 4 °C for 5 min (Heraeus MultifugeX1R, Thermofisher, Waltham, USA), the supernatant was brought to 10 mL with HCl and the supernatant was filtered through a 0.22 μm water filtration membrane. The mobile phase was composed by 40 mmol/L sodium dihydrogen phosphate (eluent A) and acetonitrile/methanol/water = 45/45/10 (eluent B). Gradient elution was performed according to the following steps: isocratic 100 %A for 1 min, from 100 %A to 46 %A by linear gradient in 23 min, washing step at 0 %A (100 %B) and reconditioning. Flow rate was set at 1.0 mL/min, and the column temperature was 30 °C.
+
+Based on the method described by, HPLC was used for the OAs analysis. Briefly, 3 g sample were homogenized with 20 mL ultrapure water and then kept in water bath for 20 min at 75 °C. Then the mixture was centrifuged at 10000 rpm at 4 °C for 5 min (Heraeus MultifugeX1R, Thermofisher, Waltham, USA), the supernatant was brought to 50 mL with ultrapure water and the supernatant was filtered through a 0.22 μm water filtration membrane. The mobile phase was composed by 0.1 % phosphoric acid aqueous solution (eluent A) and methanol (eluent B). Gradient elution was performed according to the following steps: 97 %A for 10 min, from 97 % A to 0 % A by linear gradient in 12 min, washing step at 0 %A (100 %B) for 17 min and then from 0 % A to 97 %A for 25 min. Flow rate was set at 1.0 mL/min, and the column temperature was 40 °C.
+
+GC–MS analysis
+
+The volatile compounds were determined as described by. 2 g sample were homogenized with 3 mL ultrapure water and 1,2-dichlorobenzene (10 mg/L, 200 μL, internal standard) were transferred into a 20 mL headspace vial with a lid. After the vial was preheated at 70 °C for 15 min. GC–MS (QP 2010 PLUS, Shimadzu, Japan) combined with a Rtx-5MS capillary column (30.0 m × 0.25 mm × 0.25 μm, Shimadzu Co., Kyoto, Japan) and the SPME fiber (50/30 μm DVB/CAR/PDMS, Sigma-Aldrich, Inc., Bellefonte, PA, USA) was used for flavor analysis. For GC system, the initial column temperature was 50 °C, then increased with the rate of 4 °C/min to 180 °C and held for 4 min, followed by a second increase to 250 °C at a rate of 6 °C/min and held for 1 min. The carrier gas (99.999 % research grade helium) flow was 1.0 mL/min and the injector temperature were set as 250 °C. For MS system, ion source temperature was 200 °C and the interface temperature of 220 °C with the solvent delay time of 2 min.
+
+Establishment of fingerprint
+
+The characteristic common peaks of the fingerprint data were identified using Similarity Evaluation System for the Chromatographic Fingerprint of Traditional Chinese Pharmacopoeia Committee (Version 2012; Chines Pharmacopoeia Commission, Beijing, China). The raw chromatographic data of 32 fermented peppers were exported from Chromeleon software in AIA format and imported into the Similarity Evaluation System for analysis.
+
+Statistics analysis
+
+The results from FAAs and OAs analysis were analyzed using Microsoft Excel 2021 statistical software for Windows 10 (Microsoft Corporation, USA) and IBM SPSSS Statistics (SPSS Inc., Chicago, USA), SIMCA14.1 software (Umetrics, Sweden). The sensory analysis data were analyzed by OriginPro (OriginLab Corporation, Northampton, MA, USA). PCA was performed using the OmicStudio tools at https://www.omicstudio.cn/tool. The fingerprinting of FAAs, OAs and volatile compounds in samples were established using the similarity evaluation system of chromatographic fingerprint of Chinese Pharmacopoeia Committee (Version 2012; Chines Pharmacopoeia Commission, Beijing, China).
+
+Results and discussion
+
+Sensory evaluation towards the quality of fermented peppers
+
+The sensory quality grades of all samples were presented in Supplementary Table 3. Based on the human sensory evaluation, 15 samples with the high sensory quality were initially selected as representative high-quality fermented peppers, with significant difference in sensory attributes (P < 0.95) (ranked 1–15: S21, S18, S20, S10, S32, S25, S15, S9, S27, S11, S19, S14, S1, S23, S8). These samples were further subjected to e-nose and e-tongue analysis to obtain an objective characterization of their aroma and taste attributes, thereby complementing human sensory evaluation and providing a more comprehensive understanding of their flavor profiles.
+
+(A) Radar diagram of fermented pepper e-tongue intensity; (B) PCA for e-tongue and (C) Radar diagram of fermented pepper e-nose intensity; (D) E-nose analysis data of 15 high-quality fermented cayenne pepper samples.
+
+Fig. 1
+
+E-tongue analysis found that significant difference in umami and sourness among the 15 high sensory quality samples as shown in Fig. 1A. The differences in umami and sourness intensity illustrated that FAAs and OAs compounds in fermented pepper might play an important role in sensory quality. In addition, principal component analysis (PCA) was applied to reduce the dimensionality of the complex e-nose data and to highlight differences among the samples. PC1 and PC2 contributed 98.91 % and 0.74 % of the variance, respectively, effectively capturing the major differences in taste profiles (Fig. 1B). However, sample S11 derived from the overall trend, as exhibited a relatively high sourness intensity (4.0) but a notably low umami response (<1.5). This imbalance between excessive acidity and insufficient umami may contribute to an overall inferior taste profile.
+
+Similarly, e-nose analysis showed distinct difference in sensor responses among these samples, particularly on sensors 2, 3, 16 and 17, which were associated with aromatic compounds such as alcohols, organic acids, and aldehydes (Fig. 1C) and may be different fermentation regions or microbial communities affected the generation. PCA of the e-nose data indicated that PC1 and PC2 accounted for 96.09 % and 2.84 % of the variance, respectively, effectively distinguishing the volatile profiles of the samples (Fig. 1D). Most high-quality samples clustered together, however, sample S14 stood out with distinct volatile characteristics that separated it from the main group.
+
+Taken together, the combined e-tongue and e-nose PCA results highlighted that while most high sensory quality fermented peppers shared similar taste and aroma characteristics, individual samples such as S11 and S14 deviated markedly from the cluster due to imbalances in taste attributes or unique volatile profiles. This finding underscored the complexity of sensory quality, subtle differences in flavor-related compounds can result in distinct sensory identities. Therefore, sample S1, S8, S9, S10, S15, S18, S19, S20, S21, S23, S25, S27, and S32 were selected as representative high-quality fermented peppers for subsequent experiments.
+
+FAAs compounds and characteristic fingerprint of fermented peppers
+
+Statistical analysis and free amino acid fingerprint construct of the FAAs. (A) OPLS-DA plot. (B) Heatmap of FAAs compounds in high-quality fermented peppers. (C) Chromatographic profiles of FAAs of high-quality fermented peppers (1, Asp, 2, Glu, 3, Asn, 4, Gln, 5: His, 6: Arg, 7: Val, 8: Hyp). (D) Similarity levels of the chromatographic profiles.
+
+Fig. 2
+
+A total of 24 FAAs were detected in all fermented pepper samples (Supplementary Table 4), which could be classified into umami amino acids (Asp, Gln, Asn, and Glu), sweet amino acids (Thr, Ser, Gly, Ala, and Pro), bitter amino acids (Val, Met, Ile, Leu, Tyr, Phe, His, Lys, Arg, and Trp), and tasteless amino acids (Cit, Cys, Nva, Hyp, and Sar). To verify the sensory quality differentiation of the fermented pepper samples, the orthogonal partial least squares discriminant analysis (OPLS-DA) was performed. The model demonstrated a satisfactory R2Y value of 0.874 and a Q2 value of 0.796, confirming its ability to distinguish high-quality fermented pepper samples from others, as shown in Fig. 2A. Among them, Asn exhibited the highest concentration across the samples, while Glu and Gln were also present at relatively elevated levels, consistent with the findings of, as shown in Fig. 2B. Asn was primarily known as a precursor of Maillard reactions under thermal processing. However, during fermentation, it also acted as an important nitrogen source and may indirectly contribute to the formation of characteristic aroma-active compounds. Glu served as a major determinant of umami perception. Glutathione amide can be converted into glutamic acid through microbial metabolism, thereby reinforced the savory attributes of fermented peppers. Overall, these FAAs were involved in nitrogen metabolism and played a pivotal role in shaping the flavor quality of the fermentation products.
+
+Standard content of free amino acids in high-quality fermented peppers.
+
+Table 1	 	
+
+	Asp	Glu	Asn	Gln	His	Arg	Val	Hyp	 	RT (min)	2.179	4.529	7.053	8.208	8.54	10.245	14.721	19.175	 	Standard content (mg/g)	0.31 ± 0.08	0.53 ± 0.09	2.06 ± 0.44	1.19 ± 0.23	0.16 ± 0.03	0.68 ± 0.09	0.39 ± 0.07	0.31 ± 0.07	 	
+
+The fingerprints of high-quality fermented pepper samples were established using the Similarity Evaluation System for Chromatographic Fingerprint of Traditional Chinese Medicine, providing a crucial basis for quality control. Peaks with relatively higher areas that consistently appeared across all HPLC chromatograms were regarded as “common peaks”, representing the characteristic compounds of the samples (Fig. 2C). The cosine similarity values were all greater than 0.980 demonstrated that the fingerprint profiles effectively reflected the FAA characteristics of high-quality fermented peppers, which were primarily composed of Asp, Glu, Asn, Gln, His, Arg, Val, and Hyp (Fig. 2D). Importantly, the analysis revealed that, despite being produced in different locations, the quality of traditionally fermented peppers was consistently defined by a specific FAAs pattern. The strong correlation coefficients (> 0.916) confirmed the high overall similarity among samples, while minor variations observed were likely attributable to differences in microflora and environmental conditions at each production site. Among them, S18, S20, and S21 exhibited the highest congruence in both cosine similarity and correlation coefficient, indicating that these samples represent the most typical fermentation outcomes. Consequently, their FAAs were proposed as the benchmark for high-quality fermented peppers. The standard content ranges derived from these representative samples (Table 1) provide a scientifically grounded reference for quality evaluation, highlighting the robust and reproducible core pattern that defines superior fermented peppers within the natural variability of traditional production.
+
+OAs compounds and characteristic of fermented peppers
+
+Statistical analysis and organic acid fingerprint construct of the organic acids. (A) OPLS-DA plot. (B) VIP plot. (C) Chromatographic profiles of organic acids of high-quality fermented peppers (1, oxalic acid, 2, tartaric acid, 3, malic acid, 4, lactic acid, 5: citric acid, 6: succinic acid). (D) Similarity levels of the chromatographic profiles.
+
+Fig. 3
+
+A total of six organic acids were detected in all fermented peppers, including oxalic acid, tartaric acid, malic acid, lactic acid, citric acid, and succinic acid (Supplementary Table 5). To assess the influence of these compounds on sensory quality, OPLS-DA was performed, yielding R2Y and Q2 values of 0.878 and 0.71, respectively, which indicated effective separation between the high-quality and normal groups (Fig. 3A). Based on the variable importance in projection (VIP) values (Fig. 3B), lactic acid and citric acid were identified as key factors impacting sensory grade. These organic acids not only influence flavor but also play a role in inhibiting the growth of undesirable microorganisms, thereby contributing to the preservation and safety of the fermented product. Moreover, lactic acid was known to enhance the freshness of fermented foods, while citric acid and malic acid contributed to the coordination of the sour taste. The interaction of these organic acids with other compounds may further enhance the complexity of the flavor profile.
+
+Standard content of organic acids in high-quality fermented peppers.
+
+Table 2	 	
+
+	Oxalic acid	Tartaric acid	Malic acid	Lactic acid	Citric acid	Succinic acid	 	RT (min)	2.711	3.194	3.739	4.456	5.634	6.499	 	Standard content (mg/g)	0.88 ± 0.31	0.80 ± 0.46	1.39 ± 0.11	5.07 ± 0.56	9.52 ± 0.74	1.67 ± 0.52	 	
+
+The characteristic chromatographic fingerprint of the high-quality samples was established using standard references compounds (Fig. 3C). Similarity analysis showed that all samples shared a high degree of consistency, with cosine similarity values above 0.944 and correlation coefficients exceeding 0.947, as shown in Fig. 3D. Notably, samples with higher sensory scores exhibited similarity values ranging from 0.95 to 1.0, suggesting that a relatively stable organic acid composition was an important feature of high-quality fermented peppers. The standard content ranges of these acids derived from the high-quality samples were presented in Table 2.
+
+Volatile compounds and characteristic fingerprint of fermented pepper
+
+Information on the volatile fingerprint of fermented peppers. (A) Heatmap of volatile compounds in high-quality fermented peppers. (B) Chromatographic profiles of VOCs of high-quality fermented peppers. (C) Similarity levels of the chromatographic profiles.
+
+Fig. 4
+
+A total of 59 volatile compounds were identified in the high-quality fermented pepper samples, including 16 alcohols, 3 phenols, 21 esters, 3 ketones, 5 acids, 3 aldehydes, 1 ether, 1 pyrazine, 5 aromatic hydrocarbons, 6 alkenes, as listed in Supplementary Table 6. As shown in Fig. 4A, different colors represented varying levels of the volatile compounds. The aroma profiles of the sample S20 and S21, as well as S18 and S19, were similar and closely aligned with the results of e-nose analysis. In contrast, S1, S15, and S17 exhibited lower levels of volatile compounds, suggested that environmental conditions significantly influenced the final flavor characteristics of the fermented peppers.
+
+The volatile fingerprint of high-quality fermented pepper samples were established based on the retention time and peak area of each volatile compounds (Fig. 4B). As shown in Fig. 4C, similarity analysis revealed ranging from 0.920 to 0.997, indicating that the volatile profiles among samples were highly consistent. After peak alignment, thirteen characteristic peaks with relatively high intensities were identified as representative volatiles of high-quality samples. These compounds included tetrahydro lavandulol, styrene, ethyl nonanoate, isopentyl valerate, 2-methoxy-3-isobutylpyrazine, ethyl (E)-4-Decenoate, ethyl decanoate, β-elemene, myristaldehyde, n-pentyl decanoate, n-pentadecanal, phenethyl alcohol, and α-Ionone.
+
+Standard content of volatile compounds in high-quality fermented peppers.
+
+Table 3	 	
+
+Volatile compounds	RT (min)	Concentration (μg/kg)	 	Styrene	6.199	3.32 ± 0.87	 	Tetrahydro Lavandulol	9.307	0.92 ± 0.68	 	Isopentyl Valerate	11.781	1.61 ± 0.89	 	2-Methoxy-3-isobutylpyrazine	13.369	2.37 ± 0.63	 	Phenethyl alcohol	13.717	16.89 ± 1.59	 	Ethyl Nonanoate	16.868	108.32 ± 39.48	 	Ethyl (E)-4-Decenoate	20.68	27.89 ± 7.22	 	Ethyl Decanoate	21.966	52.36 ± 25.17	 	α-Ionone	24.954	14.52 ± 0.23	 	β-Elemene	23.265	12.63 ± 7.22	 	Myristaldehyde	28.553	30.89 ± 12.86	 	n-Pentyl Decanoate	29.55	15.08 ± 9.05	 	n-Pentadecanal	31.189	10.89 ± 3.74	 	
+
+Among them, phenylethyl alcohol could be formed through two pathways: benzene acetaldehyde/phenethylamine route and trans-cinnamic acid/phenyl lactate was associated with pleasant floral notes in fermented peppers. Ethyl (E)-4-decenoate, ethyl nonanoate and isopentyl valerate were produced via the esterification between alcohols and acids, contributing fruity and floral aromas that often signal maturity and fermentation completeness. In particular, ethyl (E)-4-decenoate was identified as a key compound that added depth and richness of the samples, characterized by “fruity” and “soy sauce-like” notes. Additionally, α-ionone (floral and fruity aroma) was derived from the oxidative degradation of β-carotene during the curing process of pepper, further enriching the overall aroma profile of the fermented peppers. The standard content ranges of these volatile compounds derived from the high-quality samples were presented in Table 3. These results demonstrated the potential of chromatographic fingerprinting to evaluate the compositional stability of fermented peppers. Furthermore, the characteristic volatile fingerprint was subsequently constructed to assess the similarity and homogeneity of volatile profiles, providing a reliable basis for aroma quality control in fermented pepper production.
+
+Interactions among non-volatile and volatile compounds
+
+The flavor quality of fermented pepper was not determined by any single class of compounds but the combined contributors of both non-volatile and volatile compounds. FAAs can modulate the binding state and volatilization behavior of aroma molecules by forming non-covalent interactions with esters and alcohols (such as hydrogen bonding and van der Waals forces), thereby altering aroma intensity and overall sensory perception. OAs can affect the solubility, stability and release rate of volatile compounds by modulating ionizing states, electrostatic interactions, and the polarity and pH of matrix, and under certain conditions may form weak complexes with specific volatiles or participate in esterification reactions, thereby directly influencing aroma presentation. When FAAs and OAs coexisted, their combined interactions with aroma molecules such as hydrophobic interaction, ion dipole attractions can further modulate the release of volatile compounds. In addition, FAAs and OAs served as key precursors in Maillard reactions, Strecker degradation, and esterification pathways, variations in their concentrations may alter the metabolic routes of aroma formation and consequently affect the synthesis or degradation of volatile compounds. Therefore, although non-volatile components did not directly generated aroma in fermented peppers, they exerted a profound regulatory influence on aroma quality by shaping the physicochemical environment, modulating aroma-release behavior, and participating as key precursors in aroma-formation pathway.
+
+Conclusions
+
+In conclusion, this study identified 8 key FAAs, 2 key organic acids, and 13 characteristic volatile compounds that effectively distinguished high-quality fermented peppers. The OPLS-DA results were highly consistent with human sensory evaluations, confirming the reliability of the model. Furthermore, a characteristic fingerprint of high-sensory-quality fermented peppers was successfully established, provided a multidimensional quality assessment framework for flavor quality evaluation and control. These findings not only offer chemical benchmarks for industrial standardization but also enable rapid quality screening and authenticity assessment in fermented pepper production. Further work could focus on elucidating how fermentation conditions and microbial communities influence the formation of key flavor compounds, as well as clarifying the interaction mechanisms between non-volatile and volatile compounds in fermented peppers, thereby deepening our understanding of flavor development mechanisms and supporting the standardized and high-quality production of fermented pepper products.

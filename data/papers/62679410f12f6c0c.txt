@@ -1,0 +1,119 @@
+Skip to main content
+Advertisement
+[image]
+[image]
+Log in
+Menu
+Find a journal Publish with us Track your research
+Search
+ Saved research
+ Cart
+1. Home 
+2. Journal of Food Science and Technology 
+3. Article
+Emission of volatile organic
+compounds from yellow onion
+(Allium cepa L.) bulbs during
+storage
+•  Original Article
+
+•  Published: 06 May 2019
+•  Volume 56, pages 2940–2948, (2019)
+•  Cite this article
+Save article
+View saved research
+[image] Journal of Food Science and Technology Aims and scope 
+Submit manuscript 
+•  Aimei Wang1,
+•  Alexandru Luca1 &
+•  Merete Edelenbos
+  ORCID: orcid.org/0000-0001-7638-35011 
+•  
+903 Accesses
+•  
+18 Citations
+•  
+1 Altmetric
+•  Explore all metrics 
+Abstract
+Fresh onions (Allium cepa L.) emit volatile organic compounds (VOCs)
+naturally in very low concentrations. The aim of the present study was to
+determine the emission rate of low-boiling VOCs from healthy and
+naturally infected onion bulbs at 4, 15, and 25 °C and to evaluate the
+applicability of the VOC method to monitor quality changes during
+
+12 weeks of storage of two cultivars (‘Hystand’ and ‘Hoza’) of yellow
+onions. VOCs were extracted from the headspace of bulbs by solid
+phase micro-extraction (SPME) up to 5 times during storage and
+analyzed by gas chromatography–mass spectrometry (GC–MS). A total
+of twenty-nine compounds were measured and twenty-seven of these
+were identified while thirteen were reported for the first time from yellow
+onion bulbs. Acetone (0.10–18.0 nmol kg−1 day−1), dimethyl disulfide
+(0.12–18.9 nmol kg−1 day−1) and hexanal (0.05–4.40 nmol kg−1 day−1)
+were among the most abundant volatiles emitted from healthy bulbs. The
+concentration of these compounds as well as the total volatiles
+decreased with time in storage. However, microbial infection resulted in
+higher emission of propene, carbon disulfide, isoprene, pentane, 2-
+methylfuran, 3-methylfuran, 1-propenethiol, hexane, and methyl propyl
+sulfide, indicating that VOC emission may be used as an indicator to
+monitor natural senescence and decay of stored onion bulbs.
+ This is a preview of subscription content, log in via an institution 
+to check access.
+Access this article
+Log in via an institution 
+Subscribe and save
+ Springer+
+from £29.99 /Month
+
+•  Starting from 10 chapters or articles per month
+•  Access and download chapters and articles from more than 300k
+books and 2,500 journals
+•  Cancel anytime
+View plans 
+Buy Now
+Buy article PDF £ 29.95
+Price includes VAT (United Kingdom)
+Instant access to the full article PDF.
+Institutional subscriptions 
+Fig. 1
+[image]
+Fig. 2
+[image]
+Similar content being viewed by others
+[image]
+Monitoring the volatile language of fungi using gas
+chromatography-ion mobility spectrometry
+Article Open access 06 March 2021
+
+[image]
+Biochemical, antioxidant properties and antimicrobial
+activity of different onion varieties in the Mediterranean
+area
+Article 24 January 2019
+[image]
+Volatile organic compounds activities of Trichoderma
+species isolated from olive grove soil against the wilt
+pathogen, Verticillium dahliae
+Article 01 March 2024
+Explore related subjects
+Discover the latest articles, books and news in related subjects,
+suggested using machine learning.
+•  Gas chromatography
+•  Inorganic LEDs
+•  LED
+•  Olfactory bulb
+•  Organic LEDs
+•  Dangerous Chemical Goods
+•  Bioactive Compounds in Allium Crop Systems
+
+Abbreviations
+CO2 :
+Carbon dioxide
+LB:
+Lysogeny broth
+N2 :
+Nitrogen
+O2 :
+Oxygen
+PDA:
+Potato dextrose agar

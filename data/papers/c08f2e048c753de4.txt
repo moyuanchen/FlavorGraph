@@ -1,0 +1,857 @@
+1
+Journal of Oleo Science
+Copyright ©2024 by Japan Oil Chemists’ Society
+J-STAGE Advance Publication date : April 5, 2024
+doi : 10.5650/jos.ess23253
+J. Oleo Sci.
+Effect of Dehulling Pretreatment on the Flavor of 
+Sesame Paste
+Ming Yang, Lixia Hou＊, Yifan Dong, Bingkai Wang, Huamin Liu, and Xuede Wang
+College of Food Science and Technology, Henan University of Technology, Zhengzhou 450001, CHINA
+1  Introduction
+Sesame paste（SP）is a widely appreciated condiment 
+known for its distinctive flavor and nutritional richness
+1）. 
+However, the outer hull of traditional sesame seeds, which 
+contains high levels of harmful oxalic acid and indigestible 
+fiber, can affect the aroma and taste of sesame paste
+2）. On 
+the contrary, dehulled sesame seeds offer potential advan-
+tages in terms of flavor and sensory attributes.
+Recent years have witnessed a growing focus on the 
+study of food aroma and its impact on consumer percep-
+tion. Aroma plays a pivotal role in shaping consumer pref-
+erences and is a critical determinant of the overall sensory 
+experience and palatability of a food product
+3）. A variety of 
+highly sensitive, selective, and efficient techniques and 
+corresponding methods for the identification of odor-active 
+substances, such as solvent-assisted flavor evaporation
+（SAFE）, gas chromatography-olfactory-mass spectrometry
+（GC-O-MS）, odor activity value（OAV）, and analysis of 
+flavor dilution（AEDA）, have been widely applied to white 
+wine
+4）, sesame oil
+5）, and vegetable
+6）. In this study, SAFE 
+was used to extract volatiles from sesame paste to provide 
+data support for the aroma analysis of sesame paste. Al-
+though important odorants can be extracted and identified 
+through the concepts described above, sensory evaluation 
+can provide valuable information for understanding con-
+＊Correspondence to: Lixia Hou, College of Food Science and Technology, Henan University of Technology, Zhengzhou 450001, 
+Henan, CHINA
+E-mail: hou1269@126.com
+ORCID ID: https://orcid.org/0000-0001-7728-1478
+Accepted January 21, 2024 (received for review December 7, 2023)
+Journal of Oleo Science ISSN 1345-8957 print / ISSN 1347-3352 online
+https://www.jstage.jst.go.jp/browse/jos/　　https://mc.manuscriptcentral.com/jjocs
+sumer preferences and perceptions, providing a window 
+into the sensory attributes that influence a product
+7）. 
+However, to date, studies have only reported on the identi-
+fication of concentrations of odor-active compounds in 
+sesame paste using the techniques described above. Or-
+thogonal partial least squares discriminant analysis（OPLS-
+DA）combined with variable importance in the projection
+（VIP）has not been proposed to characterize the significant 
+differences in aroma profiles between sesame paste（SP）
+and dehulled sesame paste（DSP）. OPLS-DA, in combina-
+tion with VIP, is a powerful multivariate statistical tech-
+nique that efficiently reduces high-dimensional data, pre-
+serving class-discriminatory information and aiding in the 
+selection of relevant features for interpretable class dis-
+crimination and feature selection.
+In this paper, we used GC-O-MS to identify and quantify 
+key odor actives in SP and DSP by combining AEDA and 
+OAV to explore their evolutionary patterns before and after 
+dehulling. In addition, VIP and OPLS-DA simulated the dif-
+ference in key odor-active compounds that confer aromatic 
+odor to SP and DSP. This study will contribute to under-
+standing the different aroma characteristics of SP and DSP, 
+providing a valuable reference for the industry.
+Abstract: Gas chromatography-olfactory-mass spectrometry (GC-O-MS) combined with Aroma Extract 
+Dilution Analysis (AEDA) were employed to characterize the key odor-active compounds in sesame paste 
+(SP) and dehulled sesame paste (DSP). The AEDA results revealed the presence of 32 and 22 odor-active 
+compounds in SP and DSP, respectively. Furthermore, 13 aroma compounds with FD ≥ 2, OAV ≥ 1, and VIP 
+≥ 1 were identified as key differential aroma compounds between SP and DSP. Specifically, compounds such 
+as 3-methylbutyraldehyde (OAV = 100.70-442.57; fruity), 2-methylbutyraldehyde (OAV = 106.89-170.31; 
+almond), m-xylene (FD = 16; salty pastry), and 2,5-dimethylpyrazine (FD = 8-16; roasted, salty pastry) 
+played an important role in this differentiation. Additionally, the dehulling process led to increased 
+fermented, sweet, green, and nutty aroma notes in DSP compared to the more pronounced burnt and 
+roasted sesame aroma notes in SP. Our findings offer a theoretical foundation for the regulation of sesame 
+paste aroma profiles.
+Key words: sesame paste, dehulled, aroma difference, sensory evaluation, AEDA 
+
+M. Yang, L. Hou, Y. Dong et al.
+J. Oleo Sci.
+2  Material and Methods
+2.1  Materials and reagents
+White sesame seeds（Zhuzhi 22）were supplied by 
+Minxing Agricultural Technology Co., Ltd.（Zhumadian, 
+Henan）, and stored at 4℃ until analysis.
+Dichloromethane was sourced from Comel Chemical Co., 
+Ltd.（Tianjin, China）, while the n-alkane solution（C5–C30）
+was purchased from Agilent Technology Co., Ltd.（Califor-
+nia, USA）. All the chemicals used in this study were of high 
+purity（≥ 95％）.
+2.2  Preparation of SP
+Sesame seeds（500 g）and dehulled sesame seeds（500 g）
+were washed with water and then roasted separately in 
+batches at the temperature of 175℃ for 40 minutes using 
+an electric frying pan（ENG002, Weihai Hanjiang Food Co. 
+Ltd, Shandong）, respectively. The seeds were cooled to 
+room temperature after roasting. Subsequently, the sesame 
+seeds were ground into a paste using a colloid mill
+（Dongchen JM-L80, Dongchen Fluid Equipment Co. Ltd, 
+Zhengzhou, Henan）. And stored at －20℃ for further anal-
+ysis.
+2.3  Extraction of volatile components by SAFE
+The extraction method used was slightly modified from 
+the procedure described by
+5）. 15 g of SP sample was accu-
+rately weighed and mixed with 150 mL of dichloromethane 
+and 150 μL of 4-nonanol solution（1 mg/mL）. The mixture 
+was then shaken at 30℃ and 130 rpm/min for 10 hours. 
+After shaking, the mixture was centrifuged（4000 rpm, 15 
+min）, with the supernatant was collected and extracted. 
+The extracts were stored at －24℃ for 12 hours. Subse-
+quently, the extract volume was concentrated to 5 mL 
+using a Wechsler column and further reduced to 1.3 mL by 
+blowing nitrogen. The concentrated extract was then fil-
+tered through a 0.22 μm organic filter membrane and 
+transferred to a gas phase vial.
+2.4  GC-O-MS analysis
+The study performed GC-O-MS analysis using an Agilent 
+7890B/5977 GC-MS system（Agilent Technologies Inc., 
+Shanghai, China）, which operated in the electron ioniza-
+tion mode（70 eV, ion source temperature 230℃）over the 
+33–350 m/z full-scan mode. The volatiles were separated in 
+an HP-5MS column（30 m×0.25 mm×0.25 μm; Agilent 
+Technologies Inc., Shanghai, China）with helium being the 
+carrier gas at 1.8 mL/min. The GC oven temperature 
+program was established as follows: initially held at 40℃ 
+for 5 minutes, then increased to 130℃ at a rate of 3℃/min
+（held for 5 minutes）, and finally increased to 250℃ at a 
+rate of 10℃/min（held for 5 minutes）. The effluent was 
+split equally between the MS and an olfactory detection 
+port（ODP, Gerstel, Mülheim, Germany）in a 1:1（V:V）. The 
+temperatures of the GC inlet, the quadrupole, and the ODP 
+were set at 250℃, 150℃, and 280℃, respectively.
+All volatiles were compared with their mass spectra with 
+the National Institute of Standards and Technology（NIST）
+17 database. Retention indices（RI）of volatiles were ob-
+tained by running a series of n-alkanes（C5-C30）. Addition-
+ally, aroma perception and description were conducted by 
+a trained panel（2 males and 1 female）using ODP.
+2.5  AEDA
+Concentrated extracts of DSP and DSP were diluted in a 
+ratio of 1:2（v:v）. The dilution series was subsequently ana-
+lyzed using GC-O-MS, as described earlier. The aroma 
+flavor dilution factor（FD）was determined to be the highest 
+dilution at which it could be detected by smell. The analy-
+sis of SP and DSP involved three experienced panelists, 
+with each evaluation conducted three times to prevent the 
+potential omission of odor-active compounds.
+2.6  Calculation of OAVs
+The OAV of a compound was determined by calculating 
+the ratio of its concentration in SP and DSP to its odor 
+threshold（OT）in oil. The OT of each compound could be 
+obtained from the relevant literature.
+2.7  Determination of the aroma profile
+A trained panel（5 men and 7 women, aged 24 to 26 
+years）from Henan University of Technology conducted the 
+sensory evaluation of the DSP and SP samples. Each evalu-
+ator had at least one year of experience in sensory evalua-
+tion of sesame oil, SP, and other food products. To ensure 
+consistency, the samples（15 g）were balanced（35℃, 0.5 h）
+to spread the aroma evenly. Each sample was assigned a 
+random three-digit code for unbiased identification. The 
+panel scored the samples using a 9-point interval scale（0＝
+weak and hardly detected; 9＝extremely strong）. Sensory 
+tests were conducted in individual booths within a specially 
+designed testing room, meeting the requirements of ISO 
+8589:2007 for a controlled and consistent testing environ-
+ment.
+2.8  Statistical analysis
+The experiments were carried out three times. Statistical 
+analysis was performed using one-way ANOVA analysis（p
+＜0.05）by the SPSS 26.0（International Business Machines 
+Corporation, New York, USA）. The OPLS-DA analysis of 
+GC-MS data was conducted using SIMCA 14.1 software
+（Umetrics, Umeå, Sweden）. In the OPLS-DA model, R
+2 and 
+Q
+2 represent the developed and predicted abilities of the 
+model, respectively. The closer these two parameters are 
+to 1, the better the performance of the model.
+
+Effect of Dehulling Pretreatment on the Flavor of Sesame Paste
+J. Oleo Sci.
+3  Results and Discussion
+3.1   Comparison of aroma characteristics between SP 
+and DSP
+In Fig. 1, it could be observed that in SP, the roasted 
+sesame aroma was perceived as strong, while the roasted 
+nutty and burnt aromas were perceived as moderate. 
+Sweet, green, and fermented aromas were perceived as 
+weak. In contrast, DSP exhibited a strong roasted sesame 
+aroma, moderate roasted nutty and fermented aromas, and 
+weak sweet, green, and burnt aromas. The grinding process 
+of dehulled sesame seeds into a paste after dehullation re-
+sulted in the development of the roasted sesame aroma in 
+DSP and contributed to an increase in fermented, sweet, 
+green, and roasted nutty aromas, as well as a decrease in 
+the overall burnt aroma in the sensory profile of SP. 
+3.2   Comparison of aroma-active compounds in SP and 
+DSP
+As shown in Table 1, a total of 35 aroma-active com-
+pounds were identified by GC-O-MS analysis. SP contains 
+32 aroma-active compounds, including 14 pyrazines, 4 al-
+dehydes, 3 pyrroles, 2 alkenes, 2 phenols, 2 ketones, 2 
+esters, 1 benzene compound, 1 alkane compound, and 1 
+furan compound. In contrast, the DSP contains 23 aroma-
+active compounds, consisting of 8 pyrazines, 5 aldehydes, 2 
+alkenes, 2 esters, 1 pyrrole, 1 phenol, 1 benzene com-
+pound, 1 thiazole compound, 1 alkane compound, and 1 
+furan compound. Figure 2 presents a heatmap that illus-
+trates the relative concentration differences between the 
+SP and DSP. Both of them had the highest content of het-
+erocyclic compounds, including pyrazines, pyrroles, furans, 
+and thiazoles. Figure S1 and Table S1 include the GC-MS 
+raw charts of SP and DSP, with each peak attributed to 
+each labeled aromatic compound.
+Heterocyclic compounds are a class of active aromatic 
+substances found in various foods, significantly impacting 
+the flavor and quality of these foods
+8）. Pyrazines exhibited 
+various aroma characteristics in both SP and DSP, particu-
+larly contributing to the roasted sesame, nutty, and salty 
+aromas. In particular, 2-ethyl-5-methylpyrazine, 2,3-di-
+methyl-pyrazine, ethyl-pyrazine, 5H-5-methyl-6,7-dihydro-
+cyclopenta-pyrazine, 2,3-diethyl-5-methyl-pyrazine, and 
+1,4-diazine were exclusively detected in SP. Compounds 
+like 2,5-dimethylpyrazine, 2-methylpyrazine, trimethyl-
+pyrazine, 2-ethyl-6-methylpyrazine, and 2-ethyl-5-methyl-
+pyrazine could result from Maillard reactions between 
+glucose and amino acids such as lysine, arginine, and histi-
+dine, while ethyl pyrazine has been reported as a product 
+of the Maillard reaction between glucose and serine
+5）. 
+3-ethyl-2,5-dimethyl-pyrazine could be derived from the 
+degradation of L-ascorbic acid and glycine
+9）. 2-（3-Methyl-
+butyl）-3,5-dimethylpyrazine and pyrazine were newly 
+identified aroma-active compounds, while 2,3-dimethyl-
+pyrazine, 2,6-diethyl-pyrazine, 2,3-diethyl-5-methyl-pyr-
+azine, 5H-5-methyl-6,7-dihydrocyclopenta-pyrazine, and 
+3,5-diethyl-2-methyl-pyrazine have been previously detect-
+ed in sesame oil
+5）and peanut oil
+10）. Other heterocyclic aro-
+matic compounds, such as pyrroles, thiazoles, and furans, 
+were found in DSP, with only one pyrrole compound（2-
+acetyl pyrrole）detected, while thiazoles were absent in SP. 
+The presence of 2-pentylfuran in both SP and DSP, impart-
+ing a salty pastry aroma, was attributed to lipid oxidation 
+reactions during sesame heat processing
+5）.
+The smoky aroma in both SP and DSP was mainly attrib-
+uted to the presence of guaiacol, sesamol, 5-ethenyl-2-me-
+thoxy-phenol, 3-methyl-2-butanone, and isophorone. Guai-
+acol imparted a smoky flavor and was exclusively detected 
+in SP, it also contributed to the flavor of tomatoes
+11）. 
+Sesamol, found only in SP, added roasted and burnt 
+aromas. It was a lignin degradation product and a vital aro-
+matic component, as well as a natural antioxidant in 
+sesame oil
+12）. 5-Ethenyl-2-methoxyphenol was first detect-
+ed in DSP, where it contributed to the smoky aroma of DSP. 
+3-methyl-2-butanone and isophorone were not detected in 
+DSP, they provided burnt notes and had previously been 
+quantified in yellow passion fruit juice
+13）and saffron
+14）.
+Benzaldehyde was only detected in DSP. Benzaldehyde 
+and phenylacetaldehyde contributed to steamed rice and 
+flowery aromas, respectively. Both of them were products 
+of the Strecker reaction during the degradation of phenyl-
+alanine
+15）. 3-methylbutyraldehyde imparted a fruity aroma 
+and was primarily generated by thermal degradation of 
+lipids and the Maillard reaction
+16）. 2-methylbutyraldehyde, 
+with its almond flavor, served as a flavor enhancer
+17）. Al-
+pha-ethylidene-phenylacetaldehyde provided a nutty 
+aroma. The concentration of aldehyde compounds in DSP 
+was notably higher than in SP. The observed difference can 
+be attributed to the increased extent of oxidation experi-
+enced by dehulled sesame seeds during heat treatment. 
+This heightened oxidative process leads to a more pro-
+Fig. 1　Sensory evaluation of SP and DSP.
+
+M. Yang, L. Hou, Y. Dong et al.
+J. Oleo Sci.
+Table 1　The aroma active compounds in SP and DSP.
+Aroma-active compounds
+RI
+Identification 
+Method
+Aroma descriptor
+Concentration (μg/kg)
+FD
+SP
+DSP
+SP
+DSP
+Pyrazines
+2-methylpyrazine
+MS/O/RI
+roasted sesame
+ 852.42±15.45
+176.26±0.00
+2
+3,5-dimethyl-2-(3-methylbutyl)-pyrazine
+MS/O/RI
+roasted nutty
+  52.88±1.32
+ 32.12±1.35
+1
+2,5-dimethylpyrazine
+MS/O/RI
+roasted, salty pastry
+2027.08±116.85
+531.89±1.72
+8
+2,6-diethyl-pyrazine
+MS/O/RI
+roasted
+  79.27±7.41
+195.85±7.35
+1
+2-ethyl-5-methylpyrazine
+MS/O/RI
+roasted nutty
+ 519.59±24.61
+ND
+ND
+3-ethyl-2,5-dimethyl-pyrazine
+MS/O/RI
+roasted
+ 801.96±41.01
+ 170.3±0.00
+4
+2-ethyl-6-methylpyrazine
+MS/O/RI
+roasted nutty
+ 182.66±14.12
+156.92±10.92
+1
+trimethylpyrazine
+MS/O/RI
+roasted nutty
+ 741.75±40.17
+147.86±3.12
+4
+2-methyl-3,5-diethyl-pyrazine
+MS/O/RI
+roasted
+ 117.94±5.85
+ 26.91±0.00
+1
+2,3-dimethyl-pyrazine
+MS/O/RI
+salty pastry
+  74.49±7.15
+ND
+ND
+ethyl-pyrazine
+ MS/O/RI
+roasted nutty
+ 268.08±0.00
+ND
+ND
+5H-5-methyl-6,7-dihydrocyclopenta-pyrazine
+MS/O/RI
+sesame oil
+  39.55±2.82
+ND
+ND
+2,3-diethyl-5-methyl-pyrazine
+MS/O/RI
+roasted nutty
+   25.7±0.58
+ND
+ND
+1,4-Diazine
+MS/O/RI
+salty pastry
+  25.94±0.91
+ND
+ND
+Pyrroles
+2-acetyl pyrrole
+MS/O/RI
+nutty
+  53.09±3.37
+ 38.19±4.33
+2
+2-ethyl-1H-pyrrole
+MS/O/RI
+roasted
+  20.00±2.18
+ND
+ND
+3-methyl-1H-pyrrole
+MS/O/RI
+salty pastry
+  60.58±8.49
+ND
+ND
+Furans
+2-pentylfuran
+MS/O/RI
+salty pastry
+  77.72±3.35
+ 60.05±1.13
+1
+Aldehydes
+3-methylbutyraldehyde
+<700
+MS/O
+fruity
+ 110.77±0.00
+486.83±26.47
+4
+2-methylbutyraldehyde
+<700
+MS/O
+almond
+ 470.33±21.76
+749.36±9.88
+4
+benzaldehyde
+MS/O/RI
+steamed rice
+ND
+ 54.64±0.00
+ND
+Phenylacetaldehyde
+MS/O/RI
+flowery
+ 470.33±21.76
+749.36±9.88
+2
+α-ethylidene-phenylacetaldehyde
+MS/O/RI
+nutty
+  21.53±0.68
+ 44.46±1.41
+1
+Phenols
+guaiacol
+MS/O/RI
+smoked
+ 113.35±3.81
+ND
+ND
+5-Ethenyl-2-methoxyphenol
+MS/O/RI
+smoked
+ND
+891.36±0.00
+ND
+sesamol
+MS/O/RI
+roasted, burnt
+ 563.65±0.00
+ND
+ND
+Ketones
+3-methyl-2-butanone
+<700
+MS/O
+burnt
+    429±0.00
+ND
+ND
+Isophorone
+MS/O
+burnt, sesame oil
+ 187.56±8.55
+ND
+ND
+Alkenes
+α-copaene
+MS/O/RI
+woody
+  23.07±1.83
+ 16.23±0.00
+1
+D-Limonene
+MS/O/RI
+citrus
+  31.42±0.82
+252.95±0.00
+2
+Alkanes
+1,1,3-trimethyl-cyclohexane
+MS/O/RI
+green
+ 332.32±11.57
+163.34±5.16
+1
+Benzene
+m-xylene
+MS/O/RI
+salty pastry
+ 138.53±10.84
+648.32±0.00
+16
+Thiazole
+1,2-benzisothiazole
+MS/O/RI
+almond
+ND
+ 70.87±0.00
+ND
+Ester
+ethyl acetate
+<700
+MS/O
+fermented
+ 149.16±13.4
+299.78±14.04
+4
+γ-butyrolactone
+MS/O/RI
+creamy
+ 167.99±0.00
+ 64.11±5.53
+2
+1 RI: Retention index on HP-5MS capillaries.
+2 Identification methods: MS, RI, and O representative compounds were identified by mass spectrometry, retention indices, and olfactometry, respectively.
+3 Aroma descriptions were obtained by GC-O analysis and by panelists (2 females and 1 male) at the sniffer port.
+4  Concentrations of the aroma compounds in SP samples were obtained by the internal standard method. The absence of any identical letter in the same row 
+indicated a significant difference between samples (p < 0.05). ND indicated that the compound was not detected.
+5 FD: Flavor dilution factor.
+
+Effect of Dehulling Pretreatment on the Flavor of Sesame Paste
+J. Oleo Sci.
+nounced oxidation, resulting in an increase in aldehyde 
+compounds, which are secondary oxidation products
+18）.
+Two ester compounds and two olefin compounds were 
+detected in both SP and DSP. Ethyl acetate imparted a fer-
+mented aroma, with a significantly higher concentration in 
+DSP, probably contributing to the elevated sensory scores 
+of the fermented aroma in DSP. This finding was different 
+from Zhang et al.
+19）who found ethyl acetate to be fruity 
+and floral. Certain volatiles in the DSP might have a 
+masking effect with ethyl acetate, i.e., affect the perception 
+of ethyl acetate through aroma coverage or blending of the 
+volatiles. γ-butyrolactone provided a creamy aroma and 
+was known to contribute to caramel and lactic acid flavors 
+in red wine
+19）. D-Limonene, a monocyclic terpene, offered 
+a citrus aroma and was a major by-product of the citrus in-
+dustry, commonly used as a flavor additive in foods, bever-
+ages, and fragrances
+20）. α-copaene provided a woody aroma 
+and was a major volatile compound in basil leaf essential 
+oil
+21）. 1,1,3-trimethyl-cyclohexane imparted a green and 
+grassy aroma. m-Xylene contributed a salty pastry aroma 
+and had previously been reported to have a medicinal 
+aroma in sesame oil, potentially originating from environ-
+mental contamination during sesame seed cultivation
+5）.
+3.3  The analysis of aroma-active compounds by AEDA
+Table 1 revealed that the FD of aroma-active compounds 
+mainly ranges between 1 and 16. AEDA results indicated 
+that m-xylene and 2,5-dimethylpyrazine（FD＝8-16）were 
+the main contributors to the aroma characteristics of SP 
+and DSP. However, these compounds were not responsible 
+for the differences in aroma between SP and DSP. m-Xy-
+lene has the highest FD factor among all samples（FD＝16）
+and was considered the primary aromatic compound in 
+yellow passion fruit juice
+13）. 2,5-dimethylpyrazine, with a 
+second factor in FD after m-xylene（FD＝8）, also played a 
+significant role in the aroma profile of the samples.
+3.4  OAV analysis of odor-active compounds
+AEDA did not take into account the matrix effects of SP 
+on the release and perception of aromatic compounds
+22）. 
+Therefore, a semi-quantitative analysis using the internal 
+standard method was employed to calculate the OAV of the 
+selected compounds（FD ≥ 2）. As shown in Table 1, in SP, 
+the concentrations of six aroma compounds exceeded 500 
+μg/kg. Among them, 2,5-dimethyl-pyrazine had the highest 
+concentration（2027.08 μg/kg）, followed by methyl-pyr-
+azine（852.42 μg/kg）, 3-ethyl-2,5-dimethyl-pyrazine（801.96 
+μg/kg）, trimethyl-pyrazine（741.75 μg/kg）, sesamol（563.65 
+μg/kg）, and 2-ethyl-5-methyl-pyrazine（519.59 μg/kg）. In 
+contrast, DSP contains only four aroma compounds with 
+concentrations greater than 500 μg/kg. Among them, 
+5-ethenyl-2-methoxy-phenol had the highest concentration
+（891.36 μg/kg）, followed by 2-methylbutyraldehyde（749.36 
+μg/kg）, m-xylene（648.32 μg/kg）, and 2,5-dimethyl-pyr-
+azine（531.89 μg/kg）.
+The contribution of a specific aromatic compound to SP 
+and DSP was influenced not only by its concentration but 
+also by its OT
+5, 23－27）. OAVs were calculated by dividing the 
+concentration of aromatic compounds by their respective 
+OTs. As shown in Table 2, in SP, there were 16 key aroma-
+active components（OAVs ≥ 1）, while DSP contained 10. 
+3-methylbutyraldehyde（OAV: 100.7-442.57）and 2-methyl-
+butyraldehyde（OAV: 106.89-170.31）made the most signifi-
+cant contributions to the fruity and almond aromas in both 
+SP and DSP. Pyrazines（OAV: 1.05-33.41）, m-xylene（OAV: 
+2.77-12.97）, and 2-acetyl pyrrole（OAV＝2.01-2.79）were 
+the primary sources of roasted sesame, salty, and roasted 
+nutty aromas. D-Limonene（OAV: 3.14-25.3）was a crucial 
+aroma-active compound that contributed to the citrus 
+notes in both SP and DSP, possibly transferred from 
+α-terpineol or lipids during roasting
+5）. The creamy aroma 
+in both SP and DSP mainly originated from γ-butyrolactone
+（OAV: 1.07-2.8）, while the flowery aroma came primarily 
+from phenylacetaldehyde（OAV: 4.03-4.3）. Guaiacol（OAV: 
+7.08）and 3-methyl-2-butanone（OAV: 5.36）were the main 
+sources of smoky and burnt aromas in SP, and they were 
+not detected in DSP. When OAV＜1, 2,3-dimethyl-pyrazine
+（OAV: 0.19）contributed less to the salty pastry aroma in 
+SP, and 2-methylpyrazine（OAV: 0.88）played a smaller role 
+in the roasted sesame aroma of DSP. Ethyl acetate（OAV: 
+0.16-0.32）, while making a relatively minor contribution to 
+the fermented aroma in both SP and DSP, enhanced the 
+Fig. 2　The heatmap analysis of SP and DSP（The colors in 
+the heatmap represent the content of the 
+compounds. Red represents low content and gray 
+represents high content of volatile compounds）.
+
+M. Yang, L. Hou, Y. Dong et al.
+J. Oleo Sci.
+fruity aroma at low concentrations, resulting in a more pro-
+nounced fermented aroma in DSP compared to SP
+28）.
+3.5  OPLS-DA and VIP
+Qualitative and quantitative analyses allowed us to dis-
+tinguish differences in aroma components between SP and 
+DSP. However, these methods alone cannot pinpoint the 
+differentiating aroma compounds present in the samples. 
+Hence, we employed OPLS-DA and VIP to identify these 
+differential aroma components. Using the 16 common 
+aroma compounds（FD ≥ 2 and OAV ≥ 1）as dependent vari-
+ables and different preprocessing methods as independent 
+variables, OPLS-DA（Fig. 3A）effectively discriminated 
+between SP and DSP. In this analysis, the goodness of fit 
+for the independent variables（R
+2x）was 0.998, the goodness 
+of fit for the dependent variables（R
+2y）was 0.999, and the 
+Table 2　OAVs of the aroma active compounds（FD ≥ 2）in SP and DSP.
+No.
+Aroma-active compounds
+Odor threshold in oil 
+(µg/kg)
+a
+OAV
+b
+SP
+DSP
+Pyrazines
+2-methylpyrazine
+1
+4.26
+0.88
+2,5-dimethylpyrazine
+2
+10.14
+2.66
+2-ethyl-5-methylpyrazine
+2
+1.62
+－
+3-ethyl-2,5-dimethyl-pyrazine
+3
+33.41
+7.10
+2-ethyl-6-methylpyrazine
+1
+1.22
+1.05
+trimethyl-pyrazine
+3
+2.56
+0.51
+2-methyl-3,5-diethyl-pyrazine
+－
+－
+－
+2,3-dimethyl-pyrazine
+3
+0.19
+－
+ethyl-pyrazine
+2
+1.34
+－
+Pyrroles
+2-acetyl pyrrole
+4
+2.79
+2.01
+Aldehydes
+3-methylbutyraldehyde
+1.1
+100.70
+442.57
+2-methylbutyraldehyde
+4.4
+106.89
+170.31
+Phenylacetaldehyde
+2
+4.03
+4.30
+Phenols
+guaiacol
+3
+7.08
+－
+5-Ethenyl-2-methoxyphenol
+－
+－
+－
+Ketones
+3-methyl-2-butanone
+5
+5.36
+－
+Alkenes
+D-Limonene
+2
+3.14
+25.30
+Benzene
+m-xylene
+2
+2.77
+12.97
+Thiazole
+1,2-benzisothiazole
+－
+－
+－
+Ester
+ethyl acetate
+5
+0.16
+0.32
+γ-butyrolactone
+6
+2.80
+1.07
+a  Odor thresholds were taken from 
+1(Yin et al., 2021. ref.5); 
+2(Yin et al., 2022. ref.10); 
+3(Chen et al., 2022. ref.24); 
+4(Lin et al., 2019. ref.25); 
+5(Xu et al., 2023. ref.26); 
+6(Zhou 
+et al., 2019. ref.27).
+b ‘－’ means the odor threshold is not found.
+
+Effect of Dehulling Pretreatment on the Flavor of Sesame Paste
+J. Oleo Sci.
+predictive ability of the model（Q
+2）was 0.997. R
+2 measured 
+the degree of fit between the model and the data, and R
+（close to 1）is indicative of a good fit. Q
+2 represented the 
+ability of the model to predict new data, with Q
+2（Q
+2＞0.5）
+indicating strong predictive capabilities. R
+2 and Q
+2 exceed-
+ed 0.99 signifying a well-fitted model. As shown in Fig. 3B, 
+after 200 permutation tests, the Q
+2 regression line inter-
+sected the vertical axis below zero, suggesting the absence 
+of overfitting and the model validation, making the results 
+suitable for the discrimination analysis of SP and DSP 
+aromas. To further analyze the aroma-active compounds 
+that contributed to the differentiation between the two 
+groups, VIP（Fig. 3C）was conducted. The VIP plot summa-
+rized the importance of variables in explaining the X and Y 
+relationships, with compounds that had VIP ≥ 1 considered 
+responsible for the aroma, greater VIP values indicated 
+larger contributions to the aroma profile
+29）. As depicted in 
+Fig. 3C, VIP analysis revealed that of the 16 aroma-active 
+compounds, only 13 compounds with VIP ≥ 1 were consid-
+ered key variables to distinguish the aromas of the two 
+samples. Combining this with Fig. 3A, it became evident 
+that differential key aroma compounds for SP include 
+2-methylpyrazine, 2,5-dimethylpyrazine, 2-ethyl-5-methyl-
+pyrazine, 3-ethyl-2,5-dimethyl-pyrazine, trimethyl-pyr-
+azine, ethyl-pyrazine, Guaiacol, γ-butyrolactone, and 
+3-methyl-2-butanone, while for DSP, differential key aroma 
+compounds included D-Limonene, 3-methylbutyraldehyde, 
+m-xylene, and 2-methylbutyraldehyde. It is worth noting 
+that, as can be seen from Fig. S2, the results we obtained 
+by PCA and PLS-DA are essentially the same as those of 
+OPLS-DA.
+4  Conclusion
+This study represented the first attempt to characterize 
+and explain differences in aroma components and sensory 
+attributes between SP and DSP using molecular sensory 
+science. We identified 32 aroma-active compounds in SP 
+and 22 in DSP, both of which were characterized by the 
+prevalence of pyrazine compounds. In particular, 3-methyl-
+butyraldehyde（OAV＝100.70-442.57; fruity）and 2-methyl-
+butyraldehyde（OAV＝106.89-170.31; almond）exhibited 
+the highest OAV, while m-xylene（FD＝16; salty pastry）and 
+2,5-dimethylpyrazine（FD＝8-16; roasted, salty pastry）had 
+the highest FD, all with VIP values ≥1, making them the 
+most crucial differential aroma compounds. Furthermore, 
+compared to the pronounced burnt and roasted sesame 
+Fig. 3　The OPLS-DA analysis of the SP and DSP. （A）Score plot for SP vs DSP, （B）validation plot of 200 permutation tests 
+for SP vs DSP; （C）VIP  
+ 
+Note: （A）: OPLS-DA: R
+2X＝0.998; R
+2Y＝0.999; Q
+2＝0.997; Numbers: aroma compounds in Table 2. （B）The slope of 
+R
+2＞0 together with the intercept of Q
+2 on the y-axis＜0 indicating a valid model. （C）: VIP-values larger than 1 
+indicate “important” X-variables, and values lower than 0.5 indicate “unimportant” X-variables. 
+
+M. Yang, L. Hou, Y. Dong et al.
+J. Oleo Sci.
+aromas in SP, the dehulling process increased the ferment-
+ed, sweet, green, and roasted nutty aromas in DSP. This re-
+search provided essential insights into the molecular basis 
+of the relationship between SP preprocessing（dehulling）
+and its aroma quality. It might offer practical applications 
+for the precise control and process management of SP 
+products in the food industry. Future studies could explore 
+the impact of different sesame paste processing parameters 
+and sesame varieties on the aroma quality of sesame paste.
+Conflict of Interest 
+The authors declare no conflict of interest
+Acknowledgements
+The authors thank the China Agriculture Research 
+System of MOF and MARA（CARS-14）for their support.
+Supporting Information
+This material is available free of charge via the Internet 
+at doi: 10.5650/jos.ess23253

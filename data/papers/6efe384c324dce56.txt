@@ -1,0 +1,375 @@
+1339
+Journal of Oleo Science
+Copyright ©2024 by Japan Oil Chemists’ Society
+doi : 10.5650/jos.ess24051
+J. Oleo Sci. 73, (10) 1339-1347 (2024)
+Agronomic Performance, Oil Yield and Hydrolate 
+Quality of Patchouli Cultivated in Different Soil Covers
+Roberto Gomes Vital
+1＊, Patrícia Guimarães Santos Melo
+1, Juliana Nascimento Silva
+1, 
+Marcos Lopes Rodovalho
+1, Nerilson Marques Lima
+2, Gabriel Franco dos Santos
+2, 
+Boniek Gontijo Vaz
+2, Gesiane da Silva Lima
+2, and Abadia dos Reis Nascimento
+1 School of Agronomy, Federal University of Goiás, Goiânia, GO 74690-900, BRAZIL
+2 Chemistry Institute, Federal University of Goiás, Goiânia, GO 74690-900, BRAZIL
+1  Introduction 
+Essential oils have been used all over the world for many 
+purposes including flavoring, and aroma additives for 
+household products and cosmetics such as perfumes
+1）. A 
+range of 15–21％ of all essential oil produced is destined 
+for a perfume and cosmetics industry. The projection for 
+the world market of essential oils is that by the year 2026 it 
+will reach US$ 15.1 billion due to its growth in different 
+sectors
+2）. 
+Pogostemon cablin（Lamiaceae）, popularly known as 
+patchouli, is a plant of great economic importance due to 
+the presence of essential oil with woody fragrance and 
+intense skin correction capacity, which is widely used by 
+the cosmetics and perfumery industries
+3, 4）, in addition to 
+having medicinal properties
+5）. 
+There is a wide quantitative and qualitative variation in 
+the chemical composition of patchouli oil, from which more 
+than 130 compounds have been identified. However, pa-
+＊Correspondence to: Roberto Gomes Vital, School of Agronomy, Federal University of Goiás, Goiânia, GO 74690-900, BRAZIL
+E-mail: roberto.agro.vital@gmail.com
+Accepted June 28, 2024 (received for review March 3, 2024)
+Journal of Oleo Science ISSN 1345-8957 print / ISSN 1347-3352 online
+https://www.jstage.jst.go.jp/browse/jos/　　https://mc.manuscriptcentral.com/jjocs
+tchouli oil is rich in sesquiterpenes, mainly patchoulol, pa-
+tchoulene, caryophyllene, pogostol, and pogostone. Other 
+minor components such as guayene, cyclosylene, α-, 
+β-bulnesene, and norpatchoulene were identified in its 
+composition. Patchoulol and patchoulene are the main 
+constituents of the oil and they are responsible for the 
+quality and aroma of the essential oil
+2, 4）. 
+Several factors influence the variation in the chemical 
+composition of the essential oil, including environmental 
+factors such as humidity, temperature, and light
+6）. Other 
+factors are material origin, agricultural practices, maturity, 
+and post-harvest treatment. Concerning the patchouli oil, 
+the influencing factors are the number of leaves to be dis-
+tilled, the distillation method, the aging of the dry leaves, 
+the cultivation practice, and the plants’ age. There is evi-
+dence that the distillation process produces loss or enrich-
+ment of the chemical constituents of patchouli oil
+7）.
+In this context, considering the cultivation practices, 
+Abstract: This study describes the evaluation of the effectiveness of different soil covers on the development, 
+productivity, yield and metabolic content of patchouli oil (Pogostemon cablin) and its hydrolate. The 
+agronomic experiments were carried out in the field, including four types of soil cover and six replications (4 
+x 6), using green cover (peanut), straw (crotalaria and millet straw), white plastic cover, and no mulch 
+(weeding). After transplanting, the initial growth of seedlings was analyzed through weekly monitoring of 
+plant height, stem diameter, and the number of leaves. At harvest time, the harvest yield (green mass) was 
+performed. After drying the leaves, the oil and hydrolate were extracted by steam distillation and then the 
+yield of patchouli oil was determined. Regarding the agronomic analyses, white plastic and straw coverage 
+was superior to the other treatments, with higher plant heights, number of leaves, whereas the plastic and 
+straw coverage was superior to the other treatments, with higher plant heights, number of leaves and green 
+mass yield. The metabolic content was evaluated using High Resolution Mass Spectrometry (HRMS), and 
+the chemical markers were identified through the analysis of the MS/MS fragmentation spectra and 
+chemotaxonomic data. No significant differences were observed in the essential oils yields and their 
+hydrolates and the intensities of the major ions found in the samples identified as chemical markers for the 
+quality control of P. cablin.
+Key words: Pogostemon cablin, patchouli oil, pogostone, oil quality, hydrolate quality, Mass Spectrometry
+
+R. G. Vital, P. G. S. Melo, J. N. Silva et al.
+J. Oleo Sci. 73, (10) 1339-1347 (2024)
+management practices, and soil conservation, the soil cover 
+becomes essential for crop productivity
+8）. Soil covering can 
+be done with organic materials such as straw and green 
+manure, and inorganic materials such as plastic coverings. 
+The choice of roofing material depends on the local 
+climate, the cost-effectiveness, and the culture to be imple-
+mented
+9）. The green manure has the potential to be applied 
+as a soil cover, as it promotes the protection of the soil 
+against climatic variations, maintains the soil organic 
+matter content, and reduces the appearance of invasive 
+plants
+10）. Another efficient method for soil conservation is 
+the use of plastic coverings, which are mainly indicated to 
+protect the plant in its vegetative stage through thermal in-
+sulation and evaporation, promoting the maintenance of 
+soil temperature and humidity
+11）. Another technique used 
+in soil protection is the application of straw, as it provides 
+soil resistance to erosion and promotes water infiltration
+12）. 
+Therefore, it is evident that information on the use of 
+different ground cover materials in the cultivation of pa-
+tchouli is still incipient. Thus, the objective of this study 
+was to determine the effect of different materials used as 
+soil cover on productivity and chemical composition of hy-
+drolate and essential oil from P. cablin（Blanco）Benth.
+2  Materials and Methods
+2.1  Soil cover application methodologies 
+The experiment was conducted under field conditions in 
+the Horticulture Sector of the School of Agronomy from 
+Federal University of Goiás（latitude 16°35′12″S, longitude 
+49°21′14″O Gr, at 730 m altitude）. The region’s climate is 
+Aw, i.e., tropical savanna with a potential water deficit 
+between June and August and global solar irradiance in-
+creasing globally between September and October（Fig. 1）. 
+The potential evapotranspiration and the maximum, 
+average, and minimum air temperatures（Fig. 2）observed 
+were collected at the meteorological station of the School 
+of Agronomy.
+Soil analysis was done at a depth of 0-20 cm, whose 
+physicochemical characteristics were pH-CaCl2（5.8）, P-
+Mehlich（90.0 mg/dm
+3）, K（64.0 mg/dm
+3）, Ca（3.9 cmol/
+dm
+3）, Mg（1.2 cmol/dm
+3）, Al（0.0 cmol/dm
+3）, H＋Al（2.2 
+cmol/dm
+3）, organic matter（18.0 g/dm
+3）. The experiments 
+were performed in soil with the following characteristics
+（46％ clay, 44％ sand and 10％ silt）.
+The soil preparation was done conventional, with two 
+plows, distribution of dolomitic limestone（PRNT 100％）
+with subsequent aggregation and leveling of the soil. Fertil-
+ization recommendations were performed according to the 
+requirements of patchouli culture and interpretation of soil 
+analyses. The fertilization was done with the commercial 
+formulas 04-30-10（NPP）and granulated potassium chloride
+（PC）. Irrigation was carried out by drip. 
+The experimental design used was conducted in ran-
+domized blocks, with four treatments and six replications. 
+The treatments consisted of different soil covers, being live 
+cover, straw, white plastic cover, and without mulches/
+hoeing. Patchouli seedlings were purchased from the Insti-
+tuto Agronômico de Campinas – IAC and were transplanted 
+after acclimatization period. For the formation of straw, 
+cultures Penissetum americanum L. and Crotalaria 
+juncea were used, both of which were manually mowed 
+for fifteen days before transplanting the patchouli seed-
+lings. In live coverage, the forage peanut was adopted, 
+which was sown 60 days before the transplanting of pa-
+tchouli seedlings.
+In the treatment without covering, the removal of inva-
+sive plants was carried out weekly through weeding, and in 
+the plastic covering treatment, the plastic covering in white 
+color was used, being this installed 60 days before the 
+transplanting of the seedlings. 
+There was no need to apply pesticides from the group 
+during the crop development cycle against damage to pest 
+Fig. 1　Rainfall and sunshine distribution over an experimental area in 2019.
+
+Patchouli Oil & Hydrolate under Soil Cover
+J. Oleo Sci. 73, (10) 1339-1347 (2024)
+attacks. Plants were measured to determine the following 
+biometric variables: plant height（PH, m）, stem diameter
+（SD, mm）, number of leaves（NL）. The measurement of 
+plant height was performed using a graduated ruler. The 
+stem diameter was obtained using a digital caliper. These 
+three analyzes were performed after transplanting the 
+seedlings for four consecutive weeks, to estimate the initial 
+parameters of crop development. At harvest time, the yield 
+parameters were determined, mass was analyzed, green 
+mass yield（GMY）later, oil extraction was performed by 
+steam drag to calculate the yield of patchouli oil, followed 
+by chemical analysis of the hydrolate and patchouli oil. The 
+data obtained were subjected to analysis of variance and 
+Tukey’s test（p＞0.05）using the SISVAR statistical soft-
+ware.
+2.2  Extraction of patchouli essential oil 
+The leaves of P. cablin were dried for seven days at 
+room temperature. The essential oils from dried leaves（525 
+g）were separately isolated by steam distillation for 2 h. 
+The oil layers were separated and dried over anhydrous 
+sodium sulfate, stored in hermetically sealed glass contain-
+ers, and kept at low temperature（4℃）. The hydrolates 
+produced by steam distillation were stored in hermetically 
+sealed glass containers, kept under refrigeration（4℃）, and 
+submitted to ESI-MS analysis.
+2.3   ESI-Orbitrap MS analysis and data processing for 
+hydrolates 
+The analysis was performed by a Q-Exactive Orbitrap
+（Thermo Scientific, Bremen, Germany）. The hydrolates 
+obtained from P. cablin leaves were diluted with methanol
+（1:1, v/v）and infused via ESI-MS at 5 μL min-1 by a syringe 
+pump. The conditions used in the negative ion mode were: 
+spray voltage 3.1 kV; sheath gas 10; S-lens 60; capillary 
+temperature 320℃, 3 micro scans, and 50 scans. MS/MS 
+was used to confirm the structure of compounds, and the 
+analysis was performed using higher-energy collisional dis-
+sociation（HCD）with a collision energy of 10 mu（manufac-
+turer’s units）. The spectra were processed using the Xcali-
+bur Analysis software package（version 2.2, Thermo Fisher 
+Scientific, San Jose, CA）. The results of the structural 
+characterization were discussed in terms of measured 
+mass-to-charge ratios（m/z）, deprotonated molecule for-
+mulae, accurate molecular masses, and MS/MS data.
+3  Results and Discussion 
+3.1  Plant biometrics 
+Regarding plant height, the number of leaves, and stem 
+diameter, four measurements were taken after transplant-
+ing the seedlings, at 7 days after transplanting（DAT）, 14 
+DAT, 21 DAT, and 28 DAT. The different ground covers in-
+fluenced the height of the plants and the number of leaves 
+in the evaluations carried out on the 14, 21, and 28 days 
+after transplanting（Figs. 3 and 4）. The treatments with 
+live cover and weeding resulted in plants with smaller 
+heights and fewer leaves compared to the other coverings. 
+This result may have occurred due to nutrient competition 
+caused by the live covering（forage peanut）
+13）, and the 
+direct incidence of the sun on the soil in the treatment 
+weeding, raising the soil temperature
+14）. These factors 
+provide greater evaporation of water from the soil, unlike 
+other covers, where it was observed that temperatures did 
+not increase the soil temperature during the hottest 
+periods of the day. Regarding the evaluation time（Figs. 3 
+and 4）, differences were observed at all evaluation times. 
+This is due to the normal growth of the plants.
+Concerning the diameter of the stem（Fig. 5）, there was 
+no significant difference between the treatments and the 
+periods of evaluation. After 120 days of seedlings trans-
+planting, all leaves were collected and the green mass per 
+hectare was calculated. The treatment of white plastic cov-
+Fig. 2　Air temperature distribution and evapotranspiration throughout 2019.
+
+R. G. Vital, P. G. S. Melo, J. N. Silva et al.
+J. Oleo Sci. 73, (10) 1339-1347 (2024)
+ering and straw allowed more outstanding production of 
+green mass followed by weeding and live covering（Fig. 6）. 
+With fewer leaves and lower plant height, the production of 
+photoassimilates ends up being restricted, which directly 
+affects productivity.
+3.2  Total essential oil yield 
+The essential oil yields obtained from hydrodistillation of 
+dried leaves from P. cablin cultivated under four different 
+soil coverings ranged from 0.46±0.20 to 0.67±0.31％
+（Table 1）. These findings are consistent with the literature, 
+where yield values of approximately 0.3％ from fresh 
+leaves
+4, 15）and between 0.54 to 5.2％ from dry leaves are 
+Fig. 3　Plant height（cm）at 7, 14, 21, and 28 DAT（days after transplanting）cultivated in different soil covers live cover, 
+without mulches/hoeing, straw, and white plastic cover. Means followed by the same uppercase letter between and 
+lowercase within the treatments do not differ by the Tukey test（p＜0.05）.
+Fig. 4　Number of leaves at 7, 14, 21, and 28 DAT（days after transplanting）cultivated in different soil covers: live cover, 
+without mulches/hoeing, straw, and white plastic cover. Means followed by the same uppercase letter between and 
+lowercase within the treatments do not differ by the Tukey test（p＜0.05）.
+Fig. 5　Stem diameter（mm）at 7, 14, 21, and 28 DAT（days after transplanting）cultivated in different soil covers live cover, 
+without mulches/hoeing, straw, and white plastic cover. Means do not differ by the Tukey test（p＜0.05）.
+
+Patchouli Oil & Hydrolate under Soil Cover
+J. Oleo Sci. 73, (10) 1339-1347 (2024)
+reported（2, 16, 4）. The coating treatment variation did not 
+interfere on essential oil yields. Analyses of variance were 
+performed using two-way ANOVA. There was no significant 
+difference（p＜0.05）for essential oil yield evaluating types 
+of soil coverings（Table 2）.
+3.3  Hydrolates characterization
+The characterization of P. cablin essential oil is widely 
+reported in the literature, where the major constituent is 
+patchoulol with more than 60％ yield for some extractions. 
+Other abundant constituents in P. cablin essential oil are 
+guanine（3.7–23.3％）, bulnesene（10.4-14.0％）, seychellene
+（1.9–9.0％）, patchoulene（2.0–6.0％）, pogostol（0.3–5.2％）, 
+and caryophyllene（1.3–4.8％）
+2, 4, 17）. For the extraction of P. 
+cablin essential oil, a large amount of hydrolates is gener-
+ated, and because of this, understanding the constituents 
+present in the hydrolates is essential for the fragrance in-
+dustry.
+Herein, the hydrolates obtained from P. cablin essential 
+oil were analyzed by ESI（-）-Orbitrap MS/MS in order to 
+obtain metabolic profiling and associate it with the quality 
+of the products generated by the different soil covering 
+methodologies（Fig. 7）. The major components from hydro-
+lates were identified by the fragmentation profile of the 
+MS/MS spectrum and compared with chemosystematic 
+data from P. cablin
+4, 18）. In the F m/z ull Scan ESI（-）-MS, 
+ions at m/z 223.09749, 209.08191, and 139.07640 were 
+identified, which were present in all hydrolates samples 
+analyzed（Fig. 7a）, and have been used as a chemical 
+marker for the quality control of patchouli oil
+19）. The analy-
+sis of the fragmentation behavior by ESI-MS/MS of these 
+compounds showed that the ion at m/z 139.07640 is a frag-
+ment generated from the fragmentation of the ion at m/z 
+223.09749, signaling that the patchouli oil hydrolate con-
+sists mainly of two compounds, the pogostone lactone at 
+m/z 223.09749（C12H15O4）and its less hydrophobic ana-
+logue at m/z 209.08191（C11H13O4）. The ion at m/z 209 is 
+14 Da lower than the ion at 223, indicating an analogue 
+with one less methylene group in the methylpentane 
+moiety. The ESI-MS/MS spectrum of the major compounds 
+associated with deprotonated ions at m/z 223.09749（Fig. 
+7b）and m/z 209.08191（Fig. 7c）generated analogous frag-
+ments at m/z 139.07641 and m/z 125.06078, respectively. 
+Fig. 6　Green mass yield per hectare（t/ha
+–1）cultivated in different soil covers live cover, without mulches/hoeing, straw and 
+white plastic cover. Means followed by the same capital letter the not differ between treatments by the Tukey test（p
+＞0.05）.
+Table 1　The total yield of P. cablin essential oil grown under different soil coating.
+Table 2　Analysis of variance for essential oil yield 
+P. cablin grown under different soil coating.
+
+R. G. Vital, P. G. S. Melo, J. N. Silva et al.
+J. Oleo Sci. 73, (10) 1339-1347 (2024)
+These ions constitute the base peak of the MS spectrum 
+and were generated by the loss of the lactone ring and they 
+were used as a key element in the structural identification 
+of both compounds, in addition to the ions related by the 
+loss of a carbon dioxide moiety（223→179）and C3H4
+（223→139）. The fragmentation of the major compounds 
+under positive ESI source（Fig. 8）showed ions in the MS/
+MS spectrum at m/z 207.10178 and 193.08615 formed by 
+the loss of an H2O molecule（18 Da）from the protonated 
+parent molecule at m/z 225.11200 and 211.09639, respec-
+tively, which were used to confirm the identity of the 
+chemical marker.
+Table 3 shows the relative intensity followed by the re-
+spective mean and standard deviation（SD）of pogostone 
+and 4-hydroxy-6-methyl-3-（2-methyl-1-oxobutyl）-2H-py-
+ran-2-one analyzed by ESI（-）-Orbitrap MS. Regarding the 
+production of major compounds identified in hydrolates 
+from P. cablin cultivated in different soil coverings, there 
+was no significant difference, p＜0.05（Table 4）.
+4  Conclusions 
+Our findings showed that the different ground covers in-
+fluenced the height of the plants and the number of leaves 
+in the assessment carried out on the 14, 21, and 28 days 
+Fig. 7　ESI（-）-Orbitrap MS of hydrolates produced by hydrodistillation from P. cablin. a）Full scan MS in negative mode, 
+b）ESI-MS/MS of m/z 223.09749, and c）ESI-MS/MS of m/z 209.08191.
+
+Patchouli Oil & Hydrolate under Soil Cover
+J. Oleo Sci. 73, (10) 1339-1347 (2024)
+Fig. 8　ESI（+）-Orbitrap MS of hydrolates produced by hydrodistillation from P. cablin. a）Full scan MS in positive mode, 
+b）ESI-MS/MS of m/z 225.11232, and c）ESI-MS/MS of m/z 211.09678.
+Table 3　Relative intensity obtained by ESI（-）-Orbitrap MS for pogostone and 4-hydroxy-6-methyl-3-（2-methyl-l-oxobutyl）- 
+2H-pyran-2-one identified in hydrolates from leaves of P. cablin.
+
+R. G. Vital, P. G. S. Melo, J. N. Silva et al.
+J. Oleo Sci. 73, (10) 1339-1347 (2024)
+after transplanting, and the treatments with live cover and 
+weeding resulted in plants with smaller heights and fewer 
+leaves compared to the other coverings. However, no sig-
+nificant difference in the essential oils yields and their hy-
+drolates, as well as in the intensities of the major ions ob-
+served in MS spectrum identified as chemical markers for 
+the quality control of the patchouli oil from P. cablin leaves 
+cultivated under four different soil coverings.
+Acknowledgment
+The authors are grateful for the financial support of the 
+Ministry of Science, Technology and Innovation（MCTI）
+“TED n° 14.0030.00 / 2018”

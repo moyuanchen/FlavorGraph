@@ -1,0 +1,1682 @@
+HAL Id: hal-05100159
+https://hal.inrae.fr/hal-05100159v1
+Submitted on 5 Jun 2025
+HAL is a multi-disciplinary open access
+archive for the deposit and dissemination of sci-
+entific research documents, whether they are pub-
+lished or not.
+The documents may come from
+teaching and research institutions in France or
+abroad, or from public or private research centers.
+L’archive ouverte pluridisciplinaire HAL, est
+destinée au dépôt et à la diffusion de documents
+scientifiques de niveau recherche, publiés ou non,
+émanant des établissements d’enseignement et de
+recherche français ou étrangers, des laboratoires
+publics ou privés.
+Distributed under a Creative Commons CC BY 4.0 - Attribution - International License
+How does feeding strategy affect the aromatic volatile
+compounds profile and sensory properties of organic
+fresh pork?
+Chloé Van Baelen, Lucile Montagne, Mohammed Gagaoua, Armelle Prunier,
+Stefaan de Smet, Els Vossen, Bénédicte Lebret
+To cite this version:
+Chloé Van Baelen, Lucile Montagne, Mohammed Gagaoua, Armelle Prunier, Stefaan de Smet, et
+al.. How does feeding strategy affect the aromatic volatile compounds profile and sensory properties
+of organic fresh pork?. Meat Science, 2025, 228, pp.109869. ￿10.1016/j.meatsci.2025.109869￿. ￿hal-
+05100159￿
+
+How does feeding strategy affect the aromatic volatile compounds profile 
+and sensory properties of organic fresh pork?
+Chlo´e Van Baelen a, Lucile Montagne a, Mohammed Gagaoua a, Armelle Prunier a,  
+Stefaan De Smet b, Els Vossen b, B´en´edicte Lebret a,*
+a PEGASE, INRAE, Institut Agro, 35590 Saint-Gilles, France
+b Lanupro, Ghent University, Ghent, Belgium
+A R T I C L E  I N F O
+Keywords:
+Non-castrated pigs
+Sensory analysis
+Volatile compounds
+GC-MS SPME
+Meat quality
+Feed composition
+A B S T R A C T
+This study aimed to evaluate two feeding strategies on pork quality in organic farming using 77 non-castrated 
+male pigs (Pi´etrain × Large White) reared in two batches, each including two groups. Male littermates were 
+allocated to either a Control group (C, n = 37), fed following the organic specifications, or to a group receiving an 
+organic test feed mainly based on French raw materials and containing more fibre and omega-3 fatty acids (Bio+, 
+n = 40). Within batch, each group was reared in one pen from the same building on deep straw bedding with free 
+outdoor access, with ad libitum feeding from around 33 kg until slaughter at around 128 kg of live weight. Loin 
+meat samples were analysed by a trained sensory panel and by SPME-GC–MS to identify the main volatile 
+compounds. Meat from Bio+ pigs showed a significantly more intense red colour (P < 0.01), but lower aromatic 
+persistency (P < 0.05) and tended to be less tender (P = 0.08) than meat from C pigs. None of the samples were 
+qualified as boar tainted. A total of 27 volatile compounds were quantified, with more compounds present in 
+Bio+ pigs, probably due to the greater diversity of raw ingredients in the feeds. The multi-dimensional analyses 
+enabled to observe relationships between volatile compounds and sensory traits but did not differentiate the two 
+feeding strategies. Bio+ feeding strategy compared to C influenced some organoleptic characteristics (red colour 
+of raw meat, aromatic persistency) without modifying the texture, odour and flavour of organic cooked pork.
+1. Introduction
+Meat quality can be defined as a combination of properties that 
+gather the characteristics that the consumer values at the time of pur­
+chase and consumption. Meat quality should answer to concerns like: is 
+it good to eat, good for my health, for the animals and the planet (Font-i- 
+Furnols & Guerrero, 2022). Expectations are specific to each of us and 
+evolves over time (Gagaoua et al., 2025). A recent study aimed to 
+comprehensively define the quality of animal-source foods and charac­
+terized it in seven properties. These are commercial, safety, technolog­
+ical, organoleptic, nutritional, convenience, and societal image covering 
+ethical, cultural and environmental dimensions associated with the 
+origin of the food product and the way it is produced and processed 
+(Prache, Adamiec, et al., 2022).
+Consumers are directly concerned about societal image, organoleptic 
+and nutritional properties of pork. Organic farming aims to improve 
+some quality attributes associated to the societal image. Indeed, the 
+organic specifications aim to reinforce animal welfare and health, to 
+respect the environment, and to limit chemical inputs [Regulation EU 
+2018/848]. Organoleptic property means all the sensory attributes 
+perceived by the consumers through the appearance (colour, marbling, 
+drip loss…), the odour, the texture and the flavour of the meat. These are 
+crucial for (re-)purchase and can be affected by many factors during 
+production, transformation and storage (Prache, Adamiec, et al., 2022). 
+In organic pig systems, the farmer’s choices (genotype, feeding, housing 
+conditions) to meet the specifications set by organic production stan­
+dards can also influence other dimensions of pork quality (Prache, 
+Lebret, et al., 2022). Feeding practices, for instance, can modulate 
+numerous pork properties, such as the carcass leanness and therefore its 
+commercial value, the meat technological, sensory, and nutritional 
+properties and some image attributes associated with the origin of feed 
+ingredients (Lebret & ˇCandek-Potokar, 2022). In organic systems, the 
+consequences of feeding practices have been shown to affect growth 
+performance, carcass composition (lean/fat ratio) and its commercial 
+* Corresponding author.
+E-mail address: benedicte.lebret@inrae.fr (B. Lebret). 
+Contents lists available at ScienceDirect
+Meat Science
+journal homepage: www.elsevier.com/locate/meatsci
+https://doi.org/10.1016/j.meatsci.2025.109869
+Received 3 January 2025; Received in revised form 26 May 2025; Accepted 27 May 2025  
+Meat Science 228 (2025) 109869 
+Available online 30 May 2025 
+0309-1740/© 2025 The Authors. Published by Elsevier Ltd. This is an open access article under the CC BY license ( http://creativecommons.org/licenses/by/4.0/ ). 
+
+value, as well as meat nutritional quality through fatty acid composition 
+(Argemi-Armengol et al., 2022; Quander-Stoll et al., 2022; Van Baelen 
+et al., 2024), or the sensory quality (Hansen et al., 2006; Jons¨all et al., 
+2002). However, the effects vary between studies due to different 
+experimental conditions and interactive effects of feeding with other 
+factors (genotype, housing conditions…; Prache, Lebret, et al., 2022).
+The European regulation states that if male piglets are castrated, it 
+must be performed until seven days of age and with anaesthesia and 
+analgesia [Regulation EU, 2018/848]. However, considering animal 
+welfare, it makes more sense not to perform this mutilation, especially as 
+anaesthesia and analgesia only partially relieve the pain (Prunier et al., 
+2020). Moreover, there is also a risk of post-operative pain, and a higher 
+risk of infections due to open wound. However, meat from non-castrated 
+males (entire males) can present unpleasant odours or flavours known as 
+boar taint, mainly due to androstenone and skatole deposition in adipose 
+tissues (Lundstr¨om et al., 2009). Recently, another component: 2-amino­
+acetophenone has been shown to contribute also to boar taint and 
+consumer rejection of pork products (M¨orlein et al., 2024). While 
+androstenone is mainly related to sexual development which is largely 
+under genetic influence, skatole is metabolized from tryptophan by gut 
+bacteria and its backfat concentration largely depends on pig’s farming 
+conditions, including feeding (Zamaratskaia & Squires, 2009). In fact, 
+the synthesis and/or tissue accumulation of skatole depends on the 
+tryptophan availability in the gut, the orientation of bacterial fermen­
+tation which can be controlled by the diet in particular the fibre content, 
+and the faecal excretion of skatole produced (Wesoly & Weiler, 2012). 
+As an example, adding chicory that contains fermentable fibres to the 
+diet of non-castrated males was effective to reduce backfat skatole 
+concentrations (Zammerini et al., 2012).
+The aim of this study was to assess the effects of two feeding stra­
+tegies on the organoleptic properties of pork from non-castrated males 
+reared in organic farming. Pigs were fed with organic diets, that either 
+strictly met the organic specifications (Control), or were based on local 
+(mainly French) raw ingredients rich in omega-3 fatty acids and with 
+provision of organic forages (Bio+ feeding strategy). Organoleptic 
+properties included the evaluation of sensory attributes by a trained 
+panel. We further analysed and determined the aromatic volatile com­
+pounds’ profile (volatile organic compounds or volatile compounds) 
+separated by Solid Phase Micro Extraction (SPME) and identified by 
+GC–MS (gas chromatography–mass spectrometry). The hypothesis was 
+that the Bio+ feeding strategy may improve sensory quality by 
+decreasing the risk of boar taint and may modify the aromatic com­
+pounds profile of pork. This study was based on the animal experiment 
+described in detail by Van Baelen et al. (2024), aiming to test the effects 
+of these two feeding strategies on several quality properties of organic 
+pork. We previously showed that in comparison with the control, the 
+Bio+ feeding strategy did not affect commercial properties (animal 
+growth and carcass traits), but improved some technological (pHu) and 
+nutritional indicators (n-6:n-3 fatty acid ratio) of pork, and decreased 
+backfat skatole concentration (Van Baelen et al., 2024). The second aim 
+of the present work was to integrate, using multivariate statistical ana­
+lyses, the effects of these feeding strategies on the multiple properties of 
+quality of organic pork from non-castrated males.
+2. Material and methods
+2.1. Ethics approval
+The experiment was performed in the INRAE experimental facilities 
+(GenESI Porganic, 86,480 Rouill´e, France; DOI: https://www.doi.org/1 
+0.15454/1.5572415481185847E12) in compliance with EU directive 
+2010/63/ EU for animal experiments, French legislation and organic 
+specifications. This facility is certified organic by “Certipaq Bio”. The 
+technical and scientific staff had individual accreditation from the 
+French Minister to experiment on living animals. The methods were 
+approved by the local Committee on Ethics in animal experimentation 
+and the present animal experimentation was authorized by the French 
+Ministry of Higher Education, Research and Innovation (APAFiS 
+#34201-2,021,113,014,545,668 v6).
+2.2. Animals, experimental design and feeding strategy
+The experimental design of this study has been described in detail in 
+Van Baelen et al. (2024). Key elements are briefly reported here. 
+Seventy-seven organic non-castrated male pigs (Pi´etrain NN (non-car­
+rier of the n allele at the RYR1 gene) × Large White) were produced in 
+two batches (n = 49 and n = 28 pigs in batches 1 and 2, respectively). 
+Within each batch, at weaning (49 days old), male littermates were 
+allocated to one of two collective pens where they stayed during the 
+post-weaning and growing-finishing periods until slaughter at about 
+128 kg live weight. Each pen included a resting area on deep straw 
+bedding (1.3 m2/pig) with fresh straw added weekly, a feeding zone on 
+concrete floor (0.20 m2/pig) and a covered outdoor area on concrete 
+floor (1.0 m2/pig). Within batch, at around 33 kg of live weight (LW; 11 
+weeks old, beginning of the experiment), each pen was randomly allo­
+cated to one feeding strategy: Control (C; batch 1: n = 25 and batch 2: n 
+= 12 pigs) and Bio+ (batch 1: n = 24 and batch 2: n = 16 pigs). Within a 
+batch, the two pens dedicated to the experiment were adjacent and 
+strictly identical. The four experimental pens (2 pens per batch) were in 
+the same building. As the second batch had fewer pigs, the pen size was 
+reduced using bales of hay to maintain the same available surface per pig 
+in the resting area (1.3 m2/pig). A diagram of the animal building and 
+experimental pens is shown in Supplementary file (Fig. S1). The C diets 
+corresponded to the minimum organic specifications. The Bio+ diets 
+were mainly based on French raw ingredients, contained faba bean and 
+were rich in omega-3 FA (linseed, camelina). Two diets were formulated 
+for each strategy, one for the growing (5 weeks) and the second for the 
+finishing phase (around 8 weeks). Within each phase, the diets were 
+isoenergetic and isoproteic and contained similar lysine concentrations, 
+i.e. 1.2 g lysine /MJ NE (van Milgen & Noblet, 2003; Table S1). In 
+addition, the Bio+ pigs had permanent access to organic forage (grass­
+land hay during growing and clover wrapping during the finishing 
+phase) distributed in a rack. All animals had free access to feed and 
+water throughout the experiment. The distributed quantities of each diet 
+determined by pen were on average 2.47 and 2.29 kg/d per pig during 
+the growing phase and 3.00 and 3.06 kg/d per pig during the finishing 
+phases, respectively for the C and Bio+ pigs (Van Baelen et al., 2024). 
+The Bio+ pigs ate on average 65 g/d per pig of grassland hay during the 
+growing phase, and 117 g/d per pig of clover wrapping during the fin­
+ishing phase. Pigs were weighed individually at the start of the experi­
+ment, at the end of the growing period and the day before slaughter.
+2.3. Slaughter, carcass and meat quality measurements and loin sampling
+Animals were slaughtered in a commercial slaughterhouse (Cooperl, 
+79,800 Sainte-Eanne, France) at an average of 128 kg LW, in two series 
+per batch, each series including the same number of pigs from each 
+experimental group (i.e., pen). The heaviest half of the pigs from each 
+pen were slaughtered in the first series. The other half, which remained 
+in their original pen, were slaughtered in the second series that occurred 
+two weeks (batch 1) or three weeks (batch 2) after the first series to 
+reach the targeted LW at slaughter. The day before slaughter, feed (and 
+forage in Bio+ pigs) was removed at 10:00 am. In the morning, pigs were 
+individually weighed and transferred on a roofed platform where they 
+remained in two pens, one for each feeding strategy (C and Bio+) 
+without feed but with free access to water. Pigs from the same series 
+were mixed all together at loading into a truck, transported to the 
+slaughterhouse (maximum duration of 30 min) and kept in lairage in a 
+single pen (still without mixing with non-experimental pigs). They were 
+slaughtered in the early morning, by electrical stunning at high voltage 
+and exsanguination. Boar odour detection (odorous or non-odorous 
+carcasses) was carried out on each carcass using the human nose 
+C. Van Baelen et al.                                                                                                                                                                                                                            
+Meat Science 228 (2025) 109869 
+method (Mathur et al., 2012), by trained and experienced abattoir staff. 
+The hot carcass was weighed, and carcass lean meat content was 
+determined using the CSB-Image-Meater device (CSB, Geilenkirchen, 
+Germany) and prediction equations (Commission Regulation, 2017a; 
+Commission Regulation, 2017b) based on four automatic measurements 
+of muscle thickness (minimal muscle thickness at the Gluteus medius 
+muscle level; average muscle thickness over four lumbar vertebrae) and 
+backfat thickness (minimal fat thickness over the Gluteus medius; 
+average backfat thickness over four lumbar vertebrae) (Blum et al., 
+2014).
+After 24 h of carcass chilling at +4 ◦C, the ultimate pH (pHu) of the 
+Longissimus thoracis et lumborum (LTL) muscle was determined directly 
+on the carcass, using and Ingold Xerolyt electrode (Mettler Toledo) and 
+Syleps pH meter (Lorient, France) calibrated with pH buffers 4.0 and 
+7.0, and with temperature compensation. A transversal slice of LTL (last 
+and second to last rib level) was taken and bloomed for 15 min at +4 ◦C 
+under artificial light before determination of colour coordinates (CIE 
+colour coordinates L* (lightness), a* (redness), b* (yellowness), C* 
+(saturation (chroma) and h◦(hue angle); average value of three different 
+measurements per slice) using a chromameter Minolta CR400 (Osaka, 
+Japan), with a D65 illuminant, a 1-cm diameter aperture and a 2◦
+observer angle, after calibration against a white tile. This same trans­
+versal slice of LTL was used for drip loss (EZ method) determination. A 
+core sub-section was removed, cut into small pieces, frozen in liquid 
+nitrogen and stored at −80 ◦C prior to analysis for thiobarbituric acid 
+reactive substances (TBARS; Van Baelen et al., 2024). The TBARS con­
+centration was determined in duplicate after forced chemical oxidation 
+induced by iron trichloride and sodium ascorbate for 0, 120, 240, 360 or 
+480 min, and expressed as μg of malondialdehyde (MDA) produced per g 
+of tissue. Another transversal slice of LTL muscle (first lumbar vertebra) 
+was taken and stored under vacuum at −20 ◦C before determination of 
+lipid concentration from chloroform-methanol extraction and fatty acid 
+profile analysis by gas chromatography, as detailed by Van Baelen et al. 
+(2024).
+A third transversal slice of LTL muscle was taken at the 12th dorsal 
+vertebra level cut into two parts in thickness direction, vacuum pack­
+aged, kept for ageing at +4 ◦C for 7 days after slaughter, and then stored 
+at −20 ◦C until the analyses of aromatic compounds and the analysis of 
+dipeptides (carnosine and anserine) and vitamin E (Van Baelen et al., 
+2024). The same day after slaughter, another piece of deboned loin (LTL 
+muscle) was taken between the 5th and 11th dorsal vertebrae (18 cm 
+long and around 800 g), trimmed of external fat, vacuum packaged, kept 
+at +4 ◦C and shipped to the IDELE laboratory (14,310, Villers-Bocage, 
+France) for sensory analyses.
+2.4. Sensory analyses
+The sensory analyses were carried out in accordance with standard 
+NF EN ISO 13299 in a sensory analysis room complying with standard 
+NF EN ISO 8589. Consent has been obtained from each panellist for the 
+sensory analysis which was managed by IDELE laboratory. The sensory 
+panel included 13 (male or female) selected, qualified and trained 
+panellists for pork assessment (NF ISO 8586-1 and 8586–2). From 10 to 
+13 of these panellists participated at each sensory session and each of 
+them evaluated all the samples during the session. On the week before 
+the first session, every panellist participated in two training sessions 
+using commercial pork. Then, the 77 experimental loin samples aged 
+under vacuum at +4 ◦C for 7 to 8 days were assessed over 11 sessions. 
+Each session included between six and eight meat samples, balanced 
+between experimental treatments (Bio+ or Control). At each session, on 
+all meat samples tested, a transversal slice of LTL muscle was taken at 
+the level of the 11th dorsal vertebra for the evaluation of raw meat. On 
+the remaining cranial part of the loin samples, cubic pieces (25 ± 1 g) 
+were prepared and cooked in an oven for 5 min 30 s at +250 ◦C to a core 
+temperature of +73 ◦C. The samples were served one by one (monadic) 
+following a random distribution between the experimental treatments 
+(C or Bio+ pigs). The panellists assessed the appearance of raw meat (red 
+colour, marbling, homogeneity of marbling, odour) and the eating traits 
+of cooked meat (odour, flavour, tenderness, juiciness, aromatic persis­
+tency), on a continuous scoring scale from 0 (absence) to 10 (high in­
+tensity). Panellists also mentioned the presence or absence (binary 
+response) of typical odours (animal, grilled, sweaty, urine, faecal, boar, 
+fatty, rancid, hay, milky and hazelnut) or flavours (animal, acid, grilled, 
+sweet, urine, faecal, boar, floury, milky, salty, undergrowth, fatty, 
+rancid and umami). A total of 458 and 430 individual responses (=
+number of panellists x number of samples) were obtained in the Bio+
+and Control treatments, respectively. For statistical analyses, the 
+average of individual panellist scores for each sensory trait was calcu­
+lated per pig whereas individual binary scores were used for the pres­
+ence of typical odours or flavours.
+2.5. Aromatic compounds analysis
+Aromatic compounds were analysed by SPME-GC–MS following the 
+method described by Vossen et al. (2020). From the 77 meat samples, 76 
+were analysed (one removed due to technical issues) over seven sessions 
+(week of analyses). Each analysis session included randomized samples 
+between treatments, and as much as possible the same number of sam­
+ples from each experimental treatment and each batch. The 7-days aged 
+meat samples were minced, from which 3 g were weighed and trans­
+ferred to GC–MS vials with Teflon/silicon septum cap, in duplicate and 
+stored at −20 ◦C until analysis.
+On the day of the analysis, the vials were defrosted at room tem­
+perature for one hour and the internal standard was added (1 μL: 2- 
+methyl-3-heptanone dissolved in hexane with a final concentration of 
+0.408 mg/mL as internal solution). Then, the vials were put in the oven 
+and heated for 2 h at +103 ◦C. The samples were cooled to room tem­
+perature for 10 min. SPME was used to extract volatile compounds by 
+inserting 
+a 
+divinylbenzene/carboxen/polydimethylsiloxane 
+fibre 
+(Supelco, Inc., Bellefonte, PA, USA) into the vials. Headspace absorption 
+was performed at +37 ◦C in a heating block for 40 min. Volatile com­
+pounds were analysed using a gas chromatograph coupled to a mass 
+spectrometer (Trace DSQ II, Thermo, Finnigan). The volatiles com­
+pounds were separated on HP-5 capillary column (30 m × 0.320 mm i. 
+d., 0.25 μm film thickness; flow rate = 1.5 mL/min). The initial tem­
+perature was +37 ◦C for 10 min, ramped to +170 ◦C at a rate of +4 ◦C/ 
+min, held for 1 min, then ramped to +250 ◦C at a rate of +30 ◦C/min, 
+held for 2 min. The scan range was 33–250 m/z and the electro-impact 
+mass spectra were generated at 70 eV. Chromatograms were analysed 
+with Qual browser on Xcalibur software (Thermo Scientific Xcalibur, 
+version 4.2.47). For each sample, the compounds were considered as 
+present if they were found in both analytical replicates with a proba­
+bility of minimum 50 % to match with NIST library standards (National 
+Institute of Standards and Technology, USA); if one of the two was below 
+50 %, then the compound was not considered. Odour descriptions of the 
+identified compounds were obtained from the records in two online 
+databases (https://www.flavornet.org/, https://www.odour.org.uk/), 
+in the non-polar (DB-5) column. Volatile compounds in pork samples 
+were quantified based on the chromatographic peak area (Vossen et al., 
+2017). The limit of detection was set at 1 × 105 peak area (arbitrary 
+unit). Peak areas of volatile compounds were used to calculate the 
+relative abundance to the internal standard (IS) area using the following 
+formula, and the result was expressed as μg volatile compounds per kg of 
+pork. 
+Relative abundance (μg/kg) =
+peak area ratio
+(
+volatile
+IS
+)
+× 0.408 μg (IS)
+m(meat)(g)
+× 1000 
+The Odour Active Value (OAV) which is an indicator of the odour 
+intensity of each volatile compound detected, was calculated using the 
+C. Van Baelen et al.                                                                                                                                                                                                                            
+Meat Science 228 (2025) 109869 
+following formula, according to Han et al. (2020): 
+OAV = Relative abundance of the volatile compound
+Odour threshold 
+The odour threshold represents the compounds’ threshold for the 
+aqueous phase, whose values were obtained from van Gemert (2011). 
+Aroma compounds with an OAV ≥1 were considered to contribute to 
+the overall aroma and were referred to as odour active compounds 
+(Beldarrain et al., 2022).
+2.6. Statistical analyses
+The statistical analyses were processed and performed with R studio 
+software (version 4.3.0; The R Core Team, 2023), XLSTAT 2018.2 soft­
+ware (AddinSoft, Paris, France) and the web-service MetaboAnalyst 6.0 
+platform (https://www.metaboanalyst.ca/).
+Typical odours or flavours, that were binary variables (rated either 
+present or absent) were analysed by a mixed generalized linear model 
+using a binomial transformation (procedure glmer of the lmerTest 
+package) followed by the Anova procedure of the car package. The 
+model included the feeding strategy (n = 2) and the batch (n = 2) as 
+fixed effects, the panellist (n = 13), the sensory session (n = 11) and the 
+pig (n = 77) within session as random effects. Thereafter, odds ratios 
+(OR) as well as their 95 % confidence intervals (CI) were calculated for 
+each binary variable for the feeding strategy and for the batch effects.
+Other data (except backfat androstenone and skatole concentrations) 
+were analysed using a mixed general linear model (procedure lme of the 
+nlme package) followed by the Anova procedure of the car package. Pig 
+was considered as the statistical unit. The model included the feeding 
+strategy (n = 2), the batch (n = 2) and the slaughter day within batch (n 
+= 2 per batch) as fixed effects for data of growth performance, carcass 
+and meat quality traits and fatty acid composition (already published by 
+Van Baelen et al., 2024). The model included the feeding strategy (n = 2) 
+and the batch (n = 2) as fixed effects, and the sensory session (n = 11) as 
+a random effect for the sensory data, or the week of SPME-GC–MS 
+analysis (n = 7) as random effect for the analysis of volatile compounds’ 
+data. The distribution of residuals of the models were checked for 
+normality (with histogram), and Ls-means (Least-square means) were 
+calculated per feeding strategy (emmeans package; Lenth et al., 2024). 
+For backfat skatole concentration, because the distribution of residuals 
+could not reach a normal distribution even after a log or square root 
+transformation, a non-parametric method (Kruskal-Wallis test with 
+kruskal.test function, R software version 4.3.0) was used to determine 
+the effects of feeding strategy. The same analysis was undertaken to 
+determine the effect of batch. For harmonization, the same non- 
+parametric 
+method 
+was 
+conducted 
+for 
+backfat 
+androstenone 
+concentration.
+Within the objective of having an overview of the effect of feeding 
+strategy along of with an in-depth profiling of the control and Bio+
+groups, data were further analysed using principal component analysis 
+(PCA) on XLSTAT 2018.2. The selected variables (Table 1) were first log- 
+transformed to correct for heteroscedasticity and then standardized 
+using Pareto scaling, which employs the square root of the standard 
+deviation as the scaling factor, thereby preserving the original units of 
+the data. Subsequently, PCA was applied to the normalized data of meat 
+quality variables to explore any clustering and/or separation of the pigs 
+depending on the feeding strategy (two treatments). The suitability of 
+the factorial model was checked with the Kaiser Meyer-Olkin (KMO) test 
+for sampling adequacy. The overall KMO values were reported for each 
+PCA. We performed two PCAs: the first one is based on the sensory traits 
+and volatile compounds data (PCA1) and the second one, used the same 
+data to which we added data related to animal growth performance, 
+meat technological and nutritional quality traits including fatty acid 
+composition (PCA2). The added data were from the same individuals 
+and published in a former paper (Van Baelen et al., 2024). Variables 
+used for PCA are listed in Table S2.
+Then, a chemometrics analysis based on partial least square 
+discriminant analysis (PLS-DA) using the MetaboAnalyst 6.0 was per­
+formed on the same dataset used for PCA2. The PLS-DA aimed to explore 
+the discrimination of the two feeding strategies based on the sensory 
+traits and aromatic compounds. The variables with >60 % missing 
+values were excluded and the remaining missing values were imputed 
+using the k-nearest neighbor feature-wise (KNN) algorithm (Tutz & 
+Ramzan, 2015). Scores plot with confidence ellipses were obtained to 
+show the projection of each individual, and variables were ranked using 
+the variable importance in projection (VIP). Those with VIP scores >0.8 
+were considered.
+3. Results
+The present study evaluated the sensory properties and aromatic 
+volatile compounds of meat from organic pigs receiving either a Bio+ or 
+a control organic feeding. This is a companion paper of a recent work 
+Table 1 
+Variables used in multi-dimensional analyses based on quality dimensions.
+Quality 
+dimension
+Variable
+Variable description
+Commercial
+ADG
+Average daily gain (g)
+Technological
+pH LTL
+pH of Longissimus thoracis et lumborum 
+(LTL)
+DripLoss
+Drip (24-48 h post mortem) of LTL (%)
+Nutritional
+Lipids
+Lipids (intramuscular fat; %) in LTL
+SFA
+Saturated fatty acids (mg/100 g)
+MUFA
+Mono-unsaturated fatty acids (mg/100 
+g)
+PUFA
+Poly-unsaturated fatty acids (mg/100 g)
+LA:ALA
+Linoleic acid: α-linolenic acid
+Carnosine
+Carnosine concentration in LTL (mg/ 
+100 g)
+Anserine
+Anserine concentration in LTL (mg/100 
+g
+VitED7
+Vitamin E content (μg α-tocopherol/g) in 
+meat (LTL) aged 7 days
+MDAμgT0
+Malondialdehyde content (μg/g) of LTL 
+aged 7 days just before (i.e. 0 min) 
+forced chemical oxidation
+MDAμgT480
+Malondialdehyde content (μg/g of LTL) 
+aged 7 days after 480 min of forced 
+chemical oxidation
+L LTL
+Lightness of LTL
+C LTL
+Chroma of LTL
+h LTL
+Hue angle of LTL
+Organoleptic
+Androstenone1
+Androstenone concentration in backfat 
+(μg/g liquid fat)
+Red colour Raw meat 
+Red colour score on raw meat2
+Marbling Raw meat 1
+Marbling score on raw meat2
+Homogeneity 
+marbling Raw meat 1
+Homogeneity of marbling score on raw 
+meat2
+Odour Raw meat 1
+Odour score on raw meat2
+Odour 1
+Odour score on cooked meat2
+Flavour 1
+Flavour score on cooked meat2
+Tenderness 1
+Tenderness score on cooked meat2
+Juiciness 1
+Juiciness score on cooked meat2
+Aromatic persistency 
+Aromatic persistency score on cooked 
+meat (assessed on a continuous scale 
+from 0: absence to 10: persistence of the 
+odour for more than 10 s)
+Benzaldehyde 1
+Relative abundance in meat aged 7 days, 
+(μg/kg)
+Heptanal 1
+Hexanal 1
+Nonanal 1
+Octanal 1
+Dimethyl disulfide 1
+2-n-heptyl-furan 1
+2-pentyl-furan 1
+1-octen-3-ol 1
+1 Variables used only in PCA1.
+2 Assessed on a continuous scale from 0: absence to 10: high intensity.
+C. Van Baelen et al.                                                                                                                                                                                                                            
+Meat Science 228 (2025) 109869 
+that aimed at assessing these two feeding strategies on growth perfor­
+mance, carcass and meat quality traits (Van Baelen et al., 2024). This 
+previous work showed that average daily gain, final live weight and age 
+at slaughter, as well as hot carcass weight, carcass dressing and lean 
+meat content did not differ between the Bio+ and C pigs (P ≥0.10; 
+Table 2). The loin meat from Bio+ pigs had higher pHu (P < 0.05) and 
+lower lightness (P < 0.05) than meat from C pigs. Backfat concentration 
+of androstenone was higher in Bio+ (0.25, 0.65, 1.75 μg/g liquid fat for 
+1st, 5th and 9th deciles, respectively) than in C pigs (0.21, 0.40, 1.12 μg/ 
+g liquid fat for 1st, 5th and 9th deciles, respectively, P < 0.05) whereas 
+backfat skatole concentration was lower in Bio+ (0.02, 0.02, 0.061 μg/g 
+liquid fat for 1st, 5th and 9th deciles, respectively) compared to C pigs 
+(0.02, 0.02, 0.11 μg/g liquid fat for 1st, 5th and 9th deciles, respectively, 
+P < 0.05) (Van Baelen et al., 2024). Pigs of batch 1 were on average 4 
+days older (P < 0.05) and + 2.0 kg heavier (P < 0.10) than pigs of batch 
+2. The significant effect of slaughter day within batch was related to the 
+time difference between the two slaughtering series. Significant effects 
+of batch and slaughter day within batch were found for colour param­
+eters, with higher a*, b* and C* values in batch 2, and in the first 
+slaughtering series compared to the second one within batch 2 (+ 0.4 for 
+a* and + 0.8 for b*; P < 0.05). Backfat concentration of androstenone 
+was significantly higher in the first (0.32, 0.72, 1.62 μg/g liquid fat for 
+1st, 5th and 9th deciles, respectively) than in the second batch (0.14, 
+0.31, 0.95 μg/g liquid fat for 1st, 5th and 9th deciles, respectively, P <
+0.05) whereas skatole concentration was lower in the first (0.02, 0.02, 
+0.06 μg/g liquid fat for 1st, 5th and 9th deciles, respectively) than in the 
+second batch (0.02, 0.02, 0.15 μg/g liquid fat for 1st, 5th and 9th deciles, 
+respectively, P < 0.05).
+3.1. Sensory quality
+The feeding strategy affected the red colour intensity assessed on raw 
+meat (Table 3). The meat from Bio+ pigs was judged redder than from C 
+pigs (P < 0.01), but the other indicators, these being odour, marbling 
+and homogeneity of marbling, did not differ between the two pig feeding 
+strategies (P > 0.58) (Table 3).
+The cooked meat from Bio+ pigs was judged slightly less tender 
+(−0.22 point on a 10-point scale; P = 0.075) and with lower aromatic 
+persistency (−0.09 point; P < 0.05) compared with meat from C pigs. 
+The other sensory traits, i.e. odour, flavour and juiciness did not differ 
+between the two feeding strategies.
+Overall, the feeding strategy did not affect the average intensity 
+scores of odours and flavours of the cooked meat. For the whole set of 
+data, the percentage of samples in which a specific odour or flavour was 
+detected by a panellist is indicated in Table 4, and their number is 
+detailed in Table S3. Briefly, only a minority of samples were rated 
+positive for characteristics associated with boar taint (urine, faecal, 
+boar), and more of them were rated positive for odour descriptors than 
+for flavour descriptors. Odds ratios show that the feeding strategy was 
+not associated with the likelihood of the presence of urine, faecal or boar 
+odours, or flavours in meat (P > 0.1, Table 4). However, significant odds 
+ratios indicated a higher likelihood of the presence of faecal odour (P <
+0001), boar odour (P < 0.06) and boar flavour (P < 0.005) in the second 
+batch compared with the first batch. The only significant odds ratios 
+related to the feeding strategy concerned the fatty odour and sweet 
+flavour with a higher likelihood of presence in pork from Control than 
+Bio+ pigs. Significant lower odds ratios were found for milky odour (P <
+0.05) and animal flavour (P < 0.01), indicating a lower likelihood of 
+presence in the second batch than in first batch.
+3.2. Aromatic compounds in longissimus thoracis et lumborum muscle
+Twenty-seven volatile compounds were identified by SPME-GC–MS 
+Table 2 
+Effect of the pig feeding strategy on growth performance, carcass and meat 
+quality traits (Van Baelen et al., 2024).
+Feeding strategy 1
+P-value 2
+Control
+Bio+
+Pooled 
+SEM
+Feeding 
+strategy
+Batch
+Slaughter 
+day within 
+batch
+Growing performance (growing and finishing phases)
+Slaughter age 
+(days)
+168
+1.6
+0.116
+0.013
+<0.001
+Final live 
+weight (kg)
+125
+2.2
+0.478
+0.051
+0.168
+Average daily 
+gain (g)
+984
+24.0
+0.442
+0.062
+0.037
+Carcass traits
+Hot carcass 
+weight (kg)
+95.6
+97.9
+1.71
+0.105
+0.122
+0.347
+Carcass 
+dressing 
+(%)
+76.7
+77.0
+0.58
+0.679
+0.262
+0.208
+Lean meat 
+content (%)
+59.5
+60.1
+0.47
+0.117
+0.239
+0.222
+Quality traits of Longissimus thoracis et lumborum muscle
+pH 24 h 
+(ultimate 
+pH) 3
+5.48
+5.53
+0.023
+0.011
+0.318
+0.205
+Drip loss (%)
+4.72
+4.30
+0.545
+0.357
+0.523
+0.186
+Colour
+Lightness, L*
+51.0
+49.8
+0.65
+0.022
+0.128
+0.206
+Redness, a*
+7.32
+7.35
+0.256
+0.904
+0.002
+0.011
+Yellowness, 
+b*
+5.27
+5.12
+0.242
+0.487
+0.006
+0.036
+Chroma, C*
+9.07
+9.01
+0.319
+0.808
+0.001
+0.009
+Hue angle, h◦
+35.7
+34.5
+0.94
+0.151
+0.694
+0.853
+Lipids, %
+2.38
+2.22
+0.208
+0.478
+0.386
+0.756
+C18:2 linoleic 
+acid: C18:3 
+α-linolenic 
+acid
+18.84
+5.17
+1.575
+<0.001
+0.126
+0.355
+1 Feeding strategy given to the pigs with: Control feed based on the organic 
+specifications and Bio+ feed based on the organic specifications and mainly 
+based on French raw materials, containing faba bean and omega-3 fatty acids 
+sources (camelina meal or linseed extruded meal). Values are least-square of the 
+means.
+2 P-values of effects of feeding strategy, batch and slaughter day within batch.
+3 Ultimate pH: measured 24 h after slaughter.
+Table 3 
+Effect of the pig feeding strategy on the sensory quality traits of loin (Longissimus 
+thoracis et lumborum muscle).
+Feeding strategy 1
+P-value 2
+Control
+Bio+
+Pooled 
+SEM
+Feeding 
+strategy
+Batch
+Raw meat 3
+Red colour
+5.09
+5.60
+0.150
+0.007
+0.017
+Odour
+2.10
+2.14
+0.110
+0.578
+0.831
+Marbling
+1.95
+1.83
+0.260
+0.737
+0.449
+Homogeneity of 
+marbling
+1.91
+1.84
+0.170
+0.795
+0.404
+Cooked meat 3
+Odour
+5.77
+5.76
+0.110
+0.940
+0.535
+Flavour
+5.82
+5.76
+0.100
+0.269
+0.158
+Tenderness
+6.34
+6.12
+0.145
+0.075
+0.594
+Juiciness
+5.62
+5.57
+0.085
+0.577
+0.098
+Aromatic persistency
+5.89
+5.80
+0.080
+0.038
+0.551
+1 Feeding strategy given to the pigs with: Control feed based on the organic 
+specifications and Bio+ feed based on the organic specifications and mainly 
+based on French raw materials, containing faba bean and omega-3 fatty acids 
+sources (camelina meal or linseed extruded meal). Values are least-square 
+means.
+2 P-values of effects of feeding strategy and batch.
+3 Traits scored by an expert and trained group of panellists on a continuous 
+scale from 0 (absence) to 10 (high intensity).
+C. Van Baelen et al.                                                                                                                                                                                                                            
+Meat Science 228 (2025) 109869 
+(Table 5). They were divided into seven groups according to their 
+chemical family: aldehydes, aromatics, S-containing compounds, furans, 
+alcohols, hydrocarbons, and ketones. Most of these compounds have an 
+OAV greater than 1, highlighting an effect on the overall odour, except 
+for benzaldehyde and 2-nonanone. Nonanal had the largest OAV value, 
+followed by octanal, dimethyl trisulfide, 2-pentyl-furan, (E)-2-decenal, 
+and 2-undecenal. The lowest OAV values were found for hexanal, 
+dimethyl disulfide and toluene. Among the 27 volatile compounds: two 
+of them were found in all samples (Bio+ and C), these being benzalde­
+hyde and heptanal. Although some compounds were commonly present, 
+few of them were infrequently found in the meat samples: seven out of 
+the 27 identified compounds were found only in meat from Bio+ pigs 
+((E)-2-decenal, 2-undecenal, 5-ethylcyclopent-1-enecarboxaldehyde, 
+dimethyl trisulfide, cis-2(2-pentenyl)furan, 4-methyl-octane and 2-non­
+anone) and one compound was found only in meat from C pigs (2-(3- 
+methylbutyl)-thiophene). There was no significant effect of the feeding 
+strategy on the relative abundance of the volatile compounds identified 
+in the loin meat (P > 0.14).
+3.3. Multi-dimensional analyses of meat quality traits evaluated in 
+longissimus thoracis et lumborum muscle
+The PCA1 conducted with the sensory traits and volatile compounds 
+included 19 variables (Table 1) and had an overall KMO of 0.84. The two 
+first principal components (PC) explained 52 % of the individual vari­
+ability (Fig. 1). The volatile compounds were mainly projected on PC1 
+(38 %) while the sensory traits were either on the positive or the 
+negative sides of PC2 (14 %). Some of the sensory traits contributed also 
+to PC3, 4 and 5 and altogether the five PCs with eigenvalues >1.0 
+explained 79 % of the variability (data not shown). The bi-plot showed 
+superimposed ellipses signifying no difference in the distribution of in­
+dividuals between the two feeding strategies based on the selected 
+variables (Fig. 1).
+The analysis of the same data using PLS-DA led to the same con­
+clusions as the PCA analysis, these being the two experimental treat­
+ments overlapped, confirming no discrimination between the two 
+feeding strategies in terms of sensory traits and volatile compounds 
+analysed in this trial (Fig. 2A). However, the PLS-DA allowed identifying 
+nonanal, octanal, androstenone, heptanal and red colour of raw pork as 
+the variables that contributed most to the PLS-DA model (VIP score >
+1.0, Fig. 2B). Overall, the variables with VIP > 0.8 had their relative 
+abundance higher in Bio+ than in Control meat. However, the sum of 
+the 4 volatiles (nonanal, octanal, heptanal and hexanal) that had the 
+highest relative abundance in Bio+ (Table 5) did not show any statistical 
+difference between Bio+ and C nor a significant correlation with the 
+flavour of the sensory traits (data not shown).
+For PCA2, 33 variables were considered (Table 1). The four first PCs 
+with eigenvalues >1.0 accounted for 58 % of the variability, with the 
+two first PCs explaining 40 % of the variability (KMO = 0.73). The PC1, 
+accounting for 26 % of the variability, was positively characterized by 
+the projection of volatile compounds (Fig. 3A), while the PC2 account­
+ing for 14 % of the variability grouped the nutritional (fatty acids, 
+anserine) and technological quality traits (colour parameters). Certain of 
+the sensory traits were further projected in the second axis positively or 
+negatively. PC2 was the PC that tends to differentiate the individuals 
+according to the feeding strategy (P = 0.09). However, the first two PCs 
+did not allow a significant differentiation of the two feeding strategies. 
+The discrimination of Bio+ from C was mainly allowed by the third axis 
+(P < 0.001), mostly characterized by the technological traits (pHu and 
+drip loss) while the fourth axis gathered the other sensory traits and 
+seemed to drive the separation by the red colour of raw meat (Fig. 3B).
+4. Discussion
+The purpose of the present study was to compare the effects of two 
+organic feeding strategies on pork quality from non-castrated male pigs. 
+Table 4 
+Odds ratios (OR) and their 95 % confidence intervals of the pig feeding strategy 
+and batch on the perception of specific odours or flavours detected in loin 
+(Longissimus thoracis et lumborum muscle) by the sensory panellists1.
+Feeding strategy 
+(Control/Bio+)2
+Batch (Batch 2/Batch 1)
+Positive 
+tests, %3
+Adjusted OR 
+and 95 % CI4
+P- 
+value
+Adjusted OR 
+and 95 % CI4
+P-value
+Odour 
+descriptors
+Animal
+49.2
+0.87 
+(0.64–1.20)
+0.404
+0.67 
+(0.42–1.06)
+0.084
+Grilled
+41.6
+1.05 
+(0.76–1.45)
+0.777
+0.71 
+(0.39–1.27)
+0.244
+Urine
+17.3
+0.80 
+(0.54–1.20)
+0.282
+1.72 
+(0.76–3.89)
+0.196
+Faecal
+4.6
+1.97 
+(0.86–4.52)
+0.111
+18.93 
+(5.80–61.86)
+<0.001
+Boar
+6.8
+1.15 
+(0.62–2.15)
+0.654
+1.93 
+(0.97–3.84)
+0.059
+Fatty
+5.3
+3.07 
+(1.33–7.06)
+0.009
+1.43 
+(0.46–4.46)
+0.537
+Rancid
+7.8
+1.00 
+(0.57–1.74)
+0.994
+1.16 
+(0.35–3.91)
+0.809
+Milky
+33.3
+0.50 
+(0.13–1.90)
+0.078
+0.71 
+(0.48–1.04)
+0.02
+Sweaty
+9.7
+1.48 
+(0.89–2.49)
+0.133
+1.85 
+(0.66–5.17)
+0.239
+Hay
+16.1
+0.86 
+(0.53–1.41)
+0.555
+0.66 
+(0.37–1.17)
+0.157
+Hazelnut
+6.5
+0.97 
+(0.48–1.94)
+0.922
+0.19 
+(0.06–0.59)
+0.005
+Flavour 
+descriptors
+Animal
+18.1
+0.96 
+(0.66–1.41)
+0.835
+0.54 
+(0.34–0.86)
+0.009
+Grilled
+30.6
+0.92 
+(0.66–1.29)
+0.632
+0.73 
+(0.41–1.29)
+0.275
+Urine
+7.5
+0.83 
+(0.47–1.46)
+0.514
+1.80 
+(0.84–3.88)
+0.134
+Faecal
+0.7
+Statistical analyses were not possible
+Boar
+4.8
+1.10 
+(0.53–2.27)
+0.800
+4.22 
+(1.58–11.25)
+0.005
+Fatty
+4.4
+0.56 
+(0.26–1.21)
+0.138
+1.84 
+(0.63–5.34)
+0.263
+Rancid
+9.3
+1.18 
+(0.72–1.96)
+0.511
+0.79 
+(0.43–1.46)
+0.459
+Milky
+23.2
+1.01 
+(0.66–1.53)
+0.968
+0.48 
+(0.14–1.62)
+0.237
+Sweet
+6.8
+1.94 
+(1.04–3.61)
+0.037
+0.96 
+(0.27–3.36)
+0.944
+Acid
+54.7
+1.31 
+(0.93–1.85)
+0.129
+1.12 
+(0.57–2.20)
+0.748
+Floury
+50.9
+1.07 
+(0.79–1.45)
+0.658
+1.27 
+(0.79–2.06)
+0.321
+Salty
+36.7
+0.83 
+(0.57–1.20)
+0.324
+0.89 
+(0.52–1.51)
+0.657
+Underwood
+1.7
+Statistical analyses were not possible
+Umami
+3.7
+Statistical analyses were not possible
+1 Each of the 13 panellists scored a total of 34 to 77 loins during 5 to 11 
+sessions (6 to 8 different pigs per panellist and per session), leading to a total of 
+individual responses of n = 430 for Control, and n = 458 for Bio+).
+2 Feeding strategy given to the pigs with: Control feed based on the organic 
+specifications and Bio+ feed based on the organic specifications and mainly 
+based on French raw materials, containing faba bean and omega-3 fatty acids 
+sources (camelina meal or linseed extruded meal).
+3 A test was positive when the panellist indicated that the specific odour or 
+flavour was present.
+4 Adjusted odd ratios (OR) and their 95 % confidence intervals (CI) were 
+calculated for the feeding strategy (n = 2) and the batch effects (n = 2) after a 
+mixed generalized linear model using a binomial transformation followed by 
+Anova.
+C. Van Baelen et al.                                                                                                                                                                                                                            
+Meat Science 228 (2025) 109869 
+The originality of the work was not only to combine sensory traits and 
+aromatic volatile compounds evaluated by SPME-GC–MS data in order 
+to describe the organoleptic quality, but also to relate the organoleptic 
+quality dimension with the other quality dimensions with the aim of 
+revealing synergies and/or antagonisms among organic pork di­
+mensions. Few studies compared sensory traits of meat according to pig 
+breeding (Jons¨all et al., 2002; Kongsted et al., 2011) or farming prac­
+tices in organic system (Hansen et al., 2006). To the best of our 
+knowledge, except one study on meat quality from pigs fed for few days 
+with organic diets differing in fermentable fibre content (Hansen et al., 
+2008), no other studies were published on non-castrated male pigs in 
+organic farming. The profile of volatile compounds in meat has been 
+successfully studied in several species including pork (Elmore et al., 
+2001; Lopez-Moreno et al., 2023), lamb (Vasta et al., 2010), goat 
+(Madruga et al., 2009) and beef (Acevedo et al., 2012). Our work thus 
+provided novel insights on this specific topic in organic pork from non- 
+castrated males and integrated them with the sensory analyses data.
+The higher intensity of red colour of raw meat from the Bio+
+compared with C pigs can be explained by their lower lightness, which 
+can be due to their higher ultimate pH, and may improve the appearance 
+of pork for consumers (Gagaoua et al., 2023). Except a slightly lower 
+aromatic persistency score for the Bio+ compared with C pork, the Bio+
+Table 5 
+Effect of the pig feeding strategy on the relative abundance and estimated odour active volatile, odour thresholds and odour description of volatile compounds of loin 
+(Longissimus thoracis et lumborum muscle) aged 8 days.
+LRI 1
+Formula
+Odour thresholds (μg/ 
+kg) 2
+Relative 
+abundance (μg/kg)
+OAV 4
+P-value 
+Odour description 6
+Control 
+Bio+
+Control
+Bio+
+Aldehydes
+(E)-2-decenal
+C10H18O
+1.4
+ø
+23.95
+ø
+17.11
+ø
+Tallow, orange
+2-undecenal
+C11H20O
+ø
+15.62
+ø
+15.62
+ø
+Sweet, soap, fat, 
+green
+5-ethylcyclopent-1-enecarboxaldehyde
+C8H12O
+–
+ø
+12.35
+ø
+ø
+ø
+–
+Benzaldehyde
+C7H6O
+46.8
+40.0
+0.06
+0.05
+0.221
+Almond, burnt, 
+sugar
+Heptanal
+C7H14O
+2.8
+14.3
+16.6
+4.67
+5.87
+0.378
+Fat, citrus, rancid
+Hexanal
+C6H12O
+36.6
+35.2
+7.04
+7.16
+0.830
+Grass, tallow, fat
+Nonanal
+C9H18O
+1.1
+148
+102.1
+135.0
+0.139
+Fat, citrus, green
+Octanal
+C8H16O
+0.6
+54.4
+64.9
+83.7
+106.1
+0.265
+Fat, soap, lemon, 
+green
+Aromatics
+Ethylbenzene
+C8H10
+–
+0.99
+0.98
+ø
+ø
+ø
+floral
+Toluene
+C7H8
+524
+7.04
+7.16
+0.936
+paint
+1,3-bis(1,1-dimethylethyl)-benzene
+C14H22
+–
+3.03
+2.50
+ø
+ø
+0.442
+–
+1-chloro-4-(1-chloroethenyl)-cyclohexene
+C8H10Cl2
+–
+1.43
+1.45
+ø
+ø
+0.896
+–
+1-chloro-5-(1-chloroethenyl)-cyclohexene
+C8H10Cl2
+–
+1.96
+1.35
+ø
+ø
+0.290
+–
+Sulphurous-containing compounds
+2-(3-methylbutyl)-thiophene
+C9H14S
+–
+1.57
+ø
+ø
+ø
+ø
+Sulfur
+2-pentyl-thiophene
+C9H14S
+–
+2.92
+2.12
+ø
+ø
+0.572
+Sweet, fruit
+Dimethyl disulfide
+C2H6S2
+1.1
+9.69
+6.34
+7.72
+5.86
+0.306
+Onion, cabbage, 
+putrid
+Dimethyl trisulfide
+C2H6S3
+0.1
+ø
+3.19
+ø
+31.9
+ø
+Sulfur, fish, cabbage
+Sulfur
+–
+S6
+–
+0.54
+1.38
+ø
+ø
+ø
+sulfur
+Furans
+2-hexyl-furan
+C10H16O
+–
+9.08
+7.54
+ø
+ø
+ø
+Mushroom, earthy
+2-n-heptylfuran
+C11H18O
+–
+5.81
+6.19
+ø
+ø
+0.729
+–
+2-pentyl-furan
+C9H14O
+5.8
+136
+24.1
+23.3
+0.489
+Green bean, butter
+cis-2(2-pentenyl)furan
+C9H12O
+–
+ø
+14.83
+ø
+ø
+ø
+–
+Alcohols
+1-adamantanol
+C10H16O
+–
+4.58
+6.13
+ø
+ø
+ø
+–
+1-octen-3-ol
+C8H16O
+1.5
+5.87
+5.44
+3.71
+3.49
+0.694
+Mushroom, soap
+Hydrocarbons
+2,2,4,4,5,5,7,7-octamethyl-3,6-dioxa-2,4,5,7- 
+tetrasilaoctane
+C10H30O2Si4
+–
+3.93
+3.55
+ø
+ø
+ø
+–
+4-methyl-octane
+C9H20
+–
+ø
+0.64
+ø
+ø
+ø
+–
+Ketones
+2-nonanone
+C9H18O
+ø
+5.89
+ø
+0.14
+ø
+Hot milk, soap, 
+green
+“-“no data found.
+ø below limit of quantification.
+Prevalence = number of samples in which the aroma compound was observed/total amount of samples per feeding strategy × 100 %.
+100 % 74–99 % 50–73 % 25–49 % 0–24 %.
+1 LRI: estimated non polar retention index (n-alkane scale) from Xcalibur software.
+2 Odour threshold values (the latest ones in terms of dates compared to 2024) are obtained from (van Gemert, 2011).
+3 Feeding strategy given to the pigs with: Control feed based on the organic specifications and Bio+ feed based on the organic specifications and mainly based on 
+French raw materials, containing faba bean and omega-3 fatty acids sources (camelina meal or linseed extruded meal).
+4 OAV (odour active value) = relative abundance / odour threshold, calculated from (Han et al., 2020).
+5 P-value of effect of the feeding strategy on the relative abundance of volatile compounds of loin obtained with a mixed model, on R studio software, with the 
+feeding strategy and the batch as fixed effects and the day of analysis as a random effect. Statistical analysis was performed for compounds found in a minimum of 10 
+individuals over 76.
+6 Odour descriptions were obtained from the records in two online databases (https://www.flavornet.org/, https://www.odour.org.uk/), in the non-polar (DB-5) 
+column.
+C. Van Baelen et al.                                                                                                                                                                                                                            
+Meat Science 228 (2025) 109869 
+feeding strategy did not affect the intensities of odours of raw and 
+cooked meat. Most importantly, the occurrence of descriptors of odours 
+and flavour traits show very low problems of pork boar taint, in agree­
+ment with the fact that none of the carcasses were detected as boar- 
+tainted by the human nose test undertaken at the slaughterhouse by 
+trained and experienced staff (Van Baelen et al., 2024). Indeed, among 
+the two Bio+ pigs and two C pigs exhibiting high backfat skatole con­
+centrations (i.e. over 0.15 μg/g; Van Baelen et al., 2024), meat from only 
+one Bio+ pig was found to exhibit faecal and boar odours (by only two 
+panellists) and faecal flavour (by only one panellist). The two Bio+ pigs 
+exhibiting high backfat androstenone concentrations (i.e. over 3.0 μg/g; 
+Van Baelen et al., 2024) were found to exhibit meat urine odour by three 
+panellists, whereas none of the panellists detected boar odour, or urine 
+or boar flavour in these meat samples. The low boar taint incidence in 
+our experiment may be explained by the average low concentrations of 
+skatole and androstenone in the backfat samples, regardless of the 
+feeding strategy. This can be also related to the overall low intramus­
+cular fat content in the loin meat samples. The presence of fibre in the 
+Bio+ and the C diets, which has been shown to reduce gut skatole 
+production from tryptophan (Wesoly & Weiler, 2012), as well as the 
+regular addition of fresh straw in the pen to maintain the bedding area 
+clean along the experiment (Prunier et al., 2013), could have contrib­
+uted to limit the backfat skatole concentration. Besides, in our experi­
+ment, the Pi´etrain boars (Pi´etrain NN; Nucleus, Le Rheu, France) used to 
+inseminate sows were chosen for their low risk of androstenone-related 
+odours. Analyses of the odds ratios indicated that the likelihood of faecal 
+and boar odours as well as boar flavour was higher for the pigs from the 
+second than for the first batch. This may be explained by the higher 
+concentration of backfat skatole in pigs from the second than from the 
+first batch (Van Baelen et al., 2024). Indeed, skatole has a strong faecal 
+odour (Lundstr¨om et al., 2009; Zamaratskaia & Squires, 2009).
+The volatile compounds analyses revealed several chemical families, 
+illustrating the diversity of molecules present in pork, even though no 
+significant effect of the feeding strategy were found on the calculated 
+odour active values of these compounds. The compounds of the alde­
+hyde family result from the oxidation of lipids (oleic acid and linoleic 
+acid autooxidation, or other ones). The relationship between precursor 
+compounds and their oxidation products is well established (Aaslyng & 
+Meinert, 2017; Aquilani et al., 2018; Zang et al., 2020). Specifically, 
+hexanal, which is a typical marker for lipid oxidation (Goethals et al., 
+2020), is derived from linoleic acid and octanal and nonanal from oleic 
+acid (Cui et al., 2023; Wojtasik-Kalinowska et al., 2018). These com­
+pounds contribute to the overall flavour and allows the development of 
+the fatty, grassy, greeny, almond or even sweet odours in the cooked 
+meat, mainly thanks to their low thresholds (Sohail et al., 2022). These 
+aromatic compounds can show a wide range of odours, such as the 
+“painty” odour of toluene and the “floral” odour of ethylbenzene, as 
+highlighted by Giri et al. (2010) and the website www.flavornet.org. The 
+S-containing compounds give sulphurous, cabbage and fishy odour. For 
+example, dimethyl disulphide, which is obtained from methionine 
+metabolism, is an important fraction of aroma in fish paste products 
+(Giri et al., 2010) and with dimethyl trisulfide, they both have a strong 
+Fig. 1. First Principal Component Analysis (PCA1) on variables associated to organoleptic properties of loin and volatile organic compounds. Bi-plot highlighting the 
+extent of separation of the feeding strategies is given in the bottom right of the projection of variables within the two first components. The overall Kaiser-Meyer- 
+Olkin (KMO) computed for the PCA is 0.84. The projection of the individuals of control (orange) and Bio+ (green) are encircled in ellipses (x,y-means ± x,y-standard 
+deviation), while the means depicts the barycentre of each ellipse. (For interpretation of the references to colour in this figure legend, the reader is referred to the web 
+version of this article.)
+C. Van Baelen et al.                                                                                                                                                                                                                            
+Meat Science 228 (2025) 109869 
+sulphurous odour (Wojtasik-Kalinowska et al., 2018). 2-pentylthio­
+phene, which is a product from the Maillard reaction, gives a sweet 
+odour of the meat (Sohail et al., 2022). Furans are generally found in low 
+number of compounds in pork (Mottram, 1985) and they give a buttery 
+and earthy odour. Two compounds that are not usually found in pork 
+were detected in our study these being 2-n-heptylfuran reported in 
+chicken with fatty odour and cis-2(2-pentenyl)furan reported in crab 
+with tomato-like odour (Sohail et al., 2022). Alcohols, mainly generated 
+as the reaction products of lipid oxidation, were detected in meat of the 
+two experimental groups (Bio+ and C pigs), but in low abundance. 
+Compared to other volatile compounds, 1-Octen-3-ol was the only 
+alcohol with an established odour threshold. It has been reported to be 
+generated by β-oxidation (Ahamed et al., 2023). Cheng et al. (2023)
+reported that 1-octen-3-ol was the most abundant alcoholic compound 
+in cooked Tibetan pork, and significantly contributed to pork flavour 
+due to its low odour threshold. In contrast, we found in this trial low 
+relative abundances of this compound. This can be attributed to the 
+presence of vitamin E in our pork samples after 7 days of ageing what­
+ever the feeding strategy, which may have helped prevent oxidation 
+(Van Baelen et al., 2024). The compound 1-octen-3-ol is also a key 
+compound in pork flavour and other studies detected this compound in 
+pork broth (Chang et al., 2021) and in precooked pork after reheating 
+(O’Sullivan et al., 2003; Zang et al., 2020). It has been proposed as a 
+driver of the overall pork aroma because it imparts a potent mushroom 
+odour with a lower odour threshold (Song et al., 2017). Hydrocarbons 
+are modulated by the content of muscle glycogen and there is a positive 
+correlation between roasty aroma and carbohydrates content (Aaslyng 
+& Meinert, 2017). In our experiment, the glycolytic potential of the LTL 
+muscle was lower in the Bio+ compared to C pigs (Van Baelen et al., 
+2024), but no differences were found in the concentration of hydro­
+carbons, which were relatively common (Han et al., 2020). Regarding 
+the roasty aroma, cooked meat contains carbohydrates which increase 
+as the end-point cooking temperature, hence allowing more time to the 
+reaction to occur (Aaslyng & Meinert, 2017). Some compounds like (E)- 
+2-decenal, 
+2-undecenal, 
+5-ethylcyclopent-1-enecarboxaldehyde, 
+dimethyl trisulfide, cis-2(2-pentenyl)furan, 4-methyl-octane and 2-non­
+anone, with high OAV, were found only in the meat from Bio+ pigs. 
+They can be considered as volatiles signatures of Bio+ meat, as the diet 
+being one of the main source of volatile compounds in meat (Mottram 
+et al., 2004). The presence of the three aldehydes, mainly originating 
+from the oxidation of FA, might be directly link to the greater concen­
+tration of crude fat and of unsaturated FA in Bio+ feeds, compared with 
+the controls (e.g., 83.5 vs 78.2 % of unsaturated FA in the Bio+ and C 
+finishing diets, respectively). Oxidation might have occurred in the 
+Bio+ feeds containing camelina meal (growing diet) or extruded linseed 
+(finishing diet) that were not enriched in antioxidant compounds such as 
+vitamin E. Even though it was not established in pork, the use of forages 
+in the Bio+ feeding strategy could also explain the exclusive presence of 
+some aromatic compounds in Bio+ pork, as found in beef from silage-fed 
+compared with concentrate-fed steers (Elmore et al., 2004).
+Other flavour compounds such as ketones are derived from lipid 
+oxidation and they are likely to be produced by thermal oxidation or 
+degradation of polyunsaturated fatty acids (Zang et al., 2020). The fact 
+that in our study the meat was minced and cooked at +103 ◦C before the 
+analysis of volatile compounds, may have allowed the roasty aromas to 
+be released more easily and carried into the vial, thereby detected. 
+Freshly cooked loin may contain fewer compounds than cooked ham or 
+cured pork products. For example, 31 aroma-active compounds were 
+identified in cooked Tibetan fresh pork within two muscles, Longissimus 
+thoracis et lumborum and Semitendinosus, and across different sampling 
+locations (Zhao et al., 2025). Twenty-nine volatile compounds were 
+found in cooked ham (Benet et al., 2015), and up to 100 or more are 
+usually identified in dry-cured ham (Gandemer, 2002; Marusic et al., 
+2014; Pugliese et al., 2009) or dry-fermented sausages (Marco et al., 
+2004). Although some compounds are known to be particularly smelly, 
+it is the balance between compounds that causes the odour and/or 
+flavour. All together, these compounds produce a cocktail of odours and 
+flavours that can vary due to the conditions of storage, cooking or 
+extraction before SPME-GC–MS analysis. As most of the compounds 
+have an OAV above 1, these ones are considered as important for the 
+overall aromatic profile of the meat. Also, not all volatile compounds 
+described in the literature could be detected in our samples, which can 
+be attributed to the specific parameters used for SPME-GC–MS. Indeed, 
+this explorative method allows the identification of certain volatile 
+Fig. 2. Partial least squares-discriminant analysis (PLS-DA). A) Projection of the pigs according to their feeding strategy on the two first components of the PLS-DA. 
+B) The top 15 variables are given and highlighted by the variable importance in projection (minimal VIP score ≥0.8 in red and robust VIP ≥1 in black). (For 
+interpretation of the references to colour in this figure legend, the reader is referred to the web version of this article.)
+C. Van Baelen et al.                                                                                                                                                                                                                            
+Meat Science 228 (2025) 109869 
+compounds in meat, but the odour and flavour perceived at eating do 
+not solely depend on volatile compounds, as non-volatiles compounds 
+also contribute (Gorbatov & Lyaskovskaya, 1980). For example, 
+androstenone and skatole could not be detected by the SPME-GC–MS 
+analysis due to their high molecular weight. It is also difficult to make 
+links with the occurrences of meat odour and flavour descriptors, due to 
+the low occurrence of several descriptors such as rancid, boar and fatty.
+The feeding strategy had only minor effects on the sensory properties 
+of meat and did not significantly affect the concentration of most of the 
+volatile compounds that were present in the pork from the two strate­
+gies, similar to what has been observed by Wojtasik-Kalinowska et al. 
+(2018) using 3 % linseed oil in the diet. The composition of the feed 
+might have an effect on the presence and abundance of volatile com­
+pounds, either directly in the feed or via the action of the microflora. The 
+complexity of the Bio+ diets might explain the greater number of vol­
+atiles compounds in pork from Bio+. In particular, the finishing diet 
+used for the Bio+ strategy contained soyabean meal, sunflower meal, 
+extruded linseed and faba beans as protein sources whereas the diet used 
+for C was based only on soybean meal. Furthermore, the higher levels of 
+aldehyde in muscle from the Bio+ diet may be due to the use of linseed 
+or sunflower meal in the finishing Bio+ diet (Orlova et al., 2021; 
+Pointner et al., 2024). A greater complexity of the aromatic profile of 
+dry-fermented sausages, prepared from outdoor pigs supplemented with 
+alfalfa hay was also found compared with conventional indoor pigs, 
+which was explained by more lipid peroxidation, less lipid β-oxidation, 
+less amino acid degradation, less volatiles from spices (Skrlep et al., 
+2018). Differences in aromatic compounds depending on animal feeding 
+strategy have also been reported in other species and animal-based 
+products, like in cheese depending on the nature of forages and 
+pasture diversity (Martin et al., 2005) or in beef from steers fed with 
+either grass silage and sugar beet pulp or concentrates (Elmore et al., 
+2004).
+The multi-dimensional analyses showed a certain number of re­
+lationships among the variables used, most importantly between the 
+volatile compounds and the sensory traits, but did not allow to observe a 
+difference in the overall organoleptic quality between the two feeding 
+strategies. This was in agreement with the observation that the feeding 
+strategy had no impact on most of the sensory and aromatic compound’s 
+variables evaluated in Bio+ compared to the control. Despite variability 
+between samples for androstenone and skatole contents, these do not 
+contribute to the main axes, confirming that in our experimental con­
+ditions no odour or flavour issues due to “boar tainted” males were 
+Fig. 3. Second Principal Component Analysis (PCA2) performed to integrate growth performance, technological, nutritional and organoleptic properties of loin, 
+including volatile organic compounds. A) Projection on the PCs 1 and 2 of the variables and related the bi-plot highlighting the extent of separation of the feeding 
+strategies given in the bottom. B) Projection on the PCs 3 and 4 of the variables and the related bi-plot highlighting the extent of separation of the feeding strategies. 
+For each bi-plot, an analysis of variance has been conducted and the results were considered statically different at the level of 5 % using Tukey post-hoc test. The 
+biplots depicting the overall projection of the individuals of control (orange) and Bio+ (green) are encircled in ellipses (x,y-means ± x,y-standard deviation), while 
+the means depicts the barycentre of each ellipse. (For interpretation of the references to colour in this figure legend, the reader is referred to the web version of 
+this article.)
+C. Van Baelen et al.                                                                                                                                                                                                                            
+Meat Science 228 (2025) 109869 
+detected. This allows us to conclude that the Bio+ feeding sustainable 
+strategy is not deteriorating the quality of organic pork nor it improves 
+significantly the organoleptic quality. The PCA conducted using the 
+sensory traits and volatile compounds did not allow to separate the two 
+feeding strategies, confirming the lack of differences in the relative 
+abundance of the aromatic compounds identified in meat between the 
+experimental treatments. Although the composition of volatile com­
+pounds is greatly variable from one individual to another, the separation 
+could not be driven by the variables used for the analysis. These findings 
+can be explained by several reasons. First, due to the complexity of the 
+aromas from the feeding strategies. Second, the method enables the 
+detection of only part of the aromatic molecules. Third, the narrow 
+range in the sensory traits between the two experimental treatments 
+does not favour observing aroma differences. However, the PCA con­
+ducted using other variables, these being growth performance, techno­
+logical, nutritional and sensory traits, and aromatic profiles, allowed to 
+observe a weak differentiation between feeding strategies, mostly driven 
+by technological and nutritional quality traits and to some extent by the 
+red colour of raw meat. Overall, the multivariate and chemometrics 
+analyses failed to distinguish the two feeding strategies, hence allowing 
+us to conclude that the Bio+ feeding strategy may be a win-win 
+approach to keep the organic pork quality traits high while improving 
+the image quality by feeding the animals with a part of locally produced 
+raw ingredients. The comparison of the environmental footprints of the 
+two feeding strategies warrants further investigation.
+5. Conclusion
+Overall, the feeding strategy affected some sensory traits of organic 
+pork, with a more intense red colour and a slightly lower aromatic 
+persistency of loin meat from Bio+ compared to Control pigs, but 
+without any significant effect on tenderness, juiciness, odour or flavour 
+scores. The aromatic profile revealed a greater diversity of volatile 
+compounds in meat from Bio+ pigs, probably due to the diversity of the 
+ingredients used in this feeding strategy. However, the integration of the 
+sensory and aromatic profiles of pork using multivariate analysis did not 
+allow to discriminate the two feeding strategies. Nevertheless, differ­
+ences between the two feeding strategies were observed depending on 
+whether axis of the PCA was considered. Finally, our study shows that it 
+is possible to raise non-castrated males in organic farming while limiting 
+the risk of pork boar taint for the consumers.
+Consent form
+This study does not involve any experimentation with human sub­
+jects. Consent has been obtained from each panellist for the sensory 
+analysis which was managed by IDELE laboratory.
+CRediT authorship contribution statement
+Chlo´e Van Baelen: Writing – review & editing, Writing – original 
+draft, Visualization, Methodology, Investigation, Formal analysis, 
+Conceptualization. Lucile Montagne: Writing – review & editing, 
+Validation, Supervision, Resources, Project administration, Methodol­
+ogy, Funding acquisition, Conceptualization. Mohammed Gagaoua: 
+Writing – review & editing, Validation, Methodology. Armelle Prunier: 
+Writing – review & editing, Validation, Methodology, Funding acquisi­
+tion, Conceptualization. Stefaan De Smet: Writing – review & editing, 
+Validation, Methodology, Conceptualization. Els Vossen: Writing – re­
+view & editing, Validation, Methodology, Conceptualization. B´en´edicte 
+Lebret: Writing – review & editing, Validation, Supervision, Resources, 
+Project 
+administration, 
+Methodology, 
+Funding 
+acquisition, 
+Conceptualization.
+Declaration of generative AI and AI-assisted technologies in the 
+writing process
+The authors did not use any artificial intelligence assisted technol­
+ogies in the writing process.
+Financial support statement
+This work was supported by Institut national de recherche pour 
+l’agriculture, l’alimentation, et l’environnement (INRAE) and national 
+programme Casdar FARINELLI. This project is part of a PhD (C. Van 
+Baelen) co-funded by INRAE (METABIO m´etaprogramme) and the 
+Brittany region. C. Van Baelen also received a mobility grant (Rennes 
+Metropole and the Brittany region) for carrying out part of the labora­
+tory analyses at Ghent Universtity, Belgium.
+Declaration of competing interest
+The authors declare that they have no known competing financial 
+interests or personal relationships that could have appeared to influence 
+the work reported in this paper.
+Acknowledgements
+The authors thank S. Ferchaud, S. Moreau, T. Terrasson, and D. 
+Grivault from Porganic, INRAE GenESI, 86480 Rouill´e France for animal 
+care and sample collection, and E. Kowalski for her support at Ghent 
+University.
+Appendix A. Supplementary data
+Supplementary data to this article can be found online at https://doi. 
+org/10.1016/j.meatsci.2025.109869.
+Data availability
+None of the data were deposited in an official repository.

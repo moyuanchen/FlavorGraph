@@ -1,0 +1,169 @@
+Drying-method dictates green-tea flavor: Key odorants, OAV-based markers and precursor fate mapped by GC-MS/O and targeted metabolomics
+
+Green tea occupies a prominent position in the Chinese tea market. Although drying the tea constitutes a critical processing step, its mechanistic impact on aroma quality remains unclear. This study aimed to investigate the effects of three drying methods—roasted drying (RD), pan drying (PD), and sun drying (SD), namely, on green tea aroma formation. Sensory molecular science and targeted metabolomic analyses indicated that PD resulted in distinct chestnut- and bean-like aromas, while SD resulted in fatty and green aromas. (E)-2-heptenal, (E)-2-octenal, and nonanal, characteristic of SD green tea, were found to be the key sources of fatty aroma. These compounds are typically produced by the degradation of unsaturated fatty acids such as linoleic, oleic, and palmitic acids. Conversely, 2,5-dimethylpyrazine and 3,5-diethyl-2-methylpyrazine, generated through the Maillard reaction (MR), were identified as primary contributors to the chestnut- and bean-like aromas resulting from PD. Precursor analysis (soluble sugars, free amino acids, fatty acids, and MR intermediates) substantiated these findings. This study systematically elucidates drying-driven aroma modulation mechanisms, providing a theoretical foundation for optimizing the aroma quality of green tea.
+
+Graphical abstract
+
+Highlights
+
+Significant effect of drying method on aroma quality of green tea.
+
+PD mainly shows chestnut-like and bean aromas SD is fatty and green.
+
+SD converts more fatty acids into substances that produce a green and fatty.
+
+PD has a stronger Maillard reaction and contributes to the chestnut-like and bean.
+
+Introduction
+
+Green tea, the non-fermented tea category with the largest production in China, owes its characteristic aroma to the final drying step.
+
+Green tea processing involves fixation, rolling and drying. Drying, the final step, critically defines product quality. Traditional drying methods include pan drying (PD), roasted drying (RD), and sun drying (SD). While advanced techniques (e.g., vacuum freeze-drying, far-infrared drying, and microwave drying) have emerged, hot-air drying and heat-conduction drying remain predominant due to their cost-effectiveness. A study on Pu-erh tea showed that sun-dried samples exhibited a 36.21 % higher methoxybenzene content than control samples, imparting aged and herbal notes, whereas mechanically dried samples showed weaker aroma characteristics. demonstrated that simplified baking techniques effectively enhanced tea aroma while preserving its original fragrance. Traditional drying methods are widely adopted in green tea production owing to their cost effectiveness and operational simplicity; however, the mechanisms through which PD, RD, and SD influence aroma formation call for deeper analysis.
+
+Tea aroma arises from four pathways: carotenoid degradation, glycoside hydrolysis, lipid oxidation, and Maillard reaction. Drying removes excess moisture, facilitates biochemical transformation, and enhances aroma. The sensory characteristics of green tea vary based on the drying method; however, the underlying mechanisms remain unclear. Therefore, this study employed PD, RD, and SD to process green tea and used metabolomic and sensomic analyses to identify key aroma compounds and elucidate aroma formation mechanisms, thereby establishing a theoretical framework for optimizing the aroma quality of green tea.
+
+Materials and methods
+
+Chemicals and reagents
+
+(E)-2-Hexenal, Heptanal, 2,5-Dimethylpyrazine, (E)-2-Heptenal, 1-Octen-3-ol, β-Myrcene, Octanal, (E)-2-Octenal, E-Linalool oxide (furan). Nonanal, 3,5-Diethyl-2-methylpyrazine, Methyl salicylate, β-Cyclocitral, Neral, Geraniol, Indole, cis-Jasmone, trans-β-Ionone were purchased from Maclean's Biochemicals Ltd (China) (Shanghai, China).Hexanal, Linalool, Decanoic acid ethyl ester (purity >99 %), α-linolenic acid, linoleic acid, oleic acid, arachidonic acid, stearic acid and (Z)-11-eicosatetraenoic acid, BSTFA Purchased from Aladdin Biochemistry and Technology Co., Ltd., Shanghai, China.
+
+The n-alkanes (range C6-C40), methoxylamine hydrochloride, pyridine and all amino acid standards were provided by Maclean's Biochemicals Co., Ltd., Shanghai, China. Methanol and isopropanol are sourced from Merck (Darmstadt, Germany). Anhydrous Ethanol supplied by Zhan Yun Chemical Co.Sulphuric acid(H2SO4), anhydrous sodium sulphate(Na2SO4) and sodium chloride were supplied by Sinopharm Chemical Reagent Co Ltd (Shanghai, China).Hexane (≥98.5 %) and heptane (≥99 %) Purchased from Anaqua Chemicals Supply (Wilmington, Delaware, USA).Toluene (≥99.5 %) Purchased from Siloon Science Co.As for sugar standards, they were obtained from Anpel Co., Ltd. (Shanghai, China), ZZBIO Co., Ltd. (Shanghai, China) and TCI Development Co.Deionised water is produced using a Milli-Q water purification system (Millipore Corporation, Billerica, Massachusetts, USA).Finally, a manual sampling holder for the inclusion of solid phase microextraction (SPME) fibre tips and divinylbenzene/carboxylate/polydimethylsiloxane (50/30 μm) microextraction fibre tips was purchased from Supelco (Bellefonte, Pennsylvania, USA).
+
+Sample collection and preparation
+
+Acquisition process of PD, RD, and SD. PD; Pan drying; RD: Roasted drying; SD: Sun drying.
+
+Fig. 1
+
+In October 2023, fresh tea leaves of the group variety green tea, consisting of one bud and two leaves, were harvested in Hefei City, Anhui Province, China (located between 30°57′N and 32°32′N latitude, 116°41′E and 117°58′E longitude). All tea leaves were sourced from a single 0.3-ha tea garden (Anhui Agricultural University Educational Demonstration Base). All tea leaves are harvested from the same 0.3-ha plantation and picked within 30 min. The leaves were spread out indoors for 4 h at 25 °C and subsequently fixation for 3 min at 270 °C. The total leaf mass was then randomly divided into three drying sub-batches (PD, RD, SD). Thus, season, variety, harvesting criteria, and all pre-drying processing steps were identical; the sole controlled variable was the drying method. After appropriate rolling, the leaves were evenly divided into three groups and dried to 6 % moisture content using different methods: the PD group was pan-dried at 90 °C, the RD group was oven-dried at 80 °C, and the SD group was sun-dried for 15 h until reaching approximately 6 % moisture content, depending on the weather conditions that day(Sun-drying in late autumn was opportunistic; industrial production should use summer or spring lots with stable sunshine). The test temperature is leaf surface temperature (measured with a handheld infrared thermometer). All samples were stored at 4 °C and freeze-dried for analysis (Fig. 1).
+
+Technical replication ≥3 within each drying group. Each drying sub-lot was independently processed in three parallel trays (n = 3) and later mixed to obtain three analytical replicates. Consequently every VOC, precursor or sensory value is mean ± SD of three independent technical repeats, not one.
+
+Analysis of volatile organic compounds in samples
+
+Headspace solid-phase microextraction of volatile organic compounds
+
+Volatile organic compounds (VOCs) were extracted using headspace solid-phase microextraction (HS-SPME) following procedure outlined by. Tea leaves (3.0 g) were infused with purified water (150 mL, 100 °C, 5 min). The filtrate was cooled to room temperature, and the tea infusion (10 mL) was transferred to a 20-mL headspace flask containing NaCl (3.0 g, NaCl was pre-dried at 180 °C for 4 h) and an internal standard (3 μL of 5 mg/L ethyl decanoate). The headspace flask was placed in a water bath with a magnetic stirrer (60 °C, 15 min), and a fiber-tipped probe was inserted in the flask to adsorb the VOCs from the tea leaves (60 °C, 45 min).
+
+Gas chromatography–mass spectrometry analysis of VOCs
+
+VOCs were separated using a gas chromatography–mass spectrometry (GC–MS) system (8890B/5977B; Agilent, USA) equipped with an HP-5MS column (30 m × 0.25 mm × 0.25 μm), with helium serving as the carrier gas (1.0 mL/min). The electron impact ionization (70 eV) mode was used, and scans were recorded in the range of m/z 30–350. The temperature programming parameters are listed in Table S1.
+
+Analysis of key active VOCs
+
+Gas chromatography–olfactometry analysis of VOCs
+
+Gas chromatography–olfactometry (GC-O) analysis was performed in a 1:1 splitless mode using an 8890B–5977B GC-MS instrument equipped with an olfactory detection port. The operating procedure was the same as that for GC-MS (Section 2.3.2). A trained panelist (n = 9; 22–32 years old; >30 h of training) rated the aroma intensity (AI) on a scale of 1–4 (weak to extreme, respectively). Each extract was evaluated on three non-consecutive days (morning, 10:00–12:00). The same sample was presented in random 3-digit codes; at least 30 min break between runs. A peak was accepted when ≥5 panelists recorded the same odor descriptor in ≥2 runs. AI (aroma intensity) = average of the accepted scores.
+
+Identification and quantification of VOCs
+
+VOCs were identified by matching retention indices (RIs; deviation <20) with entries in the National Institute of Standards and Technology (NIST) database. The relative concentrations of VOCs were determined using ethyl decanoate as an internal standard, whereas absolute quantification was performed using external standards.
+
+Calculation of the odor activity value
+
+The odor activity value (OAV) was used to evaluate the contribution of VOCs to the total aroma of green tea. It was calculated as the ratio of the concentration of each VOC to the threshold concentration of VOCs in aqueous solution. OAV = C_i/OT_i, where C_i is the measured concentration of the compound in the tea infusion (μg L−1) and OT_i is its odor threshold in water (μg L−1). When the OAV was ≥1, the VOC had a significant effect on the total aroma of green tea.
+
+Determination of aroma precursor content
+
+Determination of free amino acid content
+
+Free amino acid concentrations were determined using a high-speed amino acid analyzer (L-8900, Tokyo, Japan). The amino acids were extracted and detected as described previously.
+
+Determination of fatty acid content
+
+The methods of fatty acid extraction and sample preparation for GC-MS were consistent with those reported by. Briefly, samples were weighed (0.1 g) and mixed with an extraction solution (0.5 mL n-hexane/isopropanol, 3:2 v/v) and Na2SO4 solution (0.25 mL, 6.7 %). After vortex mixing the solution, centrifuge it (16020×g, 15 min, 4 °C). Repeat twice, draw off the supernatant twice and mix, then perform nitrogen blowing (4 °C water bath, nitrogen gas). Subsequently, 1 mL of methylation reagent (methanol/toluene/H2SO4, 88:10:2 v/v/v) was added every three times, and the solution was placed in a water bath (80 °C, 1 h). While the solution cooled to room temperature, 1 mL of heptane was added every two times for fatty acid extraction. The two extracts were combined and transferred to a 2-mL volumetric flask (volume made up with heptane). Excess moisture was removed using Na2SO4 (0.4 g), and the extract was filtered into a sample bottle (0.22-μm membrane). The extracted fatty acids were identified using an Agilent 7890A gas chromatograph equipped with a DB-WAX column (30 m × 0.25 mm × 0.25 μm) and a 5975C mass spectrometer.
+
+Determination of the intensity of the Maillard reaction
+
+The intensity of the Maillard reaction was measured using a method described by with moderate modifications. Briefly, samples were diluted 10-fold with pure water, and a spectrophotometer was used to measure absorbance in the wavelength range of 294–420 nm. Furthermore, fluorescence intensity was measured at an excitation wavelength of 347 nm and an emission wavelength of 300–400 nm.
+
+Determination of sugar content
+
+Tea powder (0.02 g) was dissolved in an extraction solution (500 μL, methanol/isopropanol/water, 3:2:2 v/v/v), vortexed (3 min), sonicated (4 °C water bath, 30 min), and centrifuged (12,000 rpm; 3 min; 4 °C). The supernatant (50 μL) was mixed with an internal standard (1000 μg/mL; 20 μL) and evaporated under nitrogen. A total of 50 μL of the solution was diluted with hexane to 1 mL and filtered into a brown vial (0.22-μm filter membrane).
+
+Quantitative descriptive analysis and aroma recombination
+
+Quantitative descriptive analysis (QDA) was used to assess differential characteristics between tea samples. The QDA review team comprised 15 trained members (n = 15; 22–32 years old; >30 h of training). Tea was brewed following the method described in Section 2.3.1. and filtered into a brown sniffing bottle. The evaluators were first required to provide a written description of the tea samples and select the seven predominantly used words as representative description of the sample aroma. These words were floral (cymbidium), sweet (honey water), fruity (apple), bean (roasted soybean), chestnut-like (fried chestnut), green (grassy), and fatty (soapy water). The scoring standard is a 10-point scale (1–3 points, weak or imperceptible; 4–6 points, moderate; and 7–10 points, strong).
+
+Aroma recombination test was performed on 16 VOCs with OAVs ≥1 to verify their accuracy. All internal standard constituents were added at the concentrations detected in the samples. The recombination samples were compared with the original tea infusion, and the intensities of floral, sweet, fruity, bean-like, chestnut-like, green, and fatty aromas were scored.
+
+Our institution granted ethical approval for sensory experiments involving humans. Participants provided informed consent by confirming their understanding of the confidentiality of the responses and agreeing to participate in the assessment. They were informed that they could withdraw from the study at any time without providing a reason. The tea products assessed were safe for consumption.
+
+Statistical analysis
+
+All data were obtained through three repeated measurements and expressed as the mean ± standard deviation (SD). Unless otherwise stated, all chemical and sensory measurements were performed in three independent replicates (separate trays/brews/extractions) and the results are given as mean ± SD. Vision charts were generated using Origin 2021, ChiPlot (https://www.chiplot.online), and TBtools.
+
+Results and discussion
+
+Aroma characteristics under different drying methods
+
+Quantitative description analysis of aroma and aroma recombination radar chart. (A) Comparison of PD, RD, and SD; (B) Comparison of PD and PD recombination; (C) Comparison of RD and RD recombination; (D) Comparison of SD and SD recombination.
+
+Fig. 2
+
+QDA was used to quantify the effects of PD, RD, and SD on the intensities of floral, sweet, fruity, bean-like, chestnut-like, green, and fatty aromas in green tea samples. As shown in Fig. 2A, no profound differences were observed in the scores of floral, sweet, or fruity aroma among the three groups. Specifically, the scores of bean-like and chestnut-like aromas were the highest in the PD group, followed by the RD and SD groups. The scores of bean-like aroma in the PD group were 1.2 and 1.7 times higher than those in the RD and SD groups, respectively, whereas the scores of chestnut-like aroma in the PD group were 1.2 and 2 times higher than those in the RD and SD groups, respectively. The scores of green and fatty aromas were the highest in the SD group, followed by the RD and PD groups. The green aroma scores in the SD group were 1.6 and 1.3 times higher than those in the PD and RD groups, respectively, and the fatty aroma scores in the SD group were 1.5 times higher than those in the PD and RD groups. Compared with the PD and SD groups, the RD group scored relatively evenly across most aromas, which may be related to the drying temperature. The RD group's temperature fell between the high-temperature, short-duration PD (90 °C) and the low-temperature, long-duration SD (30 °C), resulting in moderate Maillard reaction products and lipid oxidation products. This explains the “medium” QDA scores. SD represents a low-temperature, long-duration drying method, while PD is a high-temperature, short-duration drying method. The moderate aroma of RD likely results from the combination of mild heat, lower humidity and continuous air flow, which balance Strecker degradation and aldehyde stripping, avoiding the extreme pyrazine dominance of PD or the aldehyde accumulation of SD. As processing temperature increases, the aroma of green tea transitions from light to chestnut-like aroma, then to bean-like, and ultimately to a chestnut-like and bean-like characters typical of premium pan-fired green tea aroma. Therefore, different drying methods have different effects on the aroma of green tea.
+
+Analysis of VOCs under different drying methods
+
+HS-SPME-GC-MS detection results of volatile organic compounds in tea samples. (A) Venn diagram of VOC counts in PD, RD, and SD; (B) Stacked graph of total relative concentrations in different tea samples; (C) Principal component analysis distribution diagram of VOCs in different tea samples; (D) Volcano plot of different VOCs between SD vs. PD; (E) Volcano plot of different VOCs between RD vs. PD; (F) Volcano plot of different VOCs between RD vs. SD; (G) Heat map of differences in VOC content between PD vs. SD and RD; (H) Heat map of differences in VOC content between SD vs. PD and RD.
+
+Fig. 3
+
+To investigate the effects of PD, RD, and SD on the aroma characteristics of green tea, VOCs in tea samples were extracted and identified using HS-SPME and GC-MS, respectively. A total of 129 VOCs were detected in the green tea samples processed using three distinct drying methods (Table S2). As shown in Fig. 3A, a total of 68, 67, and 93 VOCs were detected in the PD, RD, and SD groups, respectively. Among them, 34 VOCs were common to the three groups, whereas 18, 14, and 32 VOCs were unique to the PD, RD, and SD groups, respectively. As shown in Fig. 3B, these VOCs were divided into seven categories based on their functional groups: alcohols, aldehydes, alkenes, esters, heterocyclic compounds, ketones, and others. Their relative concentration levels were as follows: SD (73.02 μg/L) > PD (70.28 μg/L) > RD (35.90 μg/L). Studies have shown that the concentration of VOCs in green tea is influenced by the drying method. During drying, tea leaves are exposed to varying degrees of heat and drying time, both affecting the extent of enzymatic and oxidative reactions and consequently influencing the production of VOCs. Among the seven VOC categories, alcohols and aldehydes accounted for the majority of the total concentration of VOCs. Alcohols constitute 20 %–40 % of the total VOC content in green tea, making them one of the most abundant aroma-active compounds. They serve as the primary VOCs responsible for various tea aromas, such as fresh, floral, fruity, and woody notes. The SD group had the highest concentrations of aldehydes, alkenes, and ketones; the PD group had the highest concentration of heterocyclic compounds; and the RD group had moderate concentrations of these VOCs. Regarding aldehydes, C6 aldehydes (such as chlorogenic aldehyde and hexanal) are considered the primary source of the strong “grass-like aroma” or green aroma. The degradation rate of green aroma–dominant aldehydes during fixation can reach approximately 70 %; however, substantial residues may remain when drying temperatures are insufficient. Heterocyclic compounds such as pyrazines and pyrroles are key contributors to the roasted aroma of green tea, imparting caramel and nutty notes and enhancing overall richness. These findings are consistent with the QDA results.
+
+Drying-induced volatile discrimination
+
+Multivariate statistical analysis was used to assess how PD, RD, and SD affected the VOC content. As shown in Fig. 3C, principal component analysis (PCA) divided the samples into three groups, showing good discrimination. To examine how the three drying methods affected green tea aroma, we identified differentially expressed VOCs between groups based on the criteria of |log2(fold change) | values of ≥0.58 and p-values of <0.05.
+
+PD versus SD and RD: As shown in Fig. 3D, E, and G, 30 VOCs were upregulated and 56 VOCs were downregulated in the PD group compared with the SD group, whereas 40 VOCs were upregulated and 33 VOCs were downregulated in the PD group compared with the RD group. We found that heterocyclic VOCs were more abundant in terms of both concentration and number in the PD group. Among these VOCs, 1-ethylpyrrole and 2,5-dimethylpyrazine exhibited roasted and nutty aromas, respectively. 3-ethyl-2,5-dimethylpyrazine and 3,5-diethyl-2-methylpyrazine have been reported to impart green pepper–like and baked aromas, respectively. These findings are consistent with the conditions required for the Maillard reaction, which uses sugars and amino acids as precursors and requires a sufficient temperature. Therefore, we speculate that the higher temperature during PD promoted a stronger Maillard reaction, resulting in roasted and nutty aroma profiles and significantly different VOCs from the other two groups. Particularly, the total concentration of heterocyclic compounds in the PD group was approximately 6.78 times higher than that in the SD group, which had a lower drying temperature.
+
+SD versus PD and RD: As shown in Fig. 3D–F, and H, 56 VOCs were upregulated and 30 VOCs were downregulated in the SD group compared with the PD group, whereas 59 VOCs were upregulated and 23 VOCs were downregulated in the SD group compared with the RD group. The defining characteristic of SD is its prolonged low-temperature exposure in an open environment, which is further influenced by ultraviolet (UV) radiation, daily temperature fluctuations, and environmental microorganisms. Conversely, PD and RD methods are not affected by these factors. Furan-type linalool oxide (furanoid) and E-linalool oxide (furan) possess woody and mild floral aromas. Their concentrations were significantly higher in the SD group than in the other two groups. UV radiation (290–320 nm) during SD triggers the epoxidation of linalool. In contrast, the high temperature during PD causes decomposition of epoxides, and RD does not involve UV radiation, resulting in insufficient reaction efficiency. The types and concentrations of aldehydes were significantly higher in the SD group than in the other two groups. This difference may be related to fatty acids. The low-temperature SD process predominantly generates primary products, resulting in the retention of an abundance of fatty acids. Unsaturated fatty acids are oxidized into hydrogen peroxides, further decomposing into C6–C10 aldehydes. These aldehydes include hexanal with a grassy aroma; (E)-2-nonenal with a green apple aroma; (E)-2-heptanal with fatty, almond, and fruity notes; (E)-2-octenal with fatty and nutty notes; and (E, E)-2,4-heptadienal with a fatty aroma. The concentrations of these aldehydes were significantly higher in the SD group than in the other two groups. These findings are consistent with the QDA results showing strong grassy and fatty aromas in the SD group.
+
+GC-MS/O technology integrates GC and human olfactory perception by first separating the VOCs in a sample via GC and then delivering them to the nose of an olfactory analyst for a sensory evaluation. The olfactory analyst records the perceived aroma characteristics and the intensity of GC peaks as they appear and correlates these data with the retention times of the peaks to determine the aroma type, such as fruity and floral, and its intensity. To investigate the effects of PD, RD, and SD on green tea aroma, olfactory analysis of the samples using GC-O technology was performed.
+
+Bubble plots of AI value of VOCs in tea samples sniffed by Gas chromatography-olfactory analysis (GC-O).
+
+Fig. 4
+
+As shown in Fig. 4, a total of 20 aroma-active VOCs were detected in the PD, RD, and SD groups. The number of aroma-active VOCs varied among the groups, with 8, 12, and 17 VOCs detected in the RD, PD, and SD groups, respectively. These VOCs were primarily aldehydes, alcohols, and heterocyclic compounds and were described by odor evaluators as having floral, fatty, citrus, and nutty aromas. We calculated the AI value of each VOC based on the average score given by the odor evaluators. Aldehydes such as (E)-2-heptenal (AI = 2.67; fatty), (E)-2-octenal (AI = 1.33; fatty, fruity, and green), nonanal (AI = 1.75; fatty and floral), β-cyclohexyl aldehyde (AI = 1.75; sweet and citrus), and neral (AI = 2.17; lemon and citrus) were unique to the SD group. (E)-2-heptenal, (E)-2-octenal, and nonanal exhibited fatty aromas, as their precursors were fatty acids. 2,5-dimethylpyrazine (AI = 2.83; nutty) and 3,5-diethyl-2-methylpyrazine (AI = 2.50; baked), heterocyclic compounds produced by the Maillard reaction, were unique to the PD group and contributed to chestnut- and bean-like aromas. In the RD group, most aroma-active VOCs were alcohols, primarily exhibiting floral and citrus aromas. We further performed absolute quantification of the 20 aroma-active VOCs using appropriate standards (Table S3). OAVs were calculated to assess whether these aroma-active VOCs contributed to tea aroma. VOCs with OAVs of ≥1 were considered important contributors to the aroma profile. Among the 20 aroma-active VOCs, 16 VOCs with OAVs of ≥1 were selected (Table S4). The OAVs of (E)-2-heptenal, (E)-2-octenal, nonanal, methyl salicylate, β-cyclocitral, and cis-jasmone were ≥1 only in the SD group. Most of these VOCs were ketones and aldehydes. Among these compounds, (E)-2-heptenal and nonanal exhibited fatty aromas in the SD group. reported that the fatty acids and carotenoids in green tea are extensively degraded into aldehydes and terpenoid ketones during SD, resulting in a fatty aroma. This finding is consistent with our findings. The OAVs of 2,5-dimethylpyrazine, β-pinene, 3,5-diethyl-2-methylpyrazine, and indole were ≥1 in the PD group. Pyrazine compounds contribute to the roasted, bean-like, and chestnut-like aromas of green tea. This characteristic is consistent with the findings reported by, who found that higher drying temperatures were more likely to produce green tea with chestnut- and bean-like aromas. In the RD group, hexanal, octanal, linalool, geraniol, and trans-β-ionone had OAVs of ≥1. Compared with the other two treatments, RD did not show any unique characteristics. These findings are consistent with the QDA results, wherein RD performed moderately across all aspects.
+
+Overall, linalool exhibited high OAVs (≥50) in all samples, suggesting its important role in tea aroma formation. This finding has been validated in multiple previous studies. Linalool is typically associated with the floral aroma of green tea, with linalool synthase being the key enzyme in its biosynthesis (Natalia et al., 2000). Aldehydes have lower olfactory thresholds, stronger irritating odors, and a greater impact on aroma. Hexanal is produced by the degradation of linoleic acid and has green and fatty aromas. Herein, hexanal exhibited high OAVs in all three groups, with the highest OAV in the SD group. This finding is consistent with the QDA results.
+
+Aroma recombination analysis
+
+Tea aroma is a comprehensive attribute wherein no single odor dominates the overall aroma characteristics, and aroma interactions play a crucial role in shaping the unique aroma profile of tea. To verify the accuracy and authenticity of the 16 VOCs with OAVs of ≥1, we performed aroma recombination analysis in the PD, RD, and SD groups. As shown in Fig. 2B, C, and D, the 16 aroma-active compounds exhibited good repeatability in green and fatty aromas but poor repeatability in bean- and chestnut-like aromas. This difference can be attributed to two reasons: first, interactions between non-volatile and volatile compounds influence aroma formation; and second, although VOCs with OAVs <1 have low concentrations, they may partially contribute to aroma formation. Overall, the results of the aroma recombination analysis were satisfactory when compared with the aroma characteristics of the original tea infusions. Therefore, the screening process for the 16 key aroma-active compounds is reliable.
+
+Analysis of key aroma precursors under different drying methods
+
+Lipid oxidation dominates green and fatty notes under SD
+
+Histogram of fatty acid content in tea samples.
+
+Fig. 5
+
+Schematic diagram of fatty acid degradation into key aromatic VOCs.
+
+Fig. 6
+
+The combined results of QDA, GC-MS/O, and OAV analyses indicate that sun-dried green tea exhibits distinct green and fatty aromas, which are attributed to the significantly higher levels of aldehyde-type VOCs. These aldehydes originate primarily from the degradation of fatty acids. Quantitative analysis of fatty acids (Fig. 5) revealed the presence of linoleic acid (C18:2), α-linolenic acid (C18:3), oleic acid (C18:1), palmitic acid (C16:1), stearic acid (C18:0), and palmitic acid (C16:0) in all samples. Among these compounds, unsaturated fatty acids (C18:2, C18:3, C18:1, and C16:1) serve as precursors for C6–C10 aromatic-active compounds, contributing to the generation of a green aroma. Notably, the residual content of the six fatty acids was the lowest in the SD group, followed by the PD and RD groups. These findings suggest that fatty acids are effectively converted into aldehydes during SD. VOCs such as heptanal, hexanal, octanal, and decanal exhibit high molecular interactions with lipids. As shown in Fig. 6, C18:2, C18:1, and C16:1 were degraded into hexanal/(E)-2-heptanal, octanal, and nonanal, respectively. These lipid degradation products collectively contributed to the unique green and fatty aromas in the SD group.
+
+Maillard reaction drives chestnut- and bean-like aroma in PD
+
+(A–E) Histogram of soluble sugar content in tea samples; (F) Absorbance values between 290 nm and 420 nm; (G) Fluorescence intensity of different samples.
+
+Fig. 7
+
+Histogram of free amino acid content of different tea samples.
+
+Fig. 8
+
+Heterocyclic VOCs were identified only in the PD group, and they were mainly pyrazine compounds. These compounds are produced through the Maillard reaction. Studies have suggested that certain products, such as Amadori and Heyns compounds, may be generated during the Maillard reaction. The characteristic absorption wavelength of these compounds is 294 nm, and the absorbance value at 420 nm is considered to represent the final browning product at the end of the Maillard reaction. As shown in Fig. 7E, the PD group scored the highest in the 294–420 nm absorbance spectrum, while there was no significant difference between SD and PD. We speculate that the Maillard reaction was more intense in the PD group. Fluorescent compounds detectable at an excitation wavelength of 347 nm are formed during the early stages of the Maillard reaction. As shown in Fig. 7F, the highest peak was observed at approximately 356 nm. As shown in Fig. 7A–E and Fig. 8, the total sugar and free amino acid contents were the lowest in the PD group. This finding may be related to the intensity of the Maillard reaction. The PD process promotes protein oxidation, consuming more amino acids and reducing sugars. Consequently, it results in a more intense Maillard reaction between sugars and amino acids. Studies have shown that the concentrations of five amino acids, namely, theanine, glutamic acid, lysine, glutamine, and histidine, and two monosaccharides, namely, glucose and fructose, remarkably decrease with increasing drying temperatures, exhibiting a significant negative correlation. This decrease is attributed to the participation of these compounds in the Maillard reaction. Conversely, SD is more favorable for the retention of sugars and amino acids and exhibits a lower degree of Maillard reaction.
+
+Conclusion
+
+This study demonstrated the distinct effects of different drying methods (PD, SD, RD) on green tea aroma and the formation mechanisms of key aroma compounds. PD produced bean and chestnut-like aromas, while SD resulted in green and fatty notes. A total of 129 VOCs were identified, with the SD group having the highest total content and the PD group richer in heterocyclic compounds. Among 20 detected aroma-active compounds, 16 had OAVs ≥1. Key contributors included (E)-2-heptenal for the fatty aroma in SD tea and pyrazines for the characteristic notes in PD tea. These differences stem from varied reaction pathways: SD promoted fatty acid degradation, whereas PD favored the Maillard reaction. A limitation of this study is the use of a single aroma extraction method; future work will employ complementary techniques (SAFE, HST, GC × GC-TOF-MS) for a more comprehensive aroma profile. Multi-batch trials are also needed to confirm the generality of the proposed mechanisms. Overall, this research provides a theoretical basis for optimizing green tea aroma by regulating the drying process.
+
+Credit author statement
+
+Tianzi Yu: Writing – review & editing, Writing – original draft, Conceptualization, Data curation, Formal analysis, Methodology, Software. Yulin Fan: Supervision, Software, Methodology, Data curation. Jingming Ning: Funding acquisition; Project administration; Resources.

@@ -1,0 +1,223 @@
+Microwave- and radio frequency-assisted two-step roasting of peanut kernels for enhanced heating efficiency and flavor
+
+Peanuts continue to be processed using traditional, time-intensive methods, such as frying. This study explored microwave or radio frequency preheating combined with oven roasting to reduce processing time while maintaining product quality. Compared with dry-fried peanut kernel (DFPK) samples that take 18 min to reach 90 °C, microwave-preheated and oven-roasted peanut kernel (MWPK) samples reached 130 °C in 70 s, and radio frequency-preheated and oven-roasted peanut kernel (RFPK) samples reached 130 °C in 180 s. Sensory evaluation was used to optimize oven roasting conditions, with MWPK samples receiving higher scores than RFPK and DFPK samples. Volatile compound analysis, which was conducted using headspace solid-phase microextraction–gas chromatography–mass spectrometry, revealed 2,5-dimethyl-pyrazine and 2-ethyl-3-methyl-pyrazine as the primary aromatic compounds generated during the Maillard reaction. The optimal process involved 70 s of microwave preheating followed by oven roasting at 130 °C for 5 min. Overall, this process yielded high-quality peanut kernels while reducing processing time and energy consumption.
+
+Graphical abstract
+
+Highlights
+
+RF heating (180 s) ensures uniformity; MW boosts flavor but less even.
+
+70 s microwave preheating +5 min roasting cuts 80 % time vs. traditional frying.
+
+Microwave heat is more conducive to the generation of pyrazine than radiofrequency.
+
+Introduction
+
+Peanut (Arachis hypogaea Linn), a member of the legume family (Leguminosae spp.), is an important oilseed crop worldwide and the third most significant source of vegetable protein. Moreover, it has high lipid (50 %) and protein (30 %) contents. In China, peanuts are the most widely consumed nuts. Consumer preference depends mainly on flavor, appearance, and texture, and all these characteristics can be improved through roasting. Heating peanut kernels (PKs) to high temperatures through roasting or frying not only results in a pleasing texture and color (crispy and brown) but also generates numerous pyrazine compounds (especially 2,5-dimethyl-pyrazine and 2-ethyl-3-methyl-pyrazine) and aldehydes (such as 2-methyl-butanal and pentanal) that contribute to a highly appetizing aroma.
+
+Traditional thermal processing methods for peanut products in China, primarily frying and roasting, present several challenges. These methods typically require extended heating periods and high energy consumption. Consequently, there is a pressing need to explore advanced heating technologies that can reduce roasting time while improving the quality of PKs.
+
+Dielectric heating methods, particularly microwave (MW; frequency range of 300–30,000 MHz) and radio frequency (RF; frequency range of 1–300 MHz) heating, have garnered substantial attention in recent years as potential alternatives to reduce cooking time in an industrial setting. Unlike traditional convection and conduction methods (e.g., oven roasting), these electromagnetic field-based technologies can penetrate food products, providing rapid, volumetric, and uniform heating. MWs are more suitable for high-moisture foods, whereas RF is more suitable for low-moisture foods. However, both heating methods have disadvantages such as high equipment costs and high energy consumption.
+
+Some recent studies have demonstrated the effectiveness of combined heating approaches. investigated hot air-microwave (HAMW) and hot air-RF (HARF) roasting technologies for peeled walnut kernels and reported that HARF samples exhibited a crisper texture, whereas HAMW samples showed the most prominent nutty taste. Similarly, reported that HARF roasting technology yielded cashew nut kernels with superior physicochemical properties and sensory qualities compared with conventional hot air roasting at 140 °C for 30 min.
+
+This study aimed to examine whether MW and RF preheating before roasting can reduce oven roasting time while improving the flavor, volatile compound characteristics, appearance, and texture of PKs compared with traditional dry-frying. In addition, we optimized the MW and RF preheating steps based on physical and chemical indicators.
+
+Materials and methods
+
+Raw material
+
+Raw PKs (Arachis hypogaea Linn var. Baisha) were procured from a local market (Yangling Agricultural High-tech Industry Demonstration Zone, Shaanxi Province, China). In the uncooked state, the seed coat on the outer layer of PKs is typically pale pink to off-white, thin, and easy to peel off. The kernels inside are plump, medium to small in size, and ovoid in shape, with a milky white or ivory color and obvious oily luster. Raw peanuts are hard and crispy, with a light sweetness and natural bean flavor. The oily aroma is relatively soft, with no obvious astringency. After roasting, the outer layer is usually crispy while the inside is softer, and the exudative oil enhances the crispy texture and fragrance. Ideally, roasted PKs have a rich nutty caramel aroma, a fine granular texture when chewed, and sweetness to the taste. The aftertaste is also sweet, and the oily feeling is rich but not greasy.
+
+In the present study, the selected PKs had a single kernel weight of 0.6–0.8 g, length of approximately 1.2–1.5 cm, and width of approximately 0.6–0.8 cm. They were oval or cylindrical in shape, with slightly pointed ends and a raised middle, resembling plump cashew nuts. These raw PKs were cleaned with distilled water, air-dried, and refrigerated in an airtight container until use. Some were left uncooked to serve as controls.
+
+Dry-fried PKs (DFPKs)
+
+DFPKs were prepared following the method of. In brief, PKs were taken out of the refrigerator, allowed to warm at 25 °C for 30 min, and weighed to obtain 130 ± 0.50 g samples. Initial temperature was measured using an infrared camera (A300, FLIR Systems, Inc., North Billerica, MA, USA). The PKs were then placed on a preheated frying pan and dry-fried at 90 °C for 30 min on an induction hob (MC-CLE2210, Multi-Functional Electromagnetic Rate, Midea), with constant mechanical turning using a spatula. Temperature uniformity was measured at 3-min intervals using the infrared camera, with the entire measurement process taking less than 2 min. The pan-fried PKs were air-cooled for 30 min, sealed, and refrigerated.
+
+Optimization of the PK roasting process through RF and MW preheating
+
+RF preheating optimization
+
+RF system
+
+RF preheating was conducted using a 27.12-MHz, 6-kW pilot-scale free-running oscillator RF emitter (GJG-2.1-10 A-JY; Hebei Huashijiyuan High Frequency Equipment Co., Ltd., Hebei, China) equipped with a rotation device for sample mixing (Supplementary Fig. 1). The rotation system consisted of a motor (6RK300RGU-CF, Shanghai Yany Heavy Machinery Co., Ltd.) and transmission shaft, rotating the sample cylinder at a constant speed of 40 r/min through friction transmission.
+
+Effect of electrode gap and time on RF preheating
+
+Sample pretreatment and baseline temperature determination were performed following the procedures described in section 2.2. Optimization trials tested electrode gaps of 118, 122, 126, and 130 mm with RF heating times of 30, 60, 90, 120, 150, 180, 210, and 240 s. Final temperatures were measured using the infrared camera, with optimal parameters selected based on heating rate, final temperature, and heating uniformity (section 2.4).
+
+MW preheating optimization
+
+MW preheating optimization followed similar procedures (2.2), with PK containers placed at the center of a microwave oven and heated for 30, 60, 70, 80, 90, and 100 s. The microwave oven's power was set to 800 W. Final temperatures were measured, and optimal heating time was selected based on heating rate, final temperature, and uniformity.
+
+Optimization of the oven roasting process
+
+PKs preheated under optimal RF or MW conditions were spread flat on roasting sheets and oven-roasted at 120 °C, 130 °C, 140 °C, or 150 °C for 5, 10, 15, or 20 min. Roasted samples were rapidly removed, shaken on iron plates, air-cooled for 30 min, sealed, and refrigerated.
+
+Heating uniformity evaluation
+
+Heating uniformity index was calculated using eq. (1):where σ and σ0 indicate the standard deviations of the final and initial sample temperatures (°C), respectively, and μ and μ0 indicate the final and initial average sample temperatures (°C), respectively. A smaller λ value indicates better heating uniformity.
+
+Sensory evaluation
+
+A panel of 50 experienced evaluators (25 males and 25 females, aged 20–55 years) assessed PK appearance, aroma, and taste using a 100-point hedonic scale (Supplementary Table 1). Evaluators rinsed with salt water before testing and cleansed their palates with plain water between samples. PK samples (5 g) were served randomly in 30-mL paper cups at room temperature. Ethical permission was not required. During the research process, appropriate measures were adopted to protect the rights and privacy of all participants.
+
+Volatile aroma compound analysis via gas chromatography–mass spectrometry (GC/MS)
+
+A headspace solid-phase microextraction-GC/MS (HS-SPME-GC/MS) system (GC–MS-QP2010, Shimadzu) was used for volatile component analysis.
+
+HS-SPME conditions
+
+PK samples were ground and sieved through a 20-mesh screen. Then, 3 g of samples were transferred to 20-mL glass vials with polytetrafluoroethylene septum caps, spiked with 10 μL of 0.05 mg/mL cyclohexanone internal standard, and heated to 50 °C for 20 min for thermal equilibrium. SPME heads were inserted for 20-min extraction, followed by 2-min desorption at 250 °C in the injection port.
+
+GC–MS conditions
+
+The GC parameters were as follows: inlet temperature, 250 °C; injection mode, splitless injection; He flow rate, 1.2 mL/min; pressure, 2.4 kPa; and temperature program, 35 °C (2 min) → 85 °C at 5 °C/min → 130 °C at 3.5 °C/min → 190 °C at 5 °C/min (2 min). The MS parameters were as follows: electron ionization, 70 eV; ion source temperature, 200 °C; transmission line temperature, 250 °C; scan mode, full scan mode; and mass range, 35–500 m/z.
+
+Qualitative and quantitative analyses
+
+Components were identified through NIS14 library matching. Volatile compound concentrations were calculated according to eq. (2):where X is the content of the compound, A1 is the peak area of the compound, A0 is the peak area of the internal standard, and X0 is the content of the internal standard.
+
+Color determination of PKs via spectrophotometry
+
+PKs were halved naturally for internal color measurement using a CS-820 A spectrophotometer (CHN Spec, China) following the method of. The colorimeter was calibrated using standard white and black backgrounds, with 10 replicate measurements performed. Color difference (ΔE) was calculated using eq. (3):where L denotes brightness/darkness, a represents redness/greenness, and b indicates yellowness/blueness.
+
+Texture analysis
+
+Hardness and fracturability of uniformly sized PK samples were measured using a TA.XT PLUS/50 Stable Micro System texture analyzer in texture profile analysis mode with a P50 probe. The settings were as follows: pretest speed of 1 mm/s, test speed of 1 mm/s, post-test speed of 1 mm/s, 40 % compression ratio, 5-s compression interval, and 10 g of trigger force. Ten measurements were performed per sample.
+
+Examination of the moisture, crude polysaccharide, nitrogen, and fat contents of PKs
+
+The moisture content of PKs was determined according to GB 5009.3–2016. In brief, 2–5 g of the sample was weighed and dried to a constant weight in a drying oven (Shanghai Qixin Scientific Instrument Co., Ltd., Shanghai, China) at 101 °C–105 °C. The moisture content of the sample was calculated according to the mass difference before and after baking.
+
+The total carbohydrate content of PKs was measured via phenol‑sulfuric acid colorimetry (SN/T 4260–2015) using 2–5 g of samples. In brief, 1 mL of 5 % phenol solution (Sichuan Xilong Science Co., Ltd., Sichuan, Chengdu, China) was first added to the processed sample, followed by the rapid addition of 5.0 mL of sulfuric acid. The absorbance of the sample was measured at 490 nm using a spectrophotometer (P7 Double Beam UV–Visible Spectrophotometer, Mapada Co., Ltd., Shanghai, China), and the total carbohydrate content in the sample was calculated through comparison against a standard absorbance–concentration curve.
+
+Ash content was determined via the direct ash method (GB 5009.4–2016). In brief, samples of consistent weight were first heated in a crucible. Then, 3–10 g of the heated sample was weighed and mixed with 3 mL of magnesium acetate solution (80 g/L) (Tianjin Huasheng Chemical Reagent Co., Ltd., Tianjin, China). This mixture was then heated gently on a hot plate to completely carbonize the sample and placed in a high temperature furnace until it completely turned into ash. The ash content in the sample was calculated based on the mass difference.
+
+Nitrogen content (GB 5009.5–2016) was determined via the Kjeldahl method. In brief, 0.2–2 g of thoroughly mixed solid sample was weighed, transferred into a digestion tube, and then mixed with 0.4 g of copper sulfate (Sichuan Xilong Science Co., Ltd., Chengdu, Sichuan, China), 6 g of potassium sulfate (Sichuan Xilong Science Co., Chengdu, Ltd., Sichuan, China), and 20 mL of sulfuric acid (Sichuan Xilong Science Co., Ltd., Sichuan, Chengdu, China). This mixture was digested in a digestion furnace (Shanghai Lichen Bangxi Instrument Technology Co., Ltd.). When the liquid in the digestion tube became green and transparent, it was removed, cooled, and mixed with 50 mL of water. The nitrogen content was calculated based on acid consumption (titration) using an automatic Kjeldahl nitrogen analyzer (Shanghai Lichen Bangxi Instrument Technology Co., Ltd.).
+
+Crude fat content was measured via Soxhlet extraction (GB 5009.6–2016). In brief, 2–5 g of thoroughly mixed sample was weighed and transferred into a filter paper tube, which was subsequently placed into the extraction chamber of a Soxhlet extractor (Jinan Bomei Experimental Equipment Co., Ltd., Jinan, Shandong, China) connected to a receiving bottle predried to a constant weight. Petroleum ether (Sichuan Xilong Science Co., Ltd., Chengdu, Sichuan, China) was added through the condenser top of the extractor to fill the bottle to two-third volume, and the mixture was heated in a water bath to enable continuous reflux extraction. After extraction, the receiving bottle was removed and the petroleum ether was recovered. The bottle was dried at 100 °C ± 5 °C until a constant weight was achieved, and the lipid content was calculated based on the mass difference.
+
+Statistical analysis
+
+Three independent samples were prepared for each treatment condition, and all measurements were performed in triplicate, except for texture and color analyses, which used 10 replicates. All results are expressed as mean ± standard deviation. Group comparisons were performed through one-way analysis of variance and Duncan's multiple comparisons tests using SPSS 27.0.1. A p-value of <0.05 was considered statistically significant for all tests. Origin 2022b was used for data charting.
+
+Results and discussion
+
+Optimization of RF and MW preheating parameters
+
+Rate and uniformity of dry-frying heating
+
+RF and MW time-temperature curves and heating uniformity.
+
+Note: A: the time-temperature curve of DFPK samples; B: the heating uniformity indices of DFPK samples; C: the time-temperature curve of RFPK samples; D: the heating uniformity indices of RFPK samples (plate spacing of 118 mm); E: the time-temperature curve of MWPK samples; F: the heating uniformity indices of MWPK samples.
+
+Fig. 1
+
+Figs. 1-A and 1-B illustrate the temperature-rise curves and heating uniformity indices of DFPK samples. The temperature peaked at 92 °C after 18 min and subsequently stabilized at approximately 90 °C for the remainder of the dry-frying process. The heating uniformity index exhibited a gradual decline, stabilizing after 15 min and reaching a minimum value of 0.025 at 30 min (Fig. 1-B). This trend is likely attributable to the relatively slow heating rate during the process.
+
+Rate and uniformity of RF heating
+
+Figs. 1-C and 1-D present the time–temperature curves and heating uniformity indices of RF-preheated PKs. At electrode spaces of 126 and 130 mm, the temperature remained below 50 °C after 240 s. However, when the plate spacing was reduced to 122 or 118 mm, the temperature surpassed 100 °C within just 120 s. Notably, RFPK samples reached 90 °C 16 min sooner than DFPK samples. The fastest heating rate was achieved with a plate spacing of 118 mm, which was selected for all subsequent RF preheating experiments. At this spacing, PKs heated via RF for 240 s exhibited no burnt flavor, and the skin was reddish-brown in color. The heating uniformity index on the PK surface decreased with an increase in temperature, with the rate of reduction slowing at 180 s. This heating time was deemed optimal for further experiments. A rotary device can ensure stable, reliable, and continuous sample mixing, with the heating uniformity index decreasing in parallel with moisture content and particle size. Therefore, a plate spacing of 118 mm and a heating time of 180 s were identified as the optimal RF preheating conditions, and under these conditions, PKs reached a peak temperature of 130 °C.
+
+Rate and uniformity of MW heating
+
+Figs. 1-E and 1-F illustrate the temperature changes and heating uniformity indices during MW heating of PKs. MW heating proved to be exceptionally rapid, with samples reaching 118 °C within 60 s (Fig. 1-E), and the typical heating time was less than 50 % of that required for RF heating. This difference arises because PKs with less than 10 % moisture content exhibit a low medium loss factor, which extends the necessary RF heating time. MW-preheated and oven-roasted PK (MWPK) samples reached 90 °C 17 min faster than DFPK samples. However, the heating uniformity index of MWPK samples remained above 0.09 throughout the process (Fig. 1-F), indicating suboptimal heating uniformity. RF waves possess greater penetration depths than MWs. The lower penetration depth of MWs result in faster surface heating of peanuts, whereas the higher penetration depth of RF waves leads to improved heating uniformity of PKs and higher throughputs for dielectric heating. MW heating for more than 80 s produced PKs with a slight pasty flavor, and some PK edges were scorched black. Consequently, the MW heating time should be kept below 80 s. The average temperature of PKs reached 130 °C at 70 s, establishing this heating time as the optimal condition.
+
+Optimization of oven roasting conditions
+
+The sensory evaluation scores of PKs preheated using the optimized MW and RF processes, followed by oven roasting at varying times and temperatures, are detailed in Supplementary Table 2. In contrast, the dry-frying process, which necessitated constant stirring and an extended preparation time, led to significant breakage of the outer coat, uneven coloration, and lower sensory scores due to compromised exterior quality.
+
+The optimization of the PK preparation process, incorporating RF or MW preheating, involved adjusting oven roasting time and temperature while maintaining constant MW and RF preheating conditions. Initially, sensory scores improved with higher oven temperatures and longer roasting times but subsequently declined when these parameters were further increased. Samples with sensory scores of 74 or higher were selected for subsequent flavor substance and quality testing. The following seven samples were chosen for physicochemical index determination: RPK (control), DFPK, MWPK1 (MW heating for 70 s and oven temperature set to 120 °C for 10 min), MWPK2 (MW heating for 70 s and oven temperature set to 130 °C for 5 min), MWPK3 (MW heating for 70 s and oven temperature set to 140 °C for 5 min), RFPK1 (RF plate spacing at 118 mm, heating for 180 s, and oven temperature set to 130 °C for 5 s), and RFPK2 (RF plate spacing at 118 mm, heating for 180 s, and oven temperature set to 140 °C for 5 min).
+
+Volatile compound analysis
+
+Main flavor substance
+
+Heatmap of volatile compounds in samples. Rows and columns are clustered (49 rows; 7 columns) using correlation distance and average linkage.
+
+Fig. 2
+
+Odor activity values of volatile component in samples.
+
+Table 1	 	
+
+Compound	CAS	OT(μg/kg)	RI value	Odor description	OAV	 	RPK	DFPK	MWPK1	MWPK2	MWPK3	RFPK1	RFPK2	 	Pyrazines												 	Methyl-pyrazine	109–08-0	0.06	781	nutty, cocoa, roasted, chocolate, peanut, green	0.00	5.50	1.67	4.00	1.83	0.00	0.00	 	2,5-Dimethyl-pyrazine	123–32-0	0.08	894	nutty, roasted, baked potato, chocolate	0.00	11.75	3.38	7.50	3.50	0.00	0.28	 	Ethyl-pyrazine	13,925–00-3	4	881	peanut butter, musty, nutty, woody, roasted, cocoa	0.00	0.028	0.0055	0.017	0.00	0.00	0.00	 	2,3-Dimethyl-pyrazine	5910-89-4	0.4	894	roasted, nutty	0.00	0.19	0.00	0.15	0.00	0.00	0.00	 	2-Ethyl-5-methyl-pyrazine	13,360–64-0	0.016	994	coffee bean, nutty, grassy, roasted	0.00	40.00	0.00	4.75	0.00	0.00	0.00	 	2-Ethyl-3-methyl-pyrazine	15,707–23-0	0.13	994	nutty, peanut, musty corn, raw, earthy, bread	0.00	0.00	2.31	3.15	2.23	0.00	0.00	 	2-Ethyl-6-methyl-pyrazine	13,925–03-6	0.04	994	nutty, roasted, baked potato, sweet	0.00	3.25	0.00	0.00	0.00	0.00	0.00	 	2-Ethyl-3,5-dimethyl-pyrazine	27,043–05-6	0.002	1224	nutty, nut skin, hazelnut peanut, chocolate roasted	0.00	160.00	0.00	0.00	0.00	0.00	0.00	 	Aldehydes												 	Benzaldehyde	100–52-7	0.35	982	bitter-almond, cherry, nutty	0.77	0.63	0.66	0.54	0.51	0.71	0.71	 	Nonanal	124–19-6	0.0028	1104	waxy, aldehydic, rose, fresh orris, citrus peel, fatty	167.86	142.86	117.86	100.00	125.00	185.71	260.71	 	Decanal	112–31-2	0.003	1204	Sweet, citrus, waxy, floral	90.00	0.00	0.00	96.67	0.00	120.00	143.33	 	3,5-Dimethyl-benzaldehyde	5779-95-3		1208	almond	/	/	/	/	/	/	/	 	Isophthalaldehyde	626–19-7		1284		/	/	/	/	/	/	/	 	2-Methyl-propanal	78–84-2	0.0015	543	pungent, aldehydic	0.00	120.00	40.67	93.33	50.00	0.00	0.00	 	3-Methyl-butanal	590–86-3	0.0011	643	ethereal, aldehydic, chocolate, peach, fatty	0.00	218.18	63.63	136.36	87.27	0.00	0.00	 	2-Methyl-butanal	96–17-3	0.001	643	musty, cocoa, phenolic, coffee, nutty, malty, fermented, fatty, alcoholic	0.00	440.00	120.00	280.00	150.00	0.00	0.00	 	Pentanal	110–62-3	0.012	707	fermented, bready, fruity, nutty, berry	0.00	2.75	2.92	2.75	3.08	0.00	0.00	 	Hexanal	66–25-1	0.005	806	pungent, green	0.00	64.00	40.00	44.00	38.00	17.80	0.00	 	Benzeneacetaldehyde	122–78-1	0.004	982	green, sweet, floral, hyacinth, clover, honey, cocoa	0.00	90.00	97.50	57.50	30.00	0.00	0.00	 	(E)-2-Decenal	3913-81-3	0.017	1212	waxy, fatty, earthy, green, cilantro, mushroom, aldehydic, fried chicken, fat, tallow	0.00	0.00	3.00	2.24	4.12	0.00	12.94	 	(E)-2-Octenal	2548-87-0	0.003	1013	fresh cucumber, fatty, green herbal, banana, waxy, green leaf	0.00	17.33	0.00	12.67	33.33	0.00	0.00	 	(E)-Cinnamaldehyde	14,371–10-9	6	1189	sweet spice, candy, cinnamon, red, hots, warm	0.00	0.018	0.00	0.0035	0.017	0.022	0.022	 	4-Oxononanal	74,327–29-0	0.15	1240		0.00	0.00	0.00	0.00	0.00	0.00	0.39	 	Alcohols												 	Ethanol	64–17-5	950	463	alcoholic, pungent	0.00017	0.00	0.000062	0.000092	0.000022	0.00016	0.00013	 	2-Methyl-2-propanol	75–65-0	8.2	511	characteristic,camphor-like, pungent	0.022	0.029	0.00	0.00	0.049	0.055	0.066	 	2,3-Butanediol	513–85-9	100	824	fruity, creamy, buttery	0.0012	0.00074	0.00	0.011	0.00	0.00067	0.00	 	1-Hexanol	111–27-3	0.0056	860	Sweet, mild	39.29	32.14	0.00	42.86	0.00	0.00	0.00	 	1-Dodecanol	112–53-8	0.016	1457	fatty alcohol, sweet, waxy	21.25	0.00	0.00	0.00	0.00	0.00	0.00	 	1-Pentanol	71–41-0	0.1502	761	pleasant, fermented	0.00	0.40	0.31	0.51	0.30	0.45	0.63	 	3-Methoxy-3-methylbutanol	56,539–66-3		852	sweet, citrus	/	/	/	/	/	/	/	 	2-Ethyl-1-hexanol	104–76-7	25	995	sweet, citrus	0.00	0.00	0.0052	0.00	0.00	0.00	0.0096	 	Eucalyptol	470–82-6	0.0011	1186	Camphor-like, herbal	58.18	89.09	38.18	46.36	44.55	48.18	32.73	 	Dimethyl-silanediol	1066-42-8		409		/	/	/	/	/	/	/	 	2-Methyl-1-Butanol	137–32-6	1.2	610	ethereal, fusel, alcoholic, fatty, greasy, winey, whiskey, leathery, cocoa	0.00	0.018	0.00	0.00	0.00	0.00	0.00	 	2-Furanmethanol	98–00-0	4.50050	885	mildly irritating, bready	0.00	0.038	0.00	0.00	0.00	0.00	0.00	 	Tert-hexadecanethiol	25,360–09-2		1831		/	/	/	/	/	/	/	 	Ketones												 	5-Ethyldihydro-2(3H)-furanone	695–06-7	0.05	986	herbal, coconut, sweet, coumarin, tobacco	0.00	1.12	1.26	1.02	1.26	1.76	1.96	 	2-Tetradecanone	2345-27-9		1601		/	/	/	/	/	/	/	 	3-Nonen-2-one	14,309–57-0	0.8	1060	fruity, berry, fatty, oily ketonic, weedy, spicy, licorice	0.00	0.065	0.14	0.039	0.19	0.26	0.30	 	1-(3,4-Dimethylphenyl)-ethanone	3637-01-2		1255		/	/	/	/	/	/	/	 	Dihydro-4-methyl-2(3H)-Furanone	1679-49-8		886		/	/	/	/	/	/	/	 	2-Decanone	693–54-9	0.0083	1204	orange, floral, fatty, peach	0.00	0.00	0.00	1.45	0.00	0.00	0.00	 	1-(2,4-Dimethylphenyl)-ethanone	89–74-7		1255	floral, woody, sweet, mimosa, minty	/	/	/	/	/	/	/	 	Others												 	(S)-l-Alanine ethylamide	71,773–95-0		1097		/	/	/	/	/	/	/	 	1-Methyl-1H-Pyrrole	96–54-8		677	powerful smoky, woody, herbal	/	/	/	/	/	/	/	 	Methoxy-phenyl-oxime			1301		/	/	/	/	/	/	/	 	Benzothiazole	95–16-9	0.08	1208	quinoline, sulfurous	1.23	0.96	0.00	0.54	0.00	0.75	1.16	 	Phenol	108–95-2	58	908	Sweet, medicinal, phenolic	0.00	0.0012	0.00	0.00098	0.00	0.00	0.00	 	2,3-Dihydro-Benzofuran	496–16-2		1036		/	/	/	/	/	/	/	 	
+
+Note: Odor descriptions and OT values derived from.
+
+The volatile components of PK samples were analyzed using HS-SPME-GC/MS, and the results are summarized in Fig. 2. Odor activity values (OAVs) of volatile components in samples are shown in Table 1. Forty-nine volatile compounds, including pyrazines (8), aldehydes (15), alcohols (13), ketones (7), and other components such as acids, alkanes, and esters (6 in total), were initially identified from the samples. All samples showed improvements in the types and contents of volatile compounds compared with the control sample (13).
+
+Eight pyrazine compounds were detected, all having low thresholds of sensory detection and typically exhibiting nutty and roasted aromas. The OAVs of methyl-pyrazine and 2,5-dimethyl-pyrazine were > 1 in DFPK and MWPK samples. 2-Ethyl-5-methyl-pyrazine was only detected in DFPK and MWPK2 samples, with an OAV of >1. The OAV of 2-ethyl-3-methyl-pyrazine was >1 in three MWPK samples, whereas 2-ethyl-6-methyl-pyrazine and 2-ethyl-3, 5-dimethyl-pyrazine were detected only in DFPK samples, with OAVs >1. Therefore, the predominant volatile aromatic substance in MWPK samples was 2-ethyl-3-methyl-pyrazine, whereas the major aromatic substances in DFPK samples were 2-ethyl-6-methyl-pyrazine and 2-ethyl-3, 5-dimethyl-pyrazine. MWPK samples produced more pyrazine volatile compounds than RFPK samples, resulting in a stronger roasted peanut aroma.
+
+Fifteen aldehydes were detected. The OAV of nonanal in samples was >1. 2-Methyl-propanal, 3-methyl-butanal, 2-methyl-butanal (nutty, fatty), pentanal (nutty), and benzeneacetaldehyde were detected in all DF and MW samples with OAVs >1. Hexanal, (E)-2-decenal, and (E)-2-octenal were also detected in different samples with OAVs >1. Aldehydes include a wide variety of aromatic components with low sensory detection thresholds; therefore, they are critical determinants of the aromatic characteristics of peanuts subjected to different processing methods.
+
+Thirteen alcohol compounds were detected, but their sensory threshold values were relatively high, with eucalyptol (camphor-like, herbal) exhibiting an OAV of >1. The content of eucalyptol was significantly higher in DFPK samples than in other samples.
+
+Seven ketone compounds were detected, including 5-ethyldihydro-2(3H)-furanone (herbal, coconut, sweet, coumarin, and tobacco) in six samples with OAVs >1 and 2-decanone (orange, floral, fatty, and peach) detected only in MWPK2 samples with an OAV of >1.
+
+Among the six other volatile compounds, benzothiazole (quinoline, sulfurous) had an OAV of >1 in both RPK and RFPK2 samples.
+
+In summary, pyrazine and aldehyde volatile compounds are major contributors to peanut aroma. Among them, pyrazine compounds were the main active aromatic compounds that conferred the typical nutty, roasted, and peanut aromas.
+
+Pathways of main flavor compound formation
+
+The nutty and burnt flavors and aromas of roasted PKs result from complex chemical reactions, such as lipid oxidation and Maillard reactions, although the precise nature of these reactions is still not fully understood. Unstable intermediates are produced during these reactions, which then undergo molecular cracking, cyclization, fragmentation, rearrangement, and degradation, resulting in the formation of volatile pyrazines, aldehydes, ketones, alcohols, and other compounds.
+
+Schematic diagram of 2, 5-dimethylpyrazine formation process and lipid oxidation process.
+
+Note: A: 2,5-dimethylpyrazine formation process; B: lipid oxidation process. The mechanism diagrams dirived from.
+
+Fig. 3
+
+The mechanisms of the Maillard reaction (MR) were first described by Hodge in 1953. Some of these details have been revealed in recent studies using the carbon module labeling (COMLA) technique, a powerful tool to identify intermediate Maillard reaction products (MRPs) and infer MR pathways based on the structures of these MRPs. The major volatile flavor compounds produced by the MR include aliphatic substances, such as aldehydes, ketones, and fatty acids, and heterocyclic derivatives, including furans, pyrroles, pyridines, and pyrazines. Pyrazines are volatile heterocyclic nitrogen-containing compounds that contribute to baked, roasted, and nutty flavors in food products. Due to their low sensory detection thresholds, pyrazines are key compounds influencing the flavor of roasted peanuts. The total pyrazine content was the highest in DFPK samples, followed by MWPK2, whereas almost no pyrazines were produced in RFPK samples. This may be due to the longer process of dry-frying, resulting in more extensive MRs compared with the shorter MW and RF processes despite the advantages of uniform heating. Among all pyrazines, the most abundant pyrazine was 2,5-dimethylpyrazine, indicating that this compound may be the main contributor to the peanut aroma of DFPK samples. Based on the pyrazine formation process described by, we speculate that 2,5-dimethylpyrazine was formed as shown in Fig. 3-A. First, the free amino group in amino compounds and the free carbonyl group in carbonyl compounds form a Schiff base, which is unstable, cyclized, and rearranged by the Amodori molecule into the active 1-amino-1-deoxy-2-ketose. The unstable rearrangement product produces a 1-deoxy sugar ketone under neutral and weakly alkaline conditions. Then, in the presence of a dicarbonyl compound, the amino acid undergoes decarboxylation and deamination to form a Strecker aldehyde, and the amino group is transferred to the dicarbonyl compound. Finally, the resulting carbonyl ammonia compounds condense to form pyrazines, generating MR flavors. The pyrazine carbon skeleton is derived from the degradation of carbohydrates in the MR, and the pyrazine nitrogen is derived directly from amino acids or ammonia. found that the degradation reaction of the peanut peptide itself also generates pyrazines and that the dipeptide MR system produces more pyrazines than the reaction system consisting of free amino acids. also reported that ethyl-substituted pyrazines such as 2-ethyl-6-methyl-pyrazine and 2-ethyl-5-methyl-pyrazine have sufficiently low sensory detection thresholds to confer the strong roasted nutty aroma of peanut butter. The MR not only produces pyrazines but also generates other volatile compounds. 2-methyl-propanal is formed through Strecker degradation of valine or the MR between valine and reducing sugars. The volatile compound pyrrole 1-methyl-1H-pyrrole was also detected. It was previously found to be formed by one sugar molecule and at least five carbon molecules in the MR and mainly imparts a barbecue flavor. Pyrrole provides a burnt odor and may be the source of the roasted peanut aroma produced through high-temperature heating.
+
+Volatile compounds such as aldehydes, ketones, hydrocarbons, lactones, alcohols, acids, and esters, which contribute to the unique flavor of roasted peanuts, are produced via lipid oxidation. According to, the lipid oxidation process (Fig. 3-B) is spontaneous and can be divided into three steps: initiation, propagation, and termination. During peanut processing, high temperature is the primary factor initiating lipid oxidation. The propagation process mainly involves the formation of oxygen radicals (ROO▪), which can capture hydrogen atoms from the double bond α-position of other unsaturated fatty acids to form hydroperoxides. Hydroperoxides formed at high temperatures are unstable, and the O—O bond is broken to form alkoxy radicals. The O—O, C—O, and C—C bonds in the alkoxy radicals undergo β-uniform cleavage to generate aldehydes, hydrocarbons, alcohols, ketones, and other volatile compounds. Aldehydes are the most critical nonheterocyclic volatile components in roasted PKs and usually exhibit fresh or fatty odors. Nonanal, decanal, and hexanal produced via fatty acid degradation mainly impart a vanilla flavor. MWPK and DFPK samples with only roasted nutty flavor contained individual aldehydes such as 2-methylbutyraldehyde and 3-methylbutyraldehyde.
+
+Volatile flavor formation in roasted PKs is not only influenced by the end products of lipid oxidation and MR but also by the intermediates produced in these processes and other reactions. For instance, carbonyl compounds, such as aldehydes and ketones, formed via lipid oxidation can react with Strecker degradation products of amino acids to produce flavor compounds.
+
+Some alcohols were degraded from aldehydes and fatty acids. The compounds 2-methyl-2-propanol, pentanol 1-hexanol, 3-methyl butanol, and 2-methyl butanol were detected, each derived from the corresponding aldehyde. The compound 2-methyl-2-propanol was the most abundant component in RFPK samples, contributing to the roasted nutty and burnt odors. A small amount of furan methanol was detected in MWPS1 samples (0.17 μg/g), which significantly contributes to the caramel flavor of peanuts. However, such small amounts do not have a noticeable impact on the aroma of roasted peanuts. Furanone is produced by the degradation of carbohydrates during the baking process. The compound 5-ethyldihydro-2(3H)-furanone was detected in all samples, except for RPK, and dihydro-4-methyl 2(3H)-furanone was detected in MWPK2 samples. While these reaction networks are complex, our two-stage heating strategy provides unprecedented control over their progression. The microwave phase selectively accelerates pyrazine formation through rapid energy deposition, while the subsequent oven stage ensures uniform development of browning reactions.
+
+Color and texture characteristics
+
+Color and Texture parameters of PK.
+
+Table 2	 	
+
+	L	a*	b*	C*	∆E	Hardness (g)	Fracturability (g)	 	RPK	75.72 ± 3.00ab	−0.44 ± 0.49bc	14.16 ± 1.92c	14.18 ± 1.92c	0.00	6351.71 ± 771.88a	2779.48 ± 736.19a	 	DFPK	74.90 ± 4.37ab	3.67 ± 3.09a	27.26 ± 4.01a	27.62 ± 4.36a	13.75	4342.82 ± 726.83b	2152.29 ± 457.05a	 	MWPK1	73.87 ± 5.47b	5.04 ± 2.70a	29.19 ± 3.23a	29.71 ± 3.23a	16.11	2990.52 ± 751.06cd	1795.96 ± 506.07b	 	MWPK2	78.83 ± 3.38a	0.52 ± 1.87bc	22.66 ± 3.83b	22.73 ± 3.89b	9.10	2840.10 ± 758.10d	1870.93 ± 251.23b	 	MWPK3	76.41 ± 4.89ab	0.92 ± 1.56b	22.39 ± 2.95b	22.46 ± 2.96b	8.37	3138.53 ± 705.95cd	1895.35 ± 432.06b	 	RFPK1	77.29 ± 1.78ab	−1.43 ± 0.30c	14.00 ± 0.76c	14.08 ± 0.75c	1.86	2772.99 ± 684.45d	2032.77 ± 414.96ab	 	RFPK2	76.14 ± 2.50ab	−1.45 ± 0.35c	15.03 ± 1.61c	15.11 ± 1.59c	1.40	3688.08 ± 765.12bc	2277.37 ± 506.07ab	 	
+
+Note: Different letters in the same column indicate statistically significant differences (p < 0.05).
+
+The texture and color of PKs are also key factors influencing consumer choice. The color parameters of PK samples are summarized in Table 2. No significant differences in L* value were observed among samples. The a* and b* values of DFPK and MWPK samples were higher than those of control samples, indicating reddening and browning of PKs due to the chemical reduction of sugars by amino acids. The a* and b* values of DFPK and MWPK1 samples showed the most substantial changes, indicating the greatest degree of browning. In contrast, the a* and b* values did not differ significantly between RFPK samples and control samples, indicating almost no browning. Sensory evaluation scores indicated that RFPK samples were not fully cooked, whereas DFPK and MWPK1 samples were overcooked. Statistical analysis revealed that the b* value effectively differentiated among well-cooked, overcooked, and raw peanut samples, whereas the a* and C* values did not demonstrate significant discrimination capacity. Consequently, this study suggests that the optimal degree of roasting can be determined based on the b* value, with 27.0 > b* > 22.0 indicating that kernels are well cooked. This criterion was established based on our analysis of b* value data presented in Table 2. The color differences between the RPK and processed samples were detectable by the human eye when the ∆E* values exceeded 2.7 (indicating ∆E* values above 2.7 CIELAB, according to. Both DFPK (∆E* values of 13.75) and MWPK (∆E* values of 8.37–16.11) samples could be distinguished from RPK samples by the naked eye, whereas RFPK samples could not be distinguished owing to ∆E* values <2.7.
+
+Table 2 also shows the results of texture analysis. The moisture content of PKs is reduced by roasting, and the resulting change in internal microstructure increases the fracturability (i.e., the crispy and crunchy quality). The hardness of RPK samples was 6351.71 g and decreased significantly during roasting, with the highest value measured for DFPK samples (4342.82 g) and lowest value measured for RFPK1 samples (2772.99 g). also found that vibrated-conveyor roasting reduced the hardness of almonds from 1411.18 g to 259.58–1304.70 g, hazelnut from 926.42 g to 241.98–522.91 g, cashew from 609.25 g to 186.44–554.01 g, and chickpea from 344.44 g to 114.83–280.04 g.
+
+Fracturability is the force required to break food, and it decreases with roasting. The fracturability value of RPK samples was 2779.48 ± 736.19 g, and the largest decrease was observed for MWPK1 samples (1795.96 ± 506.07 g), whereas the smallest fracturability value was obtained for RFPK2 samples (2277.37 ± 506.07 g). The large reduction in fracturability value in MW samples may reflect greater loss of moisture during processing compared with that in RFPK and DFPK samples. The higher fracturability of DFPK samples compared with RFPK samples may be attributed to uneven heating during processing, leading to differential moisture dissipation between the exterior and interior of the kernels. Consequently, these results suggest that the optimal taste of PKs can be determined based on their fracturability, with kernels considered cooked when having fracturability between 1800 and 2000 g. In summary, the b* and ∆E* values of color along with the fracturability metric of texture can be used for the quality assessment of PKs.
+
+Nutritional composition
+
+Physical and chemical parameters of PK.
+
+Table 3	 	
+
+	Total carbohydrate(g/100 g)	Crude fat(g/100 g)	Crude protein(g/100 g)	Ash content(g/100 g)	Moisture content(g/100 g)	 	RPK	30	44.10 ± 1.64c	24.00 ± 0.19c	2.40 ± 0.19a	5.97 ± 0.26a	 	DFPK	27	48.32 ± 2.38a	24.13 ± 0.09c	2.50 ± 0.04a	2.00 ± 0.23c	 	MWPK1	28	48.14 ± 1.58ab	24.60 ± 0.27b	2.52 ± 0.16a	1.09 ± 0.03d	 	MWPK2	27	48.42 ± 0.62a	25.14 ± 0.21a	2.51 ± 0.07a	1.46 ± 0.10de	 	MWPK3	24	44.43 ± 1.44c	23.62 ± 0.30d	2.52 ± 0.03a	0.84 ± 0.06e	 	RFPK1	25	46.33 ± 1.60abc	24.12 ± 0.14c	2.44 ± 0.10a	3.15 ± 0.14b	 	RFPK2	22	45.40 ± 0.30bc	23.84 ± 0.12cd	2.54 ± 0.08a	3.14 ± 0.26b	 	
+
+Note: Different letters in the same column indicate statistically significant differences (p < 0.05).
+
+The physical and chemical indices of all PK samples are summarized in Table 3. Moisture content is a crucial factor affecting the flavor, texture, and shelf-life of nuts. The moisture content of the samples ranged from 5.97 g/100 g (untreated) to 0.84 g/100 g (MWPK3) (Table 3), with the moisture content of MW-treated samples being generally lower than that of RF-treated samples. Among RF- and MW-preheated samples, RFPK1 had the highest residual moisture content (3.15 g/100 g).
+
+The total carbohydrate content decreased in all MWPK and RFPK samples. This was attributed to the browning reaction (MR and caramelization) and polysaccharide hydrolysis during the heating process.
+
+The crude protein, ash, and crude fat contents of PKs were approximately 24.00, 2.50, and 44.00 g/100 g, respectively, with only slight increases or decreases across different samples, likely due to partial loss of moisture or destruction of other components such as fiber during roasting.
+
+Conclusion
+
+This study successfully optimized a two-step roasting process for PKs involving preheating with RF or MW followed by oven roasting. Compared with traditional dry-frying, the two-step roasting process reduces heating time, significantly improves the sensory properties of roasted PKs, increases aromatic pyrazine content, and yields more uniformly colored PKs. The findings of the present study show that based on the equipment in this experimental study, RF heating helps in achieving better uniformity, whereas MW heating is more conducive to retaining flavor. However, these conclusions cannot be generalized to other potentially feasible cooking methods. For example, additional studies are required to assess whether extending the RF heating time can improve flavor or whether optimizing the MW heating method can balance efficiency and uniformity. Therefore, it is recommended that methods are selected according to specific aims (such as prioritizing uniform heating or uniform flavor).
+
+Ethical permission was not required. During the research process, appropriate measures were adopted to protect the rights and privacy of all participants.
+
+Ethical considerations regarding sensory evaluation
+
+Due to the unavailability of a human ethics committee at the study institution, we ensured that the sensory evaluation protocols were performed considering the rights and privacy of all participants. These protocols included obtaining voluntary participation, providing complete information about the study's requirements and potential risks, obtaining written or verbal consent from participants, not disclosing participant data without their knowledge, and allowing participants to withdraw from the study at any time.
