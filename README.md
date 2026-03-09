@@ -2,6 +2,46 @@
 
 An AI agent that reads food chemistry papers and extracts structured cooking transformation data — what happens to volatile compounds when you cook an ingredient.
 
+## Setup
+
+```bash
+pip install -e ".[dev]"
+cp .env.example .env
+# Add your ANTHROPIC_API_KEY and NCBI_EMAIL to .env
+```
+
+### Pre-loaded data
+
+The `data/` directory includes:
+- `flavorgraph.db` — SQLite database with FlavorDB baselines, CulinaryDB recipes, and all extracted data
+- `papers/` — cached full-text papers (275 files)
+- `CulinaryDB/` — recipe and ingredient CSVs from [CulinaryDB](https://cosylab.iiitd.edu.in/culinarydb/)
+
+### Commands
+
+```bash
+# Initialize database (creates tables if missing)
+flavorgraph db
+
+# Run the feedback loop (10 iterations, $15 budget cap)
+flavorgraph loop -n 10 -b 15.0
+
+# Generate first query without executing (dry run)
+flavorgraph loop --dry-run
+
+# Run extraction pipeline on specific papers
+flavorgraph run -n 5
+
+# Check extraction status
+flavorgraph status
+
+# Show items needing human review
+flavorgraph review --show-pending
+
+# Export all data
+flavorgraph export -o results.csv
+```
+
 ## The problem
 
 We know what raw ingredients contain ([FlavorDB](https://cosylab.iiitd.edu.in/flavordb2/): 25,595 compounds across 906 ingredients). We know what finished dishes taste like. But the **transformation** between those two states — what happens to allicin in garlic when it hits 180°C oil for 2 minutes versus 10 minutes — is scattered across thousands of food chemistry papers with no unified schema.
@@ -75,46 +115,6 @@ Two approaches to modeling the composition:
 2. **Learned latent transform** (data-first): attention-based model learns composition directly
 
 The question is whether they converge — does the transformer rediscover the perturbation structure from data?
-
-## Setup
-
-```bash
-pip install -e ".[dev]"
-cp .env.example .env
-# Add your ANTHROPIC_API_KEY and NCBI_EMAIL to .env
-```
-
-### Pre-loaded data
-
-The `data/` directory includes:
-- `flavorgraph.db` — SQLite database with FlavorDB baselines, CulinaryDB recipes, and all extracted data
-- `papers/` — cached full-text papers (275 files)
-- `CulinaryDB/` — recipe and ingredient CSVs from [CulinaryDB](https://cosylab.iiitd.edu.in/culinarydb/)
-
-### Commands
-
-```bash
-# Initialize database (creates tables if missing)
-flavorgraph db
-
-# Run the feedback loop (10 iterations, $15 budget cap)
-flavorgraph loop -n 10 -b 15.0
-
-# Generate first query without executing (dry run)
-flavorgraph loop --dry-run
-
-# Run extraction pipeline on specific papers
-flavorgraph run -n 5
-
-# Check extraction status
-flavorgraph status
-
-# Show items needing human review
-flavorgraph review --show-pending
-
-# Export all data
-flavorgraph export -o results.csv
-```
 
 ## Architecture
 
